@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ฟีดความรู้ของอ๋อง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout: sticky bar with tabs on top; the feed is a stream grouped by day —
+     compact rows on a phone, a card grid from 680px up */
+  --bg:#F1F4F2; --surface:#FFFFFF; --sunk:#E5EBE8; --ink:#14221E; --muted:#586964; --line:#D3DCD8;
+  --accent:#0B6E5E; --accent-soft:#DAEEE8; --on-accent:#FFFFFF;
+  --yt:#BF2E28; --rss:#9A5C08; --research:#3B4DA3; --ok:#1B8455; --bad:#B0342C;
+  --display:"Bai Jamjuree","IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1412; --surface:#16211E; --sunk:#1E2B28; --ink:#E5EDEA; --muted:#93A49E; --line:#2A3936;
+    --accent:#57C8AF; --accent-soft:#16352E; --on-accent:#05221C;
+    --yt:#F27A72; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1412; --surface:#16211E; --sunk:#1E2B28; --ink:#E5EDEA; --muted:#93A49E; --line:#2A3936;
+  --accent:#57C8AF; --accent-soft:#16352E; --on-accent:#05221C;
+  --yt:#F27A72; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar-top{display:flex;align-items:center;gap:12px;padding:12px 0 8px}
+.mark{flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.brand{flex:1;min-width:0}
+.brand b{display:block;font-family:var(--display);font-size:18px;line-height:1.2;font-weight:700}
+.brand span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center}
+.tabs{display:flex;gap:2px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid transparent;background:transparent;border-radius:999px;padding:7px 11px;font-weight:500;color:var(--muted);white-space:nowrap;text-decoration:none}
+.tab i{font-style:normal;font-size:12px;margin-left:5px;opacity:.75;font-variant-numeric:tabular-nums}
+.tab[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* controls */
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0 4px}
+.search{flex:1 1 220px;min-width:0;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 14px;height:40px;color:var(--muted)}
+.search input{flex:1;min-width:0;border:0;background:transparent;outline:0;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip.clear{border-style:dashed;color:var(--ink)}
+.count{font-size:13px;color:var(--muted);padding:8px 0 0;font-variant-numeric:tabular-nums}
+.note{margin:14px 0 0;padding:10px 14px;border-radius:var(--r);background:var(--accent-soft);border:1px solid var(--line);font-size:13.5px}
+.note b{font-weight:600}
+
+/* feed */
+.day{font-family:var(--display);font-size:15px;font-weight:600;margin:22px 0 10px;display:flex;align-items:baseline;gap:10px}
+.day small{font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted)}
+.grid{display:grid;gap:10px;grid-template-columns:1fr}
+.card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px;min-width:0}
+.thumb{flex:none;position:relative;width:132px;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:var(--sunk);display:grid;place-items:center;color:var(--muted);text-decoration:none;align-self:flex-start}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .ph{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.02em}
+.thumb .tag{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.72);color:#fff;font-size:10.5px;font-weight:600;padding:1px 6px;border-radius:5px}
+.body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:12px;color:var(--muted)}
+.badge{font-size:10.5px;font-weight:600;letter-spacing:.03em;padding:1px 7px;border-radius:5px;border:1px solid currentColor}
+.badge.youtube{color:var(--yt)} .badge.rss{color:var(--rss)} .badge.research{color:var(--research)}
+.src{border:0;background:none;padding:0;font-size:12px;font-weight:600;color:var(--ink);text-align:left}
+.src:hover{text-decoration:underline}
+.title{font-weight:600;font-size:14.5px;line-height:1.4;text-decoration:none;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.title:hover{color:var(--accent)}
+.sum{margin:0;font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.acts{display:flex;gap:6px;margin-top:auto;padding-top:4px}
+.act{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:3px 10px;font-size:12px;color:var(--muted)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.act.like[aria-pressed="true"] svg{fill:currentColor}
+.card.seen .title,.card.seen .thumb{opacity:.55}
+.more{display:block;margin:18px auto 0;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 22px;font-weight:500}
+.empty{margin:28px 0;padding:28px 18px;text-align:center;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-family:var(--display);font-size:16px;margin-bottom:4px}
+
+/* sources */
+.sgrid{display:grid;gap:10px;grid-template-columns:1fr;margin-top:14px}
+.scard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.scard h3{margin:0;font-family:var(--display);font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.srow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;color:var(--muted)}
+.dot{display:inline-flex;align-items:center;gap:5px;font-weight:600}
+.dot::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.dot.ok{color:var(--ok)} .dot.bad{color:var(--bad)} .dot.off,.dot.wait{color:var(--muted)}
+.latest{margin:0;font-size:13px;overflow-wrap:anywhere}
+.latest span{color:var(--muted)}
+.err{margin:0;font-size:12px;color:var(--bad);overflow-wrap:anywhere}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:500;text-decoration:none}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.howto{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.howto h3{margin:0 0 6px;font-family:var(--display);font-size:16px}
+.howto p{margin:0 0 10px;font-size:13.5px;color:var(--muted);max-width:65ch}
+.howto pre{margin:0 0 12px;padding:10px 12px;background:var(--sunk);border-radius:9px;font-size:12px;overflow-x:auto}
+footer{padding:26px 0 40px;font-size:12px;color:var(--muted)}
+
+@media (min-width:680px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .card{flex-direction:column;padding:0;overflow:hidden;gap:0}
+  .thumb{width:100%;border-radius:0}
+  .body{padding:12px 14px 14px;gap:6px}
+  .sgrid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+}
+@media (prefers-reduced-motion:no-preference){.chip,.tab,.act{transition:background-color .15s,color .15s}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <div class="bar-top">
+      <div class="mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 4.5h12M3 9h8M3 13.5h10"/></svg>
+      </div>
+      <div class="brand"><b>ฟีดความรู้</b><span id="updated">กำลังโหลด…</span></div>
+      <button class="icon-btn" id="theme" type="button" aria-label="สลับโหมดสว่าง/มืด">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="หน้าหลัก"></nav>
+  </div>
+</header>
+
+<main class="wrap" id="main"></main>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+(function(){
+"use strict";
+
+const TYPE_LABEL={youtube:"YouTube",rss:"RSS / Blog",research:"Research"};
+const VIEWS=[["feed","ฟีด"],["liked","ที่ชอบ"],["seen","ดูแล้ว"],["sources","แหล่งติดตาม"]];
+const PAGE=60;
+
+/* ---------- small helpers ---------- */
+function h(tag,attrs,...kids){
+  const el=document.createElement(tag);
+  for(const [k,v] of Object.entries(attrs||{})){
+    if(v==null||v===false) continue;
+    if(k==="class") el.className=v;
+    else if(k.startsWith("on")) el.addEventListener(k.slice(2),v);
+    else el.setAttribute(k,v===true?"":v);
+  }
+  for(const kid of kids.flat()){
+    if(kid==null||kid===false) continue;
+    el.append(kid.nodeType?kid:document.createTextNode(String(kid)));
+  }
+  return el;
+}
+const ICONS={
+  heart:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>',
+  check:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  search:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'
+};
+function icon(name){const s=document.createElement("span");s.style.display="inline-flex";s.innerHTML=ICONS[name];return s;}
+function okUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:null;}
+
+const store={
+  get(k,d){try{const v=localStorage.getItem("kf."+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
+  set(k,v){try{localStorage.setItem("kf."+k,JSON.stringify(v));}catch(e){}}
+};
+
+function ago(iso){
+  if(!iso) return "";
+  const d=new Date(iso), s=(Date.now()-d.getTime())/1000;
+  if(isNaN(s)) return "";
+  if(s<90) return "เมื่อครู่";
+  if(s<3600) return Math.round(s/60)+" นาทีที่แล้ว";
+  if(s<86400) return Math.round(s/3600)+" ชม. ที่แล้ว";
+  if(s<86400*7) return Math.round(s/86400)+" วันที่แล้ว";
+  return d.toLocaleDateString("th-TH",{day:"numeric",month:"short",year:"2-digit"});
+}
+function dayKey(iso){const d=new Date(iso);return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
+function dayLabel(iso){
+  const d=new Date(iso), t=new Date(), y=new Date(Date.now()-86400000);
+  if(dayKey(iso)===dayKey(t.toISOString())) return "วันนี้";
+  if(dayKey(iso)===dayKey(y.toISOString())) return "เมื่อวาน";
+  return d.toLocaleDateString("th-TH",{weekday:"long",day:"numeric",month:"long"});
+}
+function compact(n){try{return new Intl.NumberFormat("th-TH",{notation:"compact",maximumFractionDigits:1}).format(n);}catch(e){return String(n);}}
+function initials(name){return (name||"?").replace(/[^\p{L}\p{N} ]/gu,"").trim().split(/\s+/).slice(0,2).map(w=>Array.from(w)[0]||"").join("").toUpperCase()||"?";}
+
+/* ---------- state ---------- */
+const S={data:{sources:[],items:[]},view:"feed",q:"",type:"all",source:null,
+         hideShorts:store.get("hideShorts",false),hideSeen:store.get("hideSeen",false),limit:PAGE,loaded:false,failed:false};
+let liked=store.get("liked",{});   // id -> {t, it}
+let seen=store.get("seen",{});     // id -> {t, it}
+let srcById={};
+
+const gh=(function(){
+  const m=location.hostname.match(/^([^.]+)\.github\.io$/i);
+  if(!m) return null;
+  const repo=location.pathname.split("/").filter(Boolean)[0];
+  return repo?{owner:m[1],repo:repo}:null;
+})();
+
+/* ---------- data ---------- */
+async function loadData(){
+  const urls=[];
+  if(gh) urls.push("https://raw.githubusercontent.com/"+gh.owner+"/"+gh.repo+"/main/data/feed.json");
+  urls.push("data/feed.json");
+  for(const u of urls){
+    try{
+      const r=await fetch(u,{cache:"no-store"});
+      if(!r.ok) continue;
+      const j=await r.json();
+      if(j&&Array.isArray(j.items)) return j;
+    }catch(e){}
+  }
+  return null;
+}
+
+/* ---------- actions ---------- */
+function trim(map,max){
+  const ids=Object.keys(map);
+  if(ids.length<=max) return;
+  ids.sort((a,b)=>map[a].t-map[b].t).slice(0,ids.length-max).forEach(id=>delete map[id]);
+}
+function toggleLike(it){
+  if(liked[it.id]) delete liked[it.id]; else liked[it.id]={t:Date.now(),it:it};
+  store.set("liked",liked); render();
+}
+function markSeen(it,force){
+  if(seen[it.id]&&!force) return;
+  seen[it.id]={t:Date.now(),it:it}; trim(seen,400); store.set("seen",seen);
+}
+function toggleSeen(it){
+  if(seen[it.id]) delete seen[it.id]; else markSeen(it,true);
+  store.set("seen",seen); render();
+}
+function go(view){S.view=view;S.limit=PAGE;try{history.replaceState(null,"","#"+view);}catch(e){location.hash=view;}render();window.scrollTo(0,0);}
+
+/* ---------- rendering ---------- */
+function sourceName(it){const s=srcById[it.source_id];return s?s.name:(it.source_name||"");}
+
+function card(it){
+  const name=sourceName(it), href=okUrl(it.url);
+  const thumb=h("a",{class:"thumb",href:href,target:"_blank",rel:"noopener","aria-hidden":"true",tabindex:"-1",onclick:()=>{markSeen(it);setTimeout(render,50);}},
+    h("span",{class:"ph"},initials(name)));
+  const src=okUrl(it.thumb);
+  if(src){
+    const img=h("img",{src:src,alt:"",loading:"lazy",referrerpolicy:"no-referrer"});
+    img.addEventListener("error",()=>img.remove());
+    thumb.append(img);
+  }
+  if(it.is_short) thumb.append(h("span",{class:"tag"},"Shorts"));
+  return h("article",{class:"card"+(seen[it.id]?" seen":"")},
+    thumb,
+    h("div",{class:"body"},
+      h("div",{class:"meta"},
+        h("span",{class:"badge "+(TYPE_LABEL[it.type]?it.type:"rss")},TYPE_LABEL[it.type]||"RSS"),
+        h("button",{class:"src",type:"button",title:"ดูเฉพาะแหล่งนี้",onclick:()=>{S.source=it.source_id;S.limit=PAGE;if(S.view!=="feed") go("feed"); else render();}},name),
+        h("span",{},ago(it.published)),
+        it.views!=null&&h("span",{},compact(it.views)+" วิว")),
+      h("a",{class:"title",href:href,target:"_blank",rel:"noopener",onclick:()=>{markSeen(it);setTimeout(render,50);}},it.title||"(ไม่มีชื่อ)"),
+      it.type!=="youtube"&&it.summary&&h("p",{class:"sum"},it.summary),
+      h("div",{class:"acts"},
+        h("button",{class:"act like",type:"button","aria-pressed":liked[it.id]?"true":"false",onclick:()=>toggleLike(it)},icon("heart"),liked[it.id]?"ชอบแล้ว":"ชอบ"),
+        h("button",{class:"act",type:"button",title:seen[it.id]?"ยกเลิกเครื่องหมายดูแล้ว":"ทำเครื่องหมายว่าดูแล้ว","aria-pressed":seen[it.id]?"true":"false",onclick:()=>toggleSeen(it)},icon("check"),"ดูแล้ว"))));
+}
+
+function matches(it){
+  if(S.type!=="all"&&it.type!==S.type) return false;
+  if(S.q){
+    const hay=((it.title||"")+" "+sourceName(it)+" "+(it.summary||"")).toLowerCase();
+    if(!S.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function controls(showFeedToggles){
+  const types=[...new Set(S.data.sources.map(s=>s.type))];
+  const input=h("input",{id:"q",type:"search",placeholder:"ค้นหาชื่อเรื่องหรือชื่อช่อง",value:S.q,autocomplete:"off","aria-label":"ค้นหา"});
+  input.addEventListener("input",()=>{S.q=input.value;S.limit=PAGE;renderList();});
+  const chip=(label,on,fn,cls)=>h("button",{class:"chip"+(cls?" "+cls:""),type:"button","aria-pressed":on?"true":"false",onclick:fn},label);
+  const chips=h("div",{class:"chips"});
+  if(types.length>1){
+    chips.append(chip("ทั้งหมด",S.type==="all",()=>{S.type="all";render();}));
+    types.forEach(t=>chips.append(chip(TYPE_LABEL[t]||t,S.type===t,()=>{S.type=t;S.limit=PAGE;render();})));
+  }
+  if(showFeedToggles){
+    chips.append(chip("ซ่อน Shorts",S.hideShorts,()=>{S.hideShorts=!S.hideShorts;store.set("hideShorts",S.hideShorts);render();}));
+    chips.append(chip("ซ่อนที่ดูแล้ว",S.hideSeen,()=>{S.hideSeen=!S.hideSeen;store.set("hideSeen",S.hideSeen);render();}));
+    if(S.source&&srcById[S.source]) chips.append(h("button",{class:"chip clear",type:"button",onclick:()=>{S.source=null;render();}},"เฉพาะ "+srcById[S.source].name+"  ✕"));
+  }
+  return h("div",{class:"controls"},h("label",{class:"search",for:"q"},icon("search"),input),chips);
+}
+
+let listHost=null;
+function currentRows(){
+  if(S.view==="liked") return Object.values(liked).sort((a,b)=>b.t-a.t).map(x=>x.it).filter(matches);
+  if(S.view==="seen") return Object.values(seen).sort((a,b)=>b.t-a.t).map(x=>x.it).filter(matches);
+  return S.data.items.filter(it=>matches(it)
+    &&(!S.hideShorts||!it.is_short)&&(!S.hideSeen||!seen[it.id])&&(!S.source||it.source_id===S.source));
+}
+function renderList(){
+  if(!listHost) return;
+  const rows=currentRows(), total=S.view==="feed"?S.data.items.length:rows.length;
+  listHost.replaceChildren();
+  if(!rows.length){
+    const msg={
+      feed:S.data.items.length?["ไม่พบรายการที่ตรงกับตัวกรอง","ลองล้างคำค้นหรือปิดตัวกรองบางตัว"]
+        :S.failed?["โหลดข้อมูลไม่สำเร็จ","ตรวจว่ามีไฟล์ data/feed.json แล้วลองรีเฟรชหน้านี้"]
+        :["ยังไม่มีรายการ","ระบบจะดึงข้อมูลรอบแรกให้อัตโนมัติ หรือกดรัน Update feed ในแท็บ Actions ของ GitHub"],
+      liked:["ยังไม่มีรายการที่ชอบ","กดปุ่ม ชอบ ที่การ์ดเพื่อเก็บไว้ที่นี่"],
+      seen:["ยังไม่มีรายการที่ดูแล้ว","รายการที่เปิดดูจะมาอยู่ที่นี่"]
+    }[S.view];
+    listHost.append(h("div",{class:"empty"},h("b",{},msg[0]),msg[1]));
+    return;
+  }
+  listHost.append(h("div",{class:"count"},S.view==="feed"?"แสดง "+rows.length+" จาก "+total+" รายการ":rows.length+" รายการ"));
+  const shown=rows.slice(0,S.limit);
+  if(S.view==="feed"){
+    let key=null,grid=null,head=null,n=0;
+    const close=()=>{if(head) head.querySelector("small").textContent=n+" รายการ";};
+    for(const it of shown){
+      const k=dayKey(it.published);
+      if(k!==key){close();key=k;n=0;head=h("h2",{class:"day"},dayLabel(it.published),h("small",{}));grid=h("div",{class:"grid"});listHost.append(head,grid);}
+      grid.append(card(it));n++;
+    }
+    close();
+  }else{
+    const grid=h("div",{class:"grid",style:"margin-top:12px"});
+    shown.forEach(it=>grid.append(card(it)));
+    listHost.append(grid);
+  }
+  if(rows.length>shown.length)
+    listHost.append(h("button",{class:"more",type:"button",onclick:()=>{S.limit+=PAGE;renderList();}},"แสดงเพิ่มอีก "+Math.min(PAGE,rows.length-shown.length)+" รายการ"));
+}
+
+function renderSources(main){
+  const all=S.data.sources, on=all.filter(s=>s.enabled!==false);
+  main.append(h("div",{class:"count",style:"padding-top:16px"},"ทั้งหมด "+all.length+" แหล่ง · เปิดใช้งาน "+on.length+" · ดึงสำเร็จรอบล่าสุด "+on.filter(s=>s.ok).length));
+  const grid=h("div",{class:"sgrid"});
+  all.forEach(s=>{
+    const state=s.enabled===false?["off","ปิดอยู่"]:s.ok===true?["ok","ทำงานปกติ"]:s.ok===false?["bad","ดึงไม่สำเร็จ"]:["wait","รอดึงรอบแรก"];
+    grid.append(h("div",{class:"scard"},
+      h("div",{class:"srow"},h("span",{class:"badge "+(TYPE_LABEL[s.type]?s.type:"rss")},TYPE_LABEL[s.type]||"RSS"),h("span",{class:"dot "+state[0]},state[1])),
+      h("h3",{},s.name),
+      h("div",{class:"srow"},h("span",{},(s.count||0)+" รายการ"),s.last_checked&&h("span",{},"ดึงล่าสุด "+ago(s.last_checked))),
+      s.latest_title&&h("p",{class:"latest"},h("span",{},"ล่าสุด: "),s.latest_title),
+      s.error&&h("p",{class:"err"},s.error),
+      h("div",{class:"sacts"},
+        h("button",{class:"btn main",type:"button",onclick:()=>{S.source=s.id;S.type="all";S.q="";go("feed");}},"ดูในฟีด"),
+        okUrl(s.url)&&h("a",{class:"btn",href:s.url,target:"_blank",rel:"noopener"},"เปิดต้นทาง"))));
+  });
+  main.append(grid);
+  main.append(h("section",{class:"howto"},
+    h("h3",{},"เพิ่มแหล่งใหม่"),
+    h("p",{},"เพิ่มหนึ่งรายการในไฟล์ sources.json แล้วบันทึก ระบบจะดึงข้อมูลให้เองภายในไม่กี่นาที ช่อง YouTube ใส่แค่ลิงก์ช่อง ส่วนบล็อกหรือ research ใส่ลิงก์ RSS"),
+    h("pre",{},'{ "type": "youtube",  "url": "https://www.youtube.com/@ชื่อช่อง" }\n{ "type": "rss",      "name": "ชื่อบล็อก", "url": "https://example.com/feed" }\n{ "type": "research", "name": "ชื่อแหล่ง", "url": "https://example.org/rss" }'),
+    gh?h("div",{class:"sacts"},
+        h("a",{class:"btn main",href:"https://github.com/"+gh.owner+"/"+gh.repo+"/edit/main/sources.json",target:"_blank",rel:"noopener"},"แก้ไข sources.json บน GitHub"),
+        h("a",{class:"btn",href:"https://github.com/"+gh.owner+"/"+gh.repo+"/actions",target:"_blank",rel:"noopener"},"ดูสถานะการดึงข้อมูล"))
+      :h("p",{style:"margin:0"},"หรือส่งลิงก์ให้ Claude เพิ่มให้ก็ได้")));
+}
+
+function render(){
+  srcById={};S.data.sources.forEach(s=>srcById[s.id]=s);
+  const counts={feed:S.data.items.length,liked:Object.keys(liked).length,seen:Object.keys(seen).length,sources:S.data.sources.length};
+  const tabs=document.getElementById("tabs");
+  tabs.replaceChildren(...VIEWS.map(([id,label])=>
+    h("a",{class:"tab",href:"#"+id,"aria-current":S.view===id?"page":null,onclick:e=>{e.preventDefault();go(id);}},label,h("i",{},counts[id]))));
+
+  const upd=document.getElementById("updated");
+  upd.textContent=!S.loaded?"กำลังโหลด…":S.data.generated_at?"อัปเดตล่าสุด "+ago(S.data.generated_at):"ยังไม่เคยดึงข้อมูล";
+
+  const main=document.getElementById("main");
+  const keepFocus=document.activeElement&&document.activeElement.id==="q";
+  main.replaceChildren();
+  if(S.data.sample) main.append(h("div",{class:"note"},h("b",{},"ข้อมูลตัวอย่าง "),"รายการในหน้านี้สมมติขึ้นเพื่อให้เห็นหน้าตา ชื่อช่องเป็นของจริง คลิปจริงจะเข้ามาหลังเชื่อมกับ GitHub"));
+  if(S.view==="sources"){listHost=null;renderSources(main);}
+  else{
+    main.append(controls(S.view==="feed"));
+    listHost=h("div",{});main.append(listHost);renderList();
+    if(keepFocus){const q=document.getElementById("q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
+  }
+  document.getElementById("foot").textContent="ดึงข้อมูลอัตโนมัติวันละ 2 รอบ เวลา 06:07 และ 18:07 น. · รายการที่ชอบและที่ดูแล้วเก็บไว้ในเบราว์เซอร์เครื่องนี้";
+}
+
+/* ---------- boot ---------- */
+function viewFromHash(){const v=location.hash.replace("#","");return VIEWS.some(x=>x[0]===v)?v:"feed";}
+window.addEventListener("hashchange",()=>{const v=viewFromHash();if(v!==S.view){S.view=v;S.limit=PAGE;render();}});
+
+const root=document.documentElement;
+const savedTheme=store.get("theme",null);
+if(savedTheme==="dark"||savedTheme==="light") root.setAttribute("data-theme",savedTheme);
+document.getElementById("theme").addEventListener("click",()=>{
+  const cur=root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+  const next=cur==="dark"?"light":"dark";
+  root.setAttribute("data-theme",next);store.set("theme",next);
+});
+
+S.view=viewFromHash();
+render();
+loadData().then(d=>{
+  S.loaded=true;
+  if(d){S.data={generated_at:d.generated_at||null,sample:!!d.sample,sources:Array.isArray(d.sources)?d.sources:[],items:d.items};}
+  else S.failed=true;
+  render();
+});
+})();
+</script>
+</body>
+</html>

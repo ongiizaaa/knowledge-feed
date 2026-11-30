@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "max_items_per_source": 60,
+    "max_age_days": 365
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "name": "Aim Martina",
+      "url": "https://www.youtube.com/@AimMartina",
+      "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
+      "enabled": true
+    },
+    {
+      "type": "youtube",
+      "name": "KKP EDGE",
+      "url": "https://www.youtube.com/@KKPEDGE",
+      "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
+      "enabled": true
+    },
+    {
+      "type": "youtube",
+      "name": "Mission To The Moon",
+      "url": "https://www.youtube.com/@MissionToTheMoonMedia",
+      "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
+      "enabled": true
+    },
+    {
+      "type": "youtube",
+      "name": "THE SECRET SAUCE",
+      "url": "https://www.youtube.com/@TheSecretSauceTH",
+      "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
+      "enabled": true
+    }
+  ]
+}
