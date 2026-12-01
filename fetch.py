@@ -4,6 +4,7 @@
 อ่านรายการแหล่งที่ติดตามจาก sources.json แล้วดึงรายการใหม่จาก
   - YouTube (ผ่าน RSS ของช่อง ไม่ต้องใช้ API key)
   - RSS / Atom ของบล็อกและแหล่ง research
+  - เพจ Facebook สาธารณะ (ผ่าน Apify ต้องตั้งค่า APIFY_TOKEN และมีค่าใช้จ่ายต่อโพสต์)
 รวมกับของเดิมใน data/feed.json แล้วเขียนทับไฟล์เดิม
 
 ใช้เฉพาะ standard library ของ Python จึงไม่ต้องติดตั้งอะไรเพิ่ม
@@ -12,10 +13,12 @@
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -244,6 +247,123 @@ def fetch_generic(src):
     return title, items, {}
 
 
+# ---------------------------------------------------------------- Facebook (Apify)
+
+APIFY_ACTOR = "apify~facebook-posts-scraper"
+APIFY_RUN = "https://api.apify.com/v2/acts/{}/run-sync-get-dataset-items?{}"
+FB_PRICE_PER_POST = 0.005      # ราคาแพ็กเกจฟรีของ Apify ใช้คำนวณเพดานค่าใช้จ่ายต่อรอบ
+
+
+def fb_key(url):
+    """ย่อ URL เพจให้เหลือชื่อเพจ เพื่อจับคู่โพสต์กับแหล่งที่ติดตาม"""
+    parts = urllib.parse.urlsplit((url or "").strip())
+    query = urllib.parse.parse_qs(parts.query)
+    if query.get("id"):
+        return query["id"][0]
+    segs = [seg for seg in parts.path.split("/") if seg]
+    if segs[:1] == ["people"] and len(segs) >= 3:      # /people/ชื่อ/1000...
+        return segs[2]
+    if segs[:1] == ["p"] and len(segs) >= 2:           # /p/ชื่อ-1000.../
+        return segs[1].rsplit("-", 1)[-1].lower()
+    return urllib.parse.unquote(segs[0]).lower() if segs else ""
+
+
+def apify_run(payload, max_items, max_charge):
+    """สั่งรัน Actor หนึ่งครั้งแล้วรอผล ไม่ลองซ้ำเอง เพื่อไม่ให้เสียเงินซ้ำ"""
+    token = os.environ.get("APIFY_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("ยังไม่ได้ตั้งค่า APIFY_TOKEN ใน GitHub Secrets")
+    query = urllib.parse.urlencode({
+        "timeout": 280, "maxItems": max_items, "maxTotalChargeUsd": f"{max_charge:.2f}", "format": "json"})
+    req = urllib.request.Request(
+        APIFY_RUN.format(APIFY_ACTOR, query), data=json.dumps(payload).encode("utf-8"), method="POST",
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + token})
+    try:
+        with urllib.request.urlopen(req, timeout=320) as resp:
+            data = json.loads(resp.read(MAX_BYTES * 4).decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read(300).decode("utf-8", "replace")
+        raise RuntimeError(f"Apify ตอบ {exc.code}: {clean_text(detail, 140)}")
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        raise RuntimeError(f"เรียก Apify ไม่สำเร็จ: {exc}")
+    if not isinstance(data, list):
+        raise RuntimeError("Apify ส่งข้อมูลกลับมาในรูปแบบที่ไม่รู้จัก")
+    return data
+
+
+def parse_facebook_post(post):
+    """แปลงโพสต์หนึ่งรายการจาก Apify เป็นรายการในฟีด คืน None ถ้าใช้ไม่ได้"""
+    if not isinstance(post, dict):
+        return None
+    url = safe_url(post.get("url"))
+    post_id = str(post.get("postId") or "").strip()
+    if not url or not (post_id or url):
+        return None
+    text = clean_text(post.get("text") or "", 2000)
+    preview = clean_text(post.get("previewTitle") or "", 200)
+    body = text or preview
+    if len(body) > 120:
+        title = body[:120].rsplit(" ", 1)[0].rstrip(" ,.;:") + "…"
+        summary = clean_text(body[len(title) - 1:], 220)
+    else:
+        title, summary = body, (preview if text and preview else "")
+    if not title:
+        title = "โพสต์วิดีโอ" if post.get("isVideo") else "โพสต์รูปภาพ"
+    published = to_iso(post.get("time"))
+    if not published and isinstance(post.get("timestamp"), (int, float)):
+        published = datetime.fromtimestamp(post["timestamp"], timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    thumb = ""
+    for media in post.get("media") or []:
+        if isinstance(media, dict) and safe_url(media.get("thumbnail")):
+            thumb = safe_url(media["thumbnail"])
+            break
+    likes = post.get("likes")
+    return {
+        "id": "fb:" + (post_id if re.fullmatch(r"[\w.-]{3,80}", post_id) else short_hash(url, 16)),
+        "title": title,
+        "url": url,
+        "published": published,
+        "thumb": thumb,
+        "summary": summary,
+        "is_short": False,
+        "views": None,
+        "likes": int(likes) if isinstance(likes, (int, float)) else None,
+        "is_video": bool(post.get("isVideo")),
+    }
+
+
+def fetch_facebook_batch(sources, per_page):
+    """ดึงทุกเพจในการรันครั้งเดียว คืน dict: key ของเพจ -> รายการโพสต์ (หรือ Exception)"""
+    keys = [fb_key(src["url"]) for src in sources]
+    try:
+        budget = len(sources) * per_page
+        posts = apify_run(
+            {"startUrls": [{"url": src["url"]} for src in sources], "resultsLimit": per_page, "captionText": False},
+            max_items=budget, max_charge=max(0.05, budget * FB_PRICE_PER_POST * 1.5 + 0.01))
+    except RuntimeError as exc:
+        return {key: exc for key in keys}
+    grouped = {key: [] for key in keys}
+    for post in posts:
+        item = parse_facebook_post(post)
+        if not item:
+            continue
+        key = fb_key(post.get("facebookUrl") or "")
+        if key not in grouped and len(keys) == 1:
+            key = keys[0]
+        if key in grouped and len(grouped[key]) < per_page:
+            grouped[key].append(item)
+    return {key: rows if rows else RuntimeError("ไม่ได้โพสต์กลับมาเลย เพจอาจไม่เปิดสาธารณะหรือลิงก์ไม่ถูก")
+            for key, rows in grouped.items()}
+
+
+def hours_since(iso):
+    try:
+        then = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except (AttributeError, ValueError):
+        return 1e9
+    return (datetime.now(timezone.utc) - then).total_seconds() / 3600
+
+
 # ---------------------------------------------------------------- main
 
 def source_id(src):
@@ -269,6 +389,15 @@ def main():
     stamp = now_iso()
     merged, status, ok_count, tried = {}, [], 0, 0
 
+    # Facebook เสียเงินต่อโพสต์ จึงดึงเฉพาะเพจที่ถึงรอบ และรวมทุกเพจไว้ในการรันครั้งเดียว
+    fb_every = float(settings.get("facebook_every_hours", 20))
+    fb_per_page = max(1, int(settings.get("facebook_posts_per_page", 3)))
+    fb_due = [src for src in config.get("sources", [])
+              if src.get("type") == "facebook" and src.get("enabled", True)
+              and hours_since(old_status.get(source_id(src), {}).get("last_ok")) >= fb_every]
+    fb_results = fetch_facebook_batch(fb_due, fb_per_page) if fb_due else {}
+    fb_due_ids = {source_id(src) for src in fb_due}
+
     for src in config.get("sources", []):
         sid = source_id(src)
         kind = src.get("type", "rss")
@@ -286,11 +415,19 @@ def main():
         }
         kept = {i: it for i, it in old_items.items() if it.get("source_id") == sid}
 
-        if entry["enabled"]:
+        if entry["enabled"] and kind == "facebook" and sid not in fb_due_ids:
+            pass                                          # ยังไม่ถึงรอบ ใช้ข้อมูลเดิมไปก่อน
+        elif entry["enabled"]:
             tried += 1
             try:
-                fetcher = fetch_youtube if kind == "youtube" else fetch_generic
-                feed_title, items, extra = fetcher(src)
+                if kind == "facebook":
+                    result = fb_results.get(fb_key(src["url"]))
+                    if not isinstance(result, list):
+                        raise result or RuntimeError("ไม่พบผลลัพธ์ของเพจนี้")
+                    feed_title, items, extra = "", result, {}
+                else:
+                    fetcher = fetch_youtube if kind == "youtube" else fetch_generic
+                    feed_title, items, extra = fetcher(src)
                 if not src.get("name") and feed_title:
                     entry["name"] = feed_title
                 entry.update(extra)

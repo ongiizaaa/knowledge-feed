@@ -13,7 +13,7 @@
      compact rows on a phone, a card grid from 680px up */
   --bg:#F1F4F2; --surface:#FFFFFF; --sunk:#E5EBE8; --ink:#14221E; --muted:#586964; --line:#D3DCD8;
   --accent:#0B6E5E; --accent-soft:#DAEEE8; --on-accent:#FFFFFF;
-  --yt:#BF2E28; --rss:#9A5C08; --research:#3B4DA3; --ok:#1B8455; --bad:#B0342C;
+  --yt:#BF2E28; --fb:#1A5CC0; --rss:#9A5C08; --research:#3B4DA3; --ok:#1B8455; --bad:#B0342C;
   --display:"Bai Jamjuree","IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;
   --body:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:14px;
@@ -23,14 +23,14 @@
   :root:not([data-theme="light"]){
     --bg:#0D1412; --surface:#16211E; --sunk:#1E2B28; --ink:#E5EDEA; --muted:#93A49E; --line:#2A3936;
     --accent:#57C8AF; --accent-soft:#16352E; --on-accent:#05221C;
-    --yt:#F27A72; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
+    --yt:#F27A72; --fb:#86B3FF; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0D1412; --surface:#16211E; --sunk:#1E2B28; --ink:#E5EDEA; --muted:#93A49E; --line:#2A3936;
   --accent:#57C8AF; --accent-soft:#16352E; --on-accent:#05221C;
-  --yt:#F27A72; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
+  --yt:#F27A72; --fb:#86B3FF; --rss:#E2A84B; --research:#98A6F2; --ok:#5ECD96; --bad:#F2877E;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -80,7 +80,7 @@ a{color:inherit}
 .body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:12px;color:var(--muted)}
 .badge{font-size:10.5px;font-weight:600;letter-spacing:.03em;padding:1px 7px;border-radius:5px;border:1px solid currentColor}
-.badge.youtube{color:var(--yt)} .badge.rss{color:var(--rss)} .badge.research{color:var(--research)}
+.badge.youtube{color:var(--yt)} .badge.facebook{color:var(--fb)} .badge.rss{color:var(--rss)} .badge.research{color:var(--research)}
 .src{border:0;background:none;padding:0;font-size:12px;font-weight:600;color:var(--ink);text-align:left}
 .src:hover{text-decoration:underline}
 .title{font-weight:600;font-size:14.5px;line-height:1.4;text-decoration:none;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -148,7 +148,7 @@ footer{padding:26px 0 40px;font-size:12px;color:var(--muted)}
 (function(){
 "use strict";
 
-const TYPE_LABEL={youtube:"YouTube",rss:"RSS / Blog",research:"Research"};
+const TYPE_LABEL={youtube:"YouTube",facebook:"Facebook",rss:"RSS / Blog",research:"Research"};
 const VIEWS=[["feed","ฟีด"],["shorts","Shorts"],["liked","ที่ชอบ"],["seen","ดูแล้ว"],["sources","แหล่งติดตาม"]];
 const PAGE=60;
 
@@ -271,7 +271,8 @@ function card(it){
         h("span",{class:"badge "+(TYPE_LABEL[it.type]?it.type:"rss")},TYPE_LABEL[it.type]||"RSS"),
         h("button",{class:"src",type:"button",title:"ดูเฉพาะแหล่งนี้",onclick:()=>{S.source=it.source_id;S.limit=PAGE;if(!isStream()) go("feed"); else render();}},name),
         h("span",{},ago(it.published)),
-        it.views!=null&&h("span",{},compact(it.views)+" วิว")),
+        it.views!=null&&h("span",{},compact(it.views)+" วิว"),
+        it.likes!=null&&h("span",{},compact(it.likes)+" ถูกใจ")),
       h("a",{class:"title",href:href,target:"_blank",rel:"noopener",onclick:()=>{markSeen(it);setTimeout(render,50);}},it.title||"(ไม่มีชื่อ)"),
       it.type!=="youtube"&&it.summary&&h("p",{class:"sum"},it.summary),
       h("div",{class:"acts"},
@@ -369,8 +370,8 @@ function renderSources(main){
   main.append(grid);
   main.append(h("section",{class:"howto"},
     h("h3",{},"เพิ่มแหล่งใหม่"),
-    h("p",{},"เพิ่มหนึ่งรายการในไฟล์ sources.json แล้วบันทึก ระบบจะดึงข้อมูลให้เองภายในไม่กี่นาที ช่อง YouTube ใส่แค่ลิงก์ช่อง ส่วนบล็อกหรือ research ใส่ลิงก์ RSS"),
-    h("pre",{},'{ "type": "youtube",  "url": "https://www.youtube.com/@ชื่อช่อง" }\n{ "type": "rss",      "name": "ชื่อบล็อก", "url": "https://example.com/feed" }\n{ "type": "research", "name": "ชื่อแหล่ง", "url": "https://example.org/rss" }'),
+    h("p",{},"เพิ่มหนึ่งรายการในไฟล์ sources.json แล้วบันทึก ระบบจะดึงข้อมูลให้เองภายในไม่กี่นาที ช่อง YouTube และเพจ Facebook ใส่แค่ลิงก์ ส่วนบล็อกหรือ research ใส่ลิงก์ RSS เพจ Facebook ดึงวันละครั้งและมีค่าใช้จ่ายต่อโพสต์"),
+    h("pre",{},'{ "type": "youtube",  "url": "https://www.youtube.com/@ชื่อช่อง" }\n{ "type": "facebook", "name": "ชื่อเพจ", "url": "https://www.facebook.com/ชื่อเพจ" }\n{ "type": "rss",      "name": "ชื่อบล็อก", "url": "https://example.com/feed" }\n{ "type": "research", "name": "ชื่อแหล่ง", "url": "https://example.org/rss" }'),
     gh?h("div",{class:"sacts"},
         h("a",{class:"btn main",href:"https://github.com/"+gh.owner+"/"+gh.repo+"/edit/main/sources.json",target:"_blank",rel:"noopener"},"แก้ไข sources.json บน GitHub"),
         h("a",{class:"btn",href:"https://github.com/"+gh.owner+"/"+gh.repo+"/actions",target:"_blank",rel:"noopener"},"ดูสถานะการดึงข้อมูล"))
