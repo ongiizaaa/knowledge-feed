@@ -149,7 +149,7 @@ footer{padding:26px 0 40px;font-size:12px;color:var(--muted)}
 "use strict";
 
 const TYPE_LABEL={youtube:"YouTube",rss:"RSS / Blog",research:"Research"};
-const VIEWS=[["feed","ฟีด"],["liked","ที่ชอบ"],["seen","ดูแล้ว"],["sources","แหล่งติดตาม"]];
+const VIEWS=[["feed","ฟีด"],["shorts","Shorts"],["liked","ที่ชอบ"],["seen","ดูแล้ว"],["sources","แหล่งติดตาม"]];
 const PAGE=60;
 
 /* ---------- small helpers ---------- */
@@ -202,7 +202,7 @@ function initials(name){return (name||"?").replace(/[^\p{L}\p{N} ]/gu,"").trim()
 
 /* ---------- state ---------- */
 const S={data:{sources:[],items:[]},view:"feed",q:"",type:"all",source:null,
-         hideShorts:store.get("hideShorts",false),hideSeen:store.get("hideSeen",false),limit:PAGE,loaded:false,failed:false};
+         hideSeen:store.get("hideSeen",false),limit:PAGE,loaded:false,failed:false};
 let liked=store.get("liked",{});   // id -> {t, it}
 let seen=store.get("seen",{});     // id -> {t, it}
 let srcById={};
@@ -269,7 +269,7 @@ function card(it){
     h("div",{class:"body"},
       h("div",{class:"meta"},
         h("span",{class:"badge "+(TYPE_LABEL[it.type]?it.type:"rss")},TYPE_LABEL[it.type]||"RSS"),
-        h("button",{class:"src",type:"button",title:"ดูเฉพาะแหล่งนี้",onclick:()=>{S.source=it.source_id;S.limit=PAGE;if(S.view!=="feed") go("feed"); else render();}},name),
+        h("button",{class:"src",type:"button",title:"ดูเฉพาะแหล่งนี้",onclick:()=>{S.source=it.source_id;S.limit=PAGE;if(!isStream()) go("feed"); else render();}},name),
         h("span",{},ago(it.published)),
         it.views!=null&&h("span",{},compact(it.views)+" วิว")),
       h("a",{class:"title",href:href,target:"_blank",rel:"noopener",onclick:()=>{markSeen(it);setTimeout(render,50);}},it.title||"(ไม่มีชื่อ)"),
@@ -299,7 +299,6 @@ function controls(showFeedToggles){
     types.forEach(t=>chips.append(chip(TYPE_LABEL[t]||t,S.type===t,()=>{S.type=t;S.limit=PAGE;render();})));
   }
   if(showFeedToggles){
-    chips.append(chip("ซ่อน Shorts",S.hideShorts,()=>{S.hideShorts=!S.hideShorts;store.set("hideShorts",S.hideShorts);render();}));
     chips.append(chip("ซ่อนที่ดูแล้ว",S.hideSeen,()=>{S.hideSeen=!S.hideSeen;store.set("hideSeen",S.hideSeen);render();}));
     if(S.source&&srcById[S.source]) chips.append(h("button",{class:"chip clear",type:"button",onclick:()=>{S.source=null;render();}},"เฉพาะ "+srcById[S.source].name+"  ✕"));
   }
@@ -307,19 +306,22 @@ function controls(showFeedToggles){
 }
 
 let listHost=null;
+/* ฟีด = คลิปยาวและบทความ, Shorts = คลิปสั้นเท่านั้น */
+function isStream(){return S.view==="feed"||S.view==="shorts";}
+function streamBase(){const short=S.view==="shorts";return S.data.items.filter(it=>!!it.is_short===short);}
 function currentRows(){
   if(S.view==="liked") return Object.values(liked).sort((a,b)=>b.t-a.t).map(x=>x.it).filter(matches);
   if(S.view==="seen") return Object.values(seen).sort((a,b)=>b.t-a.t).map(x=>x.it).filter(matches);
-  return S.data.items.filter(it=>matches(it)
-    &&(!S.hideShorts||!it.is_short)&&(!S.hideSeen||!seen[it.id])&&(!S.source||it.source_id===S.source));
+  return streamBase().filter(it=>matches(it)&&(!S.hideSeen||!seen[it.id])&&(!S.source||it.source_id===S.source));
 }
 function renderList(){
   if(!listHost) return;
-  const rows=currentRows(), total=S.view==="feed"?S.data.items.length:rows.length;
+  const rows=currentRows(), total=isStream()?streamBase().length:rows.length;
   listHost.replaceChildren();
   if(!rows.length){
     const msg={
-      feed:S.data.items.length?["ไม่พบรายการที่ตรงกับตัวกรอง","ลองล้างคำค้นหรือปิดตัวกรองบางตัว"]
+      shorts:total?["ไม่พบคลิปสั้นที่ตรงกับตัวกรอง","ลองล้างคำค้นหรือปิดตัวกรองบางตัว"]:["ยังไม่มีคลิปสั้น","คลิป Shorts จากช่องที่ติดตามจะมาอยู่ที่นี่"],
+      feed:total?["ไม่พบรายการที่ตรงกับตัวกรอง","ลองล้างคำค้นหรือปิดตัวกรองบางตัว"]
         :S.failed?["โหลดข้อมูลไม่สำเร็จ","ตรวจว่ามีไฟล์ data/feed.json แล้วลองรีเฟรชหน้านี้"]
         :["ยังไม่มีรายการ","ระบบจะดึงข้อมูลรอบแรกให้อัตโนมัติ หรือกดรัน Update feed ในแท็บ Actions ของ GitHub"],
       liked:["ยังไม่มีรายการที่ชอบ","กดปุ่ม ชอบ ที่การ์ดเพื่อเก็บไว้ที่นี่"],
@@ -328,9 +330,9 @@ function renderList(){
     listHost.append(h("div",{class:"empty"},h("b",{},msg[0]),msg[1]));
     return;
   }
-  listHost.append(h("div",{class:"count"},S.view==="feed"?"แสดง "+rows.length+" จาก "+total+" รายการ":rows.length+" รายการ"));
+  listHost.append(h("div",{class:"count"},isStream()?"แสดง "+rows.length+" จาก "+total+" รายการ":rows.length+" รายการ"));
   const shown=rows.slice(0,S.limit);
-  if(S.view==="feed"){
+  if(isStream()){
     let key=null,grid=null,head=null,n=0;
     const close=()=>{if(head) head.querySelector("small").textContent=n+" รายการ";};
     for(const it of shown){
@@ -377,7 +379,8 @@ function renderSources(main){
 
 function render(){
   srcById={};S.data.sources.forEach(s=>srcById[s.id]=s);
-  const counts={feed:S.data.items.length,liked:Object.keys(liked).length,seen:Object.keys(seen).length,sources:S.data.sources.length};
+  const nShort=S.data.items.filter(it=>it.is_short).length;
+  const counts={feed:S.data.items.length-nShort,shorts:nShort,liked:Object.keys(liked).length,seen:Object.keys(seen).length,sources:S.data.sources.length};
   const tabs=document.getElementById("tabs");
   tabs.replaceChildren(...VIEWS.map(([id,label])=>
     h("a",{class:"tab",href:"#"+id,"aria-current":S.view===id?"page":null,onclick:e=>{e.preventDefault();go(id);}},label,h("i",{},counts[id]))));
@@ -391,7 +394,7 @@ function render(){
   if(S.data.sample) main.append(h("div",{class:"note"},h("b",{},"ข้อมูลตัวอย่าง "),"รายการในหน้านี้สมมติขึ้นเพื่อให้เห็นหน้าตา ชื่อช่องเป็นของจริง คลิปจริงจะเข้ามาหลังเชื่อมกับ GitHub"));
   if(S.view==="sources"){listHost=null;renderSources(main);}
   else{
-    main.append(controls(S.view==="feed"));
+    main.append(controls(isStream()));
     listHost=h("div",{});main.append(listHost);renderList();
     if(keepFocus){const q=document.getElementById("q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
   }
