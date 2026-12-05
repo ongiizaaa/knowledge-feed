@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:29:49Z",
+ "generated_at": "2026-12-05T04:13:43Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,8 +9,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-04T11:29:49Z",
-   "last_ok": "2026-12-04T11:29:49Z",
+   "last_checked": "2026-12-05T04:13:43Z",
+   "last_ok": "2026-12-05T04:13:43Z",
    "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 15,
    "latest_title": "หุ้นเทคฯ P/E ถูกสุดรอบหลายปี...! เปิดข้อมูล Position นักลงทุน & อนาคต AI ปีหน้า | Market Brief",
@@ -24,8 +24,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-04T11:29:49Z",
-   "last_ok": "2026-12-04T11:29:49Z",
+   "last_checked": "2026-12-05T04:13:43Z",
+   "last_ok": "2026-12-05T04:13:43Z",
    "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 19,
    "latest_title": "บัตรใหม่ ไฉไล ใช้ได้ทั่วโลก",
@@ -39,12 +39,12 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-04T11:29:49Z",
-   "last_ok": "2026-12-04T11:29:49Z",
+   "last_checked": "2026-12-05T04:13:43Z",
+   "last_ok": "2026-12-05T04:13:43Z",
    "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
-   "count": 32,
-   "latest_title": "ทำไมการทำหนังให้ดี ถึงต้องเริ่มจาก #ประเสริฐ #แนะนำหนัง #สังคม #WhatsTheฟีดดดด #missiontothemoon",
-   "latest_at": "2026-12-04T09:30:00Z"
+   "count": 35,
+   "latest_title": "รวมพฤติกรรมเสี่ยงโรคหัวใจ #พยาบาลอัญ #สุขภาพ #โรคหัวใจ #WorkSmartHealHarder #missiontothemoon",
+   "latest_at": "2026-12-05T03:00:27Z"
   },
   {
    "id": "youtube-0fa004aba0",
@@ -54,8 +54,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-04T11:29:49Z",
-   "last_ok": "2026-12-04T11:29:49Z",
+   "last_checked": "2026-12-05T04:13:43Z",
+   "last_ok": "2026-12-05T04:13:43Z",
    "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 19,
    "latest_title": "หามุมในการรักษาความเป็นตัวเองแม้ในสถานการณ์ที่ไม่เป็นใจ",
@@ -64,6 +64,45 @@
  ],
  "items": [
   {
+   "id": "yt:zJgyEPSvf6g",
+   "title": "รวมพฤติกรรมเสี่ยงโรคหัวใจ #พยาบาลอัญ #สุขภาพ #โรคหัวใจ #WorkSmartHealHarder #missiontothemoon",
+   "url": "https://www.youtube.com/shorts/zJgyEPSvf6g",
+   "published": "2026-12-05T03:00:27Z",
+   "thumb": "https://i.ytimg.com/vi/zJgyEPSvf6g/mqdefault.jpg",
+   "summary": "รวมพฤติกรรมเสี่ยงที่อาจทำให้เราเป็นโรคหัวใจง่ายขึ้นได้ บางทีอาจเป็นพฤติกรรมที่ซ่อนอยู่ในชีวิตประจำวันของเราก็ได้ . สามารถรับชมคลิป ดูแลสุขภาพหัวใจ ก่อนโรคถามหากับพยาบาลอัญ #Work Smart Heal Harder…",
+   "is_short": true,
+   "views": 164,
+   "source_id": "youtube-5cf0016a5e",
+   "type": "youtube",
+   "first_seen": "2026-12-05T04:13:43Z"
+  },
+  {
+   "id": "yt:EhPJkCB7IK0",
+   "title": "ยิ่งชีวิตก้าวไปข้างหน้า ยิ่งมีเวลาให้พ่อแม่น้อยลง? | What's The ฟีดดดด EP.16",
+   "url": "https://www.youtube.com/watch?v=EhPJkCB7IK0",
+   "published": "2026-12-04T13:00:32Z",
+   "thumb": "https://i.ytimg.com/vi/EhPJkCB7IK0/mqdefault.jpg",
+   "summary": "ยิ่งเราโตขึ้น พ่อแม่ก็ยิ่งแก่ลง แต่เวลาที่เราได้อยู่ด้วยกัน กลับน้อยลงทุกที . จากที่เคยเจอกันทุกวัน อาจเหลือแค่ปีละไม่กี่ครั้ง จนบางทีเราก็ลืมคิดไปว่า จริงๆ แล้วเรายังเหลือเวลา…",
+   "is_short": false,
+   "views": 1204,
+   "source_id": "youtube-5cf0016a5e",
+   "type": "youtube",
+   "first_seen": "2026-12-05T04:13:43Z"
+  },
+  {
+   "id": "yt:MOXEoOT2_-c",
+   "title": "ในวันที่ไม่เหลือทางเลือกจะกู้สถานการณ์อย่างไร? 5 ข้อคิดสอนใจผู้นำ | 5 Minutes Podcast EP.2617",
+   "url": "https://www.youtube.com/watch?v=MOXEoOT2_-c",
+   "published": "2026-12-04T12:00:05Z",
+   "thumb": "https://i.ytimg.com/vi/MOXEoOT2_-c/mqdefault.jpg",
+   "summary": "เมื่อทีมหรือตัวเราเองเจอกับทางเลือก ที่หันไปทางไหนก็ไม่มีความหวัง เราจะเอาชีวิตรอดในภาวะ ที่ไม่เห็นทางไปได้อย่างไร? . โดยพอดแคสต์ 5M ในวันนี้จะพาทุกคน ไปฟังเรื่องราวของกลุ่มนักเดินทางที่ต้องตัดสินใจ…",
+   "is_short": false,
+   "views": 2031,
+   "source_id": "youtube-5cf0016a5e",
+   "type": "youtube",
+   "first_seen": "2026-12-05T04:13:43Z"
+  },
+  {
    "id": "yt:77jMz-qBdRg",
    "title": "ทำไมการทำหนังให้ดี ถึงต้องเริ่มจาก #ประเสริฐ #แนะนำหนัง #สังคม #WhatsTheฟีดดดด #missiontothemoon",
    "url": "https://www.youtube.com/shorts/77jMz-qBdRg",
@@ -71,7 +110,7 @@
    "thumb": "https://i.ytimg.com/vi/77jMz-qBdRg/mqdefault.jpg",
    "summary": "ทำไมการทำหนังให้ดี ถึงต้องเริ่มจากการ ‘เก่งเรื่องคน’ ก่อน? . เปิดเบื้องหลังแนวคิดการทำงานของทีมผู้สร้างภาพยนตร์เรื่อง ‘ประเสริฐ’ ที่ให้ความสำคัญกับสวัสดิการของคนเบื้องหน้าและเบื้องหลังอย่างเท่าเทียม…",
    "is_short": true,
-   "views": 140,
+   "views": 1157,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -84,7 +123,7 @@
    "thumb": "https://i.ytimg.com/vi/s3qZV0mInhI/mqdefault.jpg",
    "summary": "ทำความรู้จักกับบัตรใหม่ล่าสุดที่จะช่วยให้ทุกการใช้จ่ายทั่วโลกของคุณสะดวกและคุ้มค่ากว่าเดิม ไม่ว่าจะเป็นสายเดินทาง สายช้อป หรือคนที่กำลังมองหาตัวช่วยจัดการค่าใช้จ่ายในต่างประเทศ…",
    "is_short": false,
-   "views": 101,
+   "views": 388,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -97,7 +136,7 @@
    "thumb": "https://i.ytimg.com/vi/Cvokoxhw2aE/mqdefault.jpg",
    "summary": "มีไอเดียเยอะมาก แต่สุดท้ายไม่ได้ทำจัดการยังไงดี . Productive แบบไม่รีดพลัง ฟังเต็มๆ ได้ในรายการ “วัย Time งาน” EP. 16 | ปลดล็อกชีวิต Productive แบบไม่ต้องรีดพลังกับ @monahimona…",
    "is_short": true,
-   "views": 253,
+   "views": 707,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -110,7 +149,7 @@
    "thumb": "https://i.ytimg.com/vi/rNEb28BeVI8/mqdefault.jpg",
    "summary": "คนส่วนใหม่ก็ยังชอบกิจกรรมและการมีส่วนร่วม แม้เราจะรู้สึกเหนื่อยจากภาระงานก็ตาม . รับชมคลิป เพื่อนแท้ VS เพื่อนไม่แท้ วัยผู้ใหญ่หา ‘เพื่อนใหม่’ จากไหน? | แอปเท๋ Dinner Talk EP.45 แบบเต็มๆ ได้ที่…",
    "is_short": true,
-   "views": 366,
+   "views": 1079,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -123,7 +162,7 @@
    "thumb": "https://i.ytimg.com/vi/qkD_aipcneg/mqdefault.jpg",
    "summary": "อ่านบนจอทั้งวัน แต่ทำไมจำอะไรไม่ได้เลย อาจเป็นเพราะเรากำลังเจอ Screen Inferiority? . มาดูวิธีเลือกว่าอะไรควรอยู่บนจอ อะไรควรอยู่บนกระดาษ แล้วเก็บโฟกัสของเราไว้ For Your Best Work ด้วย HP Smart Tank…",
    "is_short": true,
-   "views": 324,
+   "views": 586,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -136,7 +175,7 @@
    "thumb": "https://i.ytimg.com/vi/Yt-hqohoXUw/mqdefault.jpg",
    "summary": "\"วันนี้ชีวิตเรามาถูกทางหรือยัง?\" หรือในวันที่โลกหมุนเร็วขึ้นเรื่อยๆ \"เราจะกลายเป็นคนที่โดนคัดทิ้งไหม?\" . ใน Mission To The Moon EP.2793 ชวนทุกคนมานั่งล้อมวงเปิดกล่องตอบคำถามจากทางบ้านแบบจัดเต็ม…",
    "is_short": false,
-   "views": 37451,
+   "views": 50272,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -149,7 +188,7 @@
    "thumb": "https://i.ytimg.com/vi/43wZ4373Nyo/mqdefault.jpg",
    "summary": "ครั้งหนึ่ง การยึดมั่นถือมั่นในคำสั่งของผู้บังคับบัญชา นับเป็นความรับผิดชอบและเกียรติยศอันสูงสุด ของเหล่าทหาร กองกำลัง หรือผู้อยู่ใต้บังคับบัญชา แต่เมื่อโลกเปลี่ยน และทิศทางของผู้คนแปรผันไป…",
    "is_short": false,
-   "views": 2810,
+   "views": 3298,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -162,7 +201,7 @@
    "thumb": "https://i.ytimg.com/vi/elHeXS9DZgk/mqdefault.jpg",
    "summary": "กองทุนลดหย่อนภาษี ซื้อได้เลยจริงหรอ... หรือมีอะไรที่ต้องเช็กก่อน? 👀 . สรุป 3 จุดสำคัญก่อนกดซื้อ ให้วางแผนภาษีปีนี้แบบไม่โป๊ะ! . บนแอป KKP Better มีกองทุนลดหย่อนภาษีที่คัดมาโดยผู้เชี่ยวชาญ…",
    "is_short": true,
-   "views": 92,
+   "views": 103,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -175,7 +214,7 @@
    "thumb": "https://i.ytimg.com/vi/wv3tas8AtfE/mqdefault.jpg",
    "summary": "คิดยังไงกันบ้างกับประโยค “ให้เราในวันพรุ่งนี้เป็นคนจัดการ” . นี่ชีวิตเรายุ่งเหยิงหรอเนี่ย? มาฟังแนวคิดการจัดการชีวิตแบบเต็มๆ ได้ในรายการ “วัย Time งาน” EP. 15 | ทำงานมาเกิน 10 ปี…",
    "is_short": true,
-   "views": 1386,
+   "views": 1529,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -188,7 +227,7 @@
    "thumb": "https://i.ytimg.com/vi/x1clXu53zTE/mqdefault.jpg",
    "summary": "หามุมในการรักษาความเป็นตัวเองแม้ในสถานการณ์ที่ไม่เป็นใจ ฟังเต็มๆ ทาง Youtube The Idea EP.10 เป็นคนที่ใครก็ “อยากคุยด้วย” โดยไม่ฝืนเป็นคนอื่น จากหนังสือ The 11 Laws of Likability #TheIdeaShorts #short",
    "is_short": true,
-   "views": 526,
+   "views": 595,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -201,7 +240,7 @@
    "thumb": "https://i.ytimg.com/vi/cix5y8-wcws/mqdefault.jpg",
    "summary": "ชวนฟังเรื่องเล่าจากประสบการณ์ลี้ลับจากห้องผ่าตัดที่คนทั่วไปอาจไม่เคยรู้มาก่อน . สามารถรับชมคลิป ดูแลสุขภาพหัวใจ ก่อนโรคถามหากับพยาบาลอัญ #Work Smart Heal Harder EP.2773 แบบเต็มๆ ได้ที่ Mission To The…",
    "is_short": true,
-   "views": 26236,
+   "views": 41110,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-03T22:04:15Z"
@@ -214,7 +253,7 @@
    "thumb": "https://i.ytimg.com/vi/kmIpg89eL30/mqdefault.jpg",
    "summary": "สิ้นเดือนเปิดแอปธนาคารดูทีไร เจอรายการที่จำไม่ได้ด้วยซ้ำว่าจ่ายไปตอนไหน บางอย่างซื้อมาใช้ครั้งเดียว บางมื้อจ่ายไปเยอะแต่ไม่ได้อิ่มใจสักเท่าไหร่ . ใน Money Manual EP นี้ คุณน้ำจะชวนทุกคนมาทำ Spending…",
    "is_short": false,
-   "views": 19214,
+   "views": 22699,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -227,7 +266,7 @@
    "thumb": "https://i.ytimg.com/vi/UCQiI9-927Y/mqdefault.jpg",
    "summary": "องค์กรอาจมองหาคนเก่งที่สามารถ ตัดสินใจได้ดีแม้วันที่ต้องเจอกับวิกฤตคับขัน พวกเขาอาจมองหาคนที่เลือกทางออกที่ถูกต้อง ในระยะเวลาอันสั้นเพียงไม่กี่นาที เพื่อลดความสูญเสียให้ได้มากที่สุด…",
    "is_short": false,
-   "views": 3756,
+   "views": 4084,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -240,7 +279,7 @@
    "thumb": "https://i.ytimg.com/vi/0R49UqTm5Cw/mqdefault.jpg",
    "summary": "มี AI มีเครื่องมือเต็มไปหมด แล้วทำไมงานถึงไม่เบาลงเลย? 🤖 . เพราะยิ่งเราเร็วขึ้น งานใหม่ ปัญหาใหม่ และความเครียดใหม่ก็วิ่งเข้ามาเร็วขึ้นตาม . CLEAR YOUR THOUGHTS ไม่ได้สอนให้ทำงานได้มากขึ้น…",
    "is_short": true,
-   "views": 635,
+   "views": 728,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -253,7 +292,7 @@
    "thumb": "https://i.ytimg.com/vi/tFyH1qiPME4/mqdefault.jpg",
    "summary": "",
    "is_short": true,
-   "views": 369,
+   "views": 382,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -266,7 +305,7 @@
    "thumb": "https://i.ytimg.com/vi/muTV0Hk6YKs/mqdefault.jpg",
    "summary": "โค้งสุดท้ายของปี 2026 ตลาดหุ้นโลกปรับฐานลงมาเป็นโอกาสในการทยอยสะสมหรือยัง? และปี 2027 ที่กำลังจะมาถึง นักลงทุนควรปรับพอร์ตอย่างไรเพื่อรับมือกับ 3 ความท้าทายหลักอย่าง High Rate, High Volatility และ…",
    "is_short": false,
-   "views": 1374,
+   "views": 1432,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -279,7 +318,7 @@
    "thumb": "https://i.ytimg.com/vi/OtBxCxDaiGo/mqdefault.jpg",
    "summary": "ใครเคยเป็นบ้าง ซื้อน้ำหอมทั้งที่ไม่เคยดมกลิ่น ? 🤔 พฤติกรรมการซื้อของแบบนี้ เรียกว่าอะไร แล้วธุรกิจต้องจับทางยังไง มาแชร์กัน! #GenZสร้างตัว #TheSecretShorts #short",
    "is_short": true,
-   "views": 825,
+   "views": 850,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -292,7 +331,7 @@
    "thumb": "https://i.ytimg.com/vi/D70DNGCLsbc/mqdefault.jpg",
    "summary": "พอโตขึ้น พลังงานที่เคยมีมากในช่วงวัย 20 ก็หายไป แค่ทำงานก็หมดพลัง จะให้เข้าสังคมมากขึ้นคงไม่ไหว . รับชมคลิป เพื่อนแท้ VS เพื่อนไม่แท้ วัยผู้ใหญ่หา ‘เพื่อนใหม่’ จากไหน? | แอปเท๋ Dinner Talk EP.45…",
    "is_short": true,
-   "views": 2816,
+   "views": 3003,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -344,7 +383,7 @@
    "thumb": "https://i.ytimg.com/vi/pPih9VGzthg/mqdefault.jpg",
    "summary": "ธันวาคมนี้ พัทยาเตรียมรับคนมากถึง 150,000 คน เพราะการมาถึงของการมิวสิกเฟสติวัลระดับโลกอย่าง Tomorrowland ครั้งแรกในไทยที่ Wisdom Valley อาณาจักร 1,400 ไร่ ของครอบครัวทีปสุวรรณ…",
    "is_short": true,
-   "views": 1005,
+   "views": 1037,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-01T11:43:16Z"
@@ -357,7 +396,7 @@
    "thumb": "https://i.ytimg.com/vi/o1D9sztsxYs/mqdefault.jpg",
    "summary": "ธันวาคมนี้ พัทยาเตรียมรับคนมากถึง 150,000 คน เพราะการมาถึงของมิวสิกเฟสติวัลระดับโลกอย่าง Tomorrowland ครั้งแรกในไทยที่ Wisdom Valley อาณาจักร 1,400 ไร่ ของครอบครัวทีปสุวรรณ ที่มีทั้งโรงเรียนนานาชาติ…",
    "is_short": false,
-   "views": 124336,
+   "views": 136327,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-01T11:43:16Z"
@@ -409,7 +448,7 @@
    "thumb": "https://i.ytimg.com/vi/LRIRH6jQYo8/mqdefault.jpg",
    "summary": "จากปัญหาเล็กๆ ในชีวิตประจำวัน สู่การสร้างอาณาจักรธุรกิจยอดขายกว่า 6.4 พันล้านดอลลาร์ SharkNinja แบรนด์ที่หลายครัวเรือนขาดไม่ได้ ทำอย่างไรถึงเปลี่ยน Insight ของผู้บริโภคให้กลายเป็นนวัตกรรมเปลี่ยนโลก?…",
    "is_short": true,
-   "views": 2331,
+   "views": 2361,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -422,7 +461,7 @@
    "thumb": "https://i.ytimg.com/vi/WwtJp7nz4h4/mqdefault.jpg",
    "summary": "เคยสงสัยไหม... ถ้าวันหนึ่งโลกเลิกใช้น้ำมัน จะเกิดอะไรขึ้นบ้าง ? 🤔🌍 คำตอบของคำถามนี้ ซ่อนอยู่ในประวัติศาสตร์การปรับตัวตลอด 48 ปีที่ผ่านมา วันนี้ Whyology จะพาไปเจาะลึก Case Study การปรับตัวของ ปตท…",
    "is_short": true,
-   "views": 2040,
+   "views": 2075,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -461,7 +500,7 @@
    "thumb": "https://i.ytimg.com/vi/_CSZtum_RBI/mqdefault.jpg",
    "summary": "ตรงประเด็น [30 พ.ย. 69] | KKP EDGE ทวีศักดิ์ เผ่าพัลลภ หัวหน้าฝ่ายวิเคราะห์เศรษฐกิจและการลงทุน บริษัทหลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน) #ตลาดหุ้นโลก #เงินเฟ้อ #ลงทุน #หุ้นโลก #หุ้นสหรัฐฯ #Fed…",
    "is_short": false,
-   "views": 2142,
+   "views": 2150,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -474,7 +513,7 @@
    "thumb": "https://i.ytimg.com/vi/7W_Alz5Ajj4/mqdefault.jpg",
    "summary": "วางทุกคำถามที่สงสัยในตัวเราเพื่อทำความรู้จักคนตรงหน้า ฟังเต็มๆ ทาง Youtube The Idea EP.10 เป็นคนที่ใครก็ “อยากคุยด้วย” โดยไม่ฝืนเป็นคนอื่น จากหนังสือ The 11 Laws of Likability #TheIdeaShorts #short",
    "is_short": true,
-   "views": 1186,
+   "views": 1195,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -513,7 +552,7 @@
    "thumb": "https://i.ytimg.com/vi/GvASDIVm_E0/mqdefault.jpg",
    "summary": "ปิดท้ายเดือนพฤศจิกายนแบบสะบักสะบอม! หลังจากกลุ่มเทคโนโลยีและ AI ถูกเทขายอย่างหนักจนดัชนี SOXX ร่วงลงมาแล้ว 40% แถมยังมีประเด็นร้อนของ Jensen Huang และ Nvidia ที่ต้องจับตาอย่างใกล้ชิด Market Brief EP…",
    "is_short": false,
-   "views": 26989,
+   "views": 27062,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -526,7 +565,7 @@
    "thumb": "https://i.ytimg.com/vi/9E2eGUcJpsI/mqdefault.jpg",
    "summary": "ถ้าให้นึกถึงแบรนด์ที่สู้ชีวิตที่สุด ทุกคนนึกถึงใคร ? . วันนี้ Gen Z สร้างตัว มาแชร์ Case Study การพลิกธุรกิจที่เคยติดลบ ให้กลับมามีรายได้ระดับพันล้าน ส่งออกกว่า 60 ประเทศทั่วโลก จะเป็นใคร ไปฟังกัน…",
    "is_short": true,
-   "views": 2484,
+   "views": 2496,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -539,7 +578,7 @@
    "thumb": "https://i.ytimg.com/vi/zVH75EGvs8Y/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 1978,
+   "views": 1991,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -604,7 +643,7 @@
    "thumb": "https://i.ytimg.com/vi/Ulak8AgCe5s/mqdefault.jpg",
    "summary": "หลายคนทุ่มเทกับการหาเงิน เก็บเงิน และลงทุนเพื่อสร้างความมั่งคั่ง แต่เมื่อถึงเวลาต้องใช้เงิน กลับอาจลืมตั้งคำถามว่า สิ่งที่จ่ายไปกำลังสร้างคุณค่าอะไรหรือตอบโจทย์ไหนให้กับชีวิต The Secret Sauce ร่วมกับ…",
    "is_short": false,
-   "views": 615440,
+   "views": 741410,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -617,7 +656,7 @@
    "thumb": "https://i.ytimg.com/vi/dvFEqC3zW8Y/mqdefault.jpg",
    "summary": "หลายคนทุ่มเทกับการหาเงิน เก็บเงิน และลงทุนเพื่อสร้างความมั่งคั่ง แต่เมื่อถึงเวลาต้องใช้เงิน กลับอาจลืมตั้งคำถามว่า สิ่งที่จ่ายไปกำลังสร้างคุณค่าอะไรหรือตอบโจทย์ไหนให้กับชีวิต The Secret Sauce ร่วมกับ…",
    "is_short": true,
-   "views": 12271,
+   "views": 12848,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -656,7 +695,7 @@
    "thumb": "https://i.ytimg.com/vi/xVouE2oRpO0/mqdefault.jpg",
    "summary": "รู้ตัวว่าไม่ใช่ Founder แต่เป็น Investor 📊 ทำความรู้จักตัวตนของคุณเป๊ก เศรณี ชาญวีรกูล พร้อมแนวคิดการลงทุน และมุมมองการค้นหาโอกาสจากสิ่งเรียบง่ายรอบตัว #TheSecretShorts #TheSecretSauce #เป๊กเศรณี…",
    "is_short": true,
-   "views": 2039,
+   "views": 2057,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -682,7 +721,7 @@
    "thumb": "https://i.ytimg.com/vi/Ex5JTtNrk90/mqdefault.jpg",
    "summary": "โลกกำลังแข่งขันกันพัฒนา AI และเทคโนโลยีแห่งอนาคต แต่เบื้องหลังความก้าวหน้าเหล่านี้กลับต้องพึ่งพาแร่หายาก (Rare Earth) ซึ่งการแสวงหาทรัพยากรอาจแลกมาด้วยต้นทุนด้านสิ่งแวดล้อมที่คนอีกฟากหนึ่งต้องแบกรับ…",
    "is_short": false,
-   "views": 79726,
+   "views": 81008,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -695,7 +734,7 @@
    "thumb": "https://i.ytimg.com/vi/75M4rPf2MbA/mqdefault.jpg",
    "summary": "ลองนึกภาพวันที่คุณเกษียณ ไม่ต้องตื่นไปทำงานอีกแล้ว แต่ต้องหยุดคิดทุกเดือนว่าเงินที่มีจะพอใช้ไปถึงเมื่อไร หลายคนเก็บเงินมาทั้งชีวิตและคิดว่าแค่นี้ก็พอ แต่ไม่รู้ว่าเงินก้อนนั้นค่อยๆ…",
    "is_short": false,
-   "views": 16749,
+   "views": 19487,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -734,7 +773,7 @@
    "thumb": "https://i.ytimg.com/vi/iP0bIp7geSI/mqdefault.jpg",
    "summary": "เด็กจบใหม่แบบไหน ที่องค์กรยุคนี้ต้องการตัว ? 👀 พี่เคนบอกว่า ต้องเป็น “เป็ดมีเขี้ยว” 😈🦆 #OneDayWithKen #short",
    "is_short": true,
-   "views": 3561,
+   "views": 3569,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -760,7 +799,7 @@
    "thumb": "https://i.ytimg.com/vi/1M992O36-Zk/mqdefault.jpg",
    "summary": "'ไม่ได้อยากเป็น Apple รายถัดไป แต่อยากเป็น Xiaomi หนึ่งเดียวในโลก' One Day With Ken เอพิโสดนี้ เคน นครินทร์ บินไปปักกิ่ง ใช้เวลา 1 วันเต็มในอาณาจักรของ Xiaomi…",
    "is_short": true,
-   "views": 1384,
+   "views": 1388,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -773,7 +812,7 @@
    "thumb": "https://i.ytimg.com/vi/NRa4dTszbXw/mqdefault.jpg",
    "summary": "จากดินสู่สุขภาพ ฟาร์มที่มากกว่าแค่ปลูกพืช THE SECRET SAUCE ตอนนี้จะพาทุกคนไปหาคำตอบว่า สุขภาพดีที่ยืนยาว จริงๆ แล้วเริ่มต้นจากตรงไหน ตั้งแต่ต้นทาง ดิน น้ำ และอากาศ ผ่านฟาร์ม Amway ที่ Trout Lake West…",
    "is_short": true,
-   "views": 1005,
+   "views": 1012,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -825,7 +864,7 @@
    "thumb": "https://i.ytimg.com/vi/dREsG9UCZ5M/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 2300,
+   "views": 2302,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -851,7 +890,7 @@
    "thumb": "https://i.ytimg.com/vi/4F2R6GB29Ks/mqdefault.jpg",
    "summary": "ตรงประเด็น [23 พ.ย. 69] | KKP EDGE ทวีศักดิ์ เผ่าพัลลภ หัวหน้าฝ่ายวิเคราะห์เศรษฐกิจและการลงทุน บริษัทหลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน) #ตลาดหุ้นโลก #เงินเฟ้อ #ลงทุน #หุ้นโลก #หุ้นสหรัฐฯ #Fed…",
    "is_short": false,
-   "views": 2694,
+   "views": 2696,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -864,7 +903,7 @@
    "thumb": "https://i.ytimg.com/vi/9ZWYeBrym_w/mqdefault.jpg",
    "summary": "Nasdaq ดิ่งหนัก หุ้น AI ถูกเทขาย! ตลาดกำลังส่งสัญญาณอะไร? Market Brief EP. 139 หุ้น AI ร่วงหนัก ทองคำถูกเทขาย Bitcoin ดิ่งตาม! ทำไมสินทรัพย์ที่เคยเคลื่อนไหวต่างทิศทางถึงปรับตัวลงพร้อมกัน?…",
    "is_short": false,
-   "views": 64548,
+   "views": 64596,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -890,7 +929,7 @@
    "thumb": "https://i.ytimg.com/vi/Eb3-MD99bNM/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 3488,
+   "views": 3489,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -929,7 +968,7 @@
    "thumb": "https://i.ytimg.com/vi/DOELfhy-N08/mqdefault.jpg",
    "summary": "",
    "is_short": true,
-   "views": 308,
+   "views": 309,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -955,7 +994,7 @@
    "thumb": "https://i.ytimg.com/vi/LTc6-yFHfPo/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 165,
+   "views": 166,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -968,7 +1007,7 @@
    "thumb": "https://i.ytimg.com/vi/s57fBOdS-Ek/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 1131,
+   "views": 1136,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -981,7 +1020,7 @@
    "thumb": "https://i.ytimg.com/vi/vgA-_HnBmZs/mqdefault.jpg",
    "summary": "วันนี้สภาพัฒน์เผยแพร่ตัวเลข GDP ไตรมาส 3 ว่าเติบโตได้ 2.9% ซึ่งเข้าใกล้ตัวเลขที่รัฐบาลคาดหวังไว้ที่มากกว่า 3% ส่วนหนึ่งเกิดจากการปรับปรุงตัวเลขเศรษฐกิจหลายดัชนีในช่วง 2 เดือนที่ผ่านมา โดย GDP…",
    "is_short": false,
-   "views": 909,
+   "views": 910,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -994,7 +1033,7 @@
    "thumb": "https://i.ytimg.com/vi/f09Bj9Lr2uQ/mqdefault.jpg",
    "summary": "ตรงประเด็น [16 พ.ย. 69] | KKP EDGE ทวีศักดิ์ เผ่าพัลลภ หัวหน้าฝ่ายวิเคราะห์เศรษฐกิจและการลงทุน บริษัทหลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน) #ตลาดหุ้นโลก #เงินเฟ้อ #ลงทุน #หุ้นโลก #หุ้นสหรัฐฯ #Fed…",
    "is_short": false,
-   "views": 2214,
+   "views": 2217,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1007,7 +1046,7 @@
    "thumb": "https://i.ytimg.com/vi/al3Mx1Syjtk/mqdefault.jpg",
    "summary": "ตลาดหุ้นสหรัฐฯ รีบาวด์แรงในสัปดาห์นี้ แต่เบื้องหลังตลาดที่ดูเหมือนฟื้นตัว ความเสี่ยงหลายด้านกำลังเริ่มก่อตัวขึ้นอีกครั้ง ทั้งเงินเฟ้อที่ยังเหนียวแน่น ทิศทางดอกเบี้ย Fed ที่อาจกลับมาเป็นขาขึ้น…",
    "is_short": false,
-   "views": 21407,
+   "views": 21422,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1046,7 +1085,7 @@
    "thumb": "https://i.ytimg.com/vi/MQtfmKz_XUQ/mqdefault.jpg",
    "summary": "หลังจากบริษัทจดทะเบียนไทยทยอยประกาศผลประกอบการไตรมาส 3 กันออกมาแล้ว เราจะพาไปเจาะลึกว่า กลุ่มอุตสาหกรรมไหนมีผลงานโดดเด่น และกลุ่มไหนมีแนวโน้มเติบโตต่อเนื่องในไตรมาส 4 ที่สำคัญ วันนี้เราจะมา…",
    "is_short": false,
-   "views": 680,
+   "views": 681,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1072,7 +1111,7 @@
    "thumb": "https://i.ytimg.com/vi/gXvGIleyUS4/mqdefault.jpg",
    "summary": "หุ้น AI ถูกเทขายหนักหลังเลือกตั้งกลางเทอมสหรัฐฯ ตลาดกำลังกังวลอะไร และราคาหุ้นสะท้อนความเสี่ยงมากเกินไปแล้วหรือยัง? Market Brief EP. 136 สัปดาห์นี้ เราชวนแยก “ปฏิกิริยาระยะสั้นของตลาด” ออกจาก…",
    "is_short": false,
-   "views": 23500,
+   "views": 23506,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1124,7 +1163,7 @@
    "thumb": "https://i.ytimg.com/vi/XJQlG6KYF5M/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 2204,
+   "views": 2211,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1150,7 +1189,7 @@
    "thumb": "https://i.ytimg.com/vi/I51pS5oOm2s/mqdefault.jpg",
    "summary": "Earnings Season! งบดี แต่หุ้นเทคกลับถูกเทขาย! ตลาดกำลังกังวลอะไร—ต้นทุนลงทุน AI ความเสี่ยงด้านเงินทุน หรือความไม่แน่นอนก่อนเลือกตั้งสหรัฐฯ? Market Brief EP. 135 by Aim Martina สัปดาห์นี้…",
    "is_short": false,
-   "views": 27953,
+   "views": 27960,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
@@ -1163,7 +1202,7 @@
    "thumb": "https://i.ytimg.com/vi/CM28bZxQI-c/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 4402,
+   "views": 4404,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"
