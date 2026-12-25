@@ -1,7 +1,16 @@
 {
-"generated_at": "2026-12-25T09:41:40Z",
+"generated_at": "2026-12-25T17:38:20Z",
 "failed": [],
 "items": [
+{
+"id": "a:dd23169fe70c03",
+"cat": "invest",
+"show": "ลงทุนแมน",
+"title": "วิธีหาหุ้น Cash Cow เครื่องจักรผลิตเงินสด จ่ายปันผล เก็บกินได้ยาว  | ลงทุนแมนจะเล่าให้ฟัง",
+"src": "https://feeds.soundcloud.com/stream/2463383703-longtunman-cash-cow.mp3",
+"dur": 673,
+"published": "2026-12-25T12:00:53Z"
+},
 {
 "id": "a:79aa52cc2c620c",
 "cat": "invest",
@@ -262,15 +271,6 @@
 "src": "https://feeds.soundcloud.com/stream/2419382898-longtunman-48-the-briefcase.mp3",
 "dur": 2046,
 "published": "2026-10-19T13:00:48Z"
-},
-{
-"id": "a:21384a0f60987b",
-"cat": "invest",
-"show": "ลงทุนแมน",
-"title": "PODCAST_ลงทุนแมนเล่าให้ฟัง l คูราเซา",
-"src": "https://feeds.soundcloud.com/stream/2419408032-longtunman-podcast-l.mp3",
-"dur": 600,
-"published": "2026-10-15T12:00:23Z"
 },
 {
 "id": "a:5b60ba252065f1",
@@ -1803,6 +1803,15 @@
 "published": "2026-06-20T02:10:41Z"
 },
 {
+"id": "a:95e1fe9175f7ef",
+"cat": "biz",
+"show": "The Secret Sauce",
+"title": "TSS1029 บุก Xiaomi ถึงจีน เจาะลึกนวัตกรรมเบื้องหลังอาณาจักร Human × Car × Home",
+"src": "https://anchor.fm/s/1104e5104/podcast/play/132178270/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F440474925-44100-2-2b23f34b1c2368.mp3",
+"dur": 2567,
+"published": "2026-12-25T11:00:00Z"
+},
+{
 "id": "a:44d4dd9dd4c287",
 "cat": "biz",
 "show": "The Secret Sauce",
@@ -2064,13 +2073,13 @@
 "published": "2026-11-05T11:00:00Z"
 },
 {
-"id": "a:9bcab86ff58b26",
-"cat": "biz",
-"show": "The Secret Sauce",
-"title": "TSS1009 โลกไม่เหมือนเดิมอีกต่อไป ปตท. กับโจทย์อนาคตพลังงานไทย",
-"src": "https://anchor.fm/s/1104e5104/podcast/play/128663491/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2F435729598-44100-2-27c90e49cfaef.mp3",
-"dur": 1596,
-"published": "2026-11-03T10:00:00Z"
+"id": "a:8a1546532fa628",
+"cat": "life",
+"show": "Mission To The Moon",
+"title": "ติดโซลาร์ยังไงให้คุ้ม? ไม่มีเงินก้อน ก็ติดโซลาร์ที่บ้านได้ | MM EP.2806",
+"src": "https://mcdn.podbean.com/mf/web/iewxxx3cemm33a5z/MM2806_Huawei_PODbwb3d.mp3",
+"dur": 1353,
+"published": "2026-12-25T13:00:00Z"
 },
 {
 "id": "a:976a558bd98e01",
@@ -2332,15 +2341,6 @@
 "src": "https://mcdn.podbean.com/mf/web/8p8rvzrpgqzzih33/7_MM_Podcast_Longplay8vjrb.mp3",
 "dur": 16786,
 "published": "2026-11-07T13:00:00Z"
-},
-{
-"id": "a:9cf7d176dc2650",
-"cat": "life",
-"show": "Mission To The Moon",
-"title": "จะไปเป้าใหญ่ ต้องเริ่มจากงานเล็ก บทเรียนจาก The Shawshank Redemption | MM EP.2778",
-"src": "https://mcdn.podbean.com/mf/web/8azpafjain7qxjba/MM2778_POD.mp3",
-"dur": 2517,
-"published": "2026-11-06T13:00:00Z"
 }
 ]
 }
