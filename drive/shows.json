@@ -1,0 +1,16 @@
+{
+  "episodes_per_show": 30,
+  "shows": [
+    {"cat":"invest","name":"ลงทุนแมน","url":"https://feeds.soundcloud.com/users/soundcloud:users:915879652/sounds.rss"},
+    {"cat":"invest","name":"Finnomena Podcast","url":"https://feed.podbean.com/finnomena/feed.xml"},
+    {"cat":"ai","name":"The Artificial Intelligence Show (อังกฤษ)","url":"https://feeds.captivate.fm/theartificialintelligenceshow/"},
+    {"cat":"kid","name":"รักลูก PODCAST","url":"https://anchor.fm/s/4d896cbc/podcast/rss"},
+    {"cat":"kid","name":"PedsDocTalk (อังกฤษ)","url":"https://feeds.megaphone.fm/FAMM2866220157"},
+    {"cat":"slide","name":"The Presentation Podcast (อังกฤษ)","url":"https://rss.libsyn.com/shows/78659/destinations/357614.xml"},
+    {"cat":"slide","name":"Presentation Thinking (อังกฤษ)","url":"https://api.substack.com/feed/podcast/2714605.rss"},
+    {"cat":"slide","name":"Next Slide Please (อังกฤษ)","url":"https://api.riverside.com/hosting/K0paafVK.rss"},
+    {"cat":"biz","name":"The Secret Sauce","url":"https://anchor.fm/s/1104e5104/podcast/rss"},
+    {"cat":"life","name":"Mission To The Moon","url":"https://feed.podbean.com/missiontothemoonmm/feed.xml"}
+  ],
+  "youtube": {"KKP EDGE":"invest","Aim Martina":"invest"}
+}

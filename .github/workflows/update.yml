@@ -9,6 +9,8 @@ on:
     paths:
       - sources.json
       - fetch.py
+      - drive/shows.json
+      - drive/fetch_audio.py
       - .github/workflows/update.yml
 
 permissions:
@@ -28,6 +30,10 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python3 fetch.py
+
+      - name: Fetch podcast audio for drive/
+        if: always()
+        run: python3 drive/fetch_audio.py
 
       - name: Commit new data
         if: always()
