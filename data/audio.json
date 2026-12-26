@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T02:54:23Z",
+"generated_at": "2026-12-26T16:49:50Z",
 "failed": [],
 "items": [
 {
@@ -1803,6 +1803,15 @@
 "published": "2026-06-20T02:10:41Z"
 },
 {
+"id": "a:66fd1a474a3b04",
+"cat": "biz",
+"show": "The Secret Sauce",
+"title": "RW6 ปี 2027 วางแผนการเงินอย่างไร ให้เงินทำงาน สู่ความมั่งคั่งและอิสรภาพชีวิต",
+"src": "https://anchor.fm/s/1104e5104/podcast/play/132241774/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F440556339-44100-2-1f0b97ae41fb68.mp3",
+"dur": 2953,
+"published": "2026-12-26T11:00:01Z"
+},
+{
 "id": "a:95e1fe9175f7ef",
 "cat": "biz",
 "show": "The Secret Sauce",
@@ -2062,15 +2071,6 @@
 "src": "https://anchor.fm/s/1104e5104/podcast/play/128965813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F436113713-44100-2-b26ad220958ac8.mp3",
 "dur": 1935,
 "published": "2026-11-07T02:05:05Z"
-},
-{
-"id": "a:8747a8eef844ea",
-"cat": "biz",
-"show": "The Secret Sauce",
-"title": "TSS1010 ถอดรหัส 5 ไม้ตายจาก \"จงรักดี\" เอเจนซีผู้อยู่เบื้องหลังแคมเปญไวรัลระดับประเทศ",
-"src": "https://anchor.fm/s/1104e5104/podcast/play/128603263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435648786-44100-2-c1fde774e88e2.mp3",
-"dur": 1631,
-"published": "2026-11-05T11:00:00Z"
 },
 {
 "id": "a:8a1546532fa628",
