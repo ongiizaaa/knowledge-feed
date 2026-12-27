@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T16:49:50Z",
+"generated_at": "2026-12-27T02:27:46Z",
 "failed": [],
 "items": [
 {
@@ -2073,6 +2073,15 @@
 "published": "2026-11-07T02:05:05Z"
 },
 {
+"id": "a:8dc75af250367e",
+"cat": "life",
+"show": "Mission To The Moon",
+"title": "กลไกลวงความสนใจ ที่ขโมยชีวิตไปทีละนาที #สรุปหนังสือ The Sirens' Call | MM EP.2807",
+"src": "https://mcdn.podbean.com/mf/web/yyn2m4idtsm5ibtk/MM2807_POD.mp3",
+"dur": 2998,
+"published": "2026-12-26T13:00:00Z"
+},
+{
 "id": "a:8a1546532fa628",
 "cat": "life",
 "show": "Mission To The Moon",
@@ -2332,15 +2341,6 @@
 "src": "https://mcdn.podbean.com/mf/web/96umjprkxsixu2jb/MM2779_POD7muyx.mp3",
 "dur": 3062,
 "published": "2026-11-10T13:00:00Z"
-},
-{
-"id": "a:ec0aa825b19661",
-"cat": "life",
-"show": "Mission To The Moon",
-"title": "7 พอดแคสต์ วิชาเปลี่ยนชีวิต เมื่ออุปสรรคบีบให้เราต้องโต #สรุปหนังสือ | MM Podcast Longplay",
-"src": "https://mcdn.podbean.com/mf/web/8p8rvzrpgqzzih33/7_MM_Podcast_Longplay8vjrb.mp3",
-"dur": 16786,
-"published": "2026-11-07T13:00:00Z"
 }
 ]
 }
