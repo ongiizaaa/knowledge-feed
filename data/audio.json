@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T02:27:46Z",
+"generated_at": "2026-12-27T17:20:31Z",
 "failed": [],
 "items": [
 {
@@ -1803,6 +1803,15 @@
 "published": "2026-06-20T02:10:41Z"
 },
 {
+"id": "a:a4da4a1b7c4cb0",
+"cat": "biz",
+"show": "The Secret Sauce",
+"title": "TSS1030 เบื้องหลัง ‘เนเน่’ จากเด็กภูเก็ต กลายเป็นร็อกสตาร์ขวัญใจคนทั้งโลกได้อย่างไร?",
+"src": "https://anchor.fm/s/1104e5104/podcast/play/132245861/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F440562260-44100-2-4b0eae8f83db18.mp3",
+"dur": 3649,
+"published": "2026-12-27T11:00:00Z"
+},
+{
 "id": "a:66fd1a474a3b04",
 "cat": "biz",
 "show": "The Secret Sauce",
@@ -2062,15 +2071,6 @@
 "src": "https://anchor.fm/s/1104e5104/podcast/play/128968025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F436116581-44100-2-5c8a821c2b8a4.mp3",
 "dur": 3690,
 "published": "2026-11-07T10:55:01Z"
-},
-{
-"id": "a:946c5284f5a3f4",
-"cat": "biz",
-"show": "The Secret Sauce",
-"title": "TSS1011 เทรนด์ Content Creator 2027 โอกาสอยู่ตรงไหน โอ๊ต โคตรคูล, ป๋าเต็ด, บาส Go Went Go, โค้ดดี้ GoodDay",
-"src": "https://anchor.fm/s/1104e5104/podcast/play/128965813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F436113713-44100-2-b26ad220958ac8.mp3",
-"dur": 1935,
-"published": "2026-11-07T02:05:05Z"
 },
 {
 "id": "a:8dc75af250367e",
