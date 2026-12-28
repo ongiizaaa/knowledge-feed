@@ -1,7 +1,16 @@
 {
-"generated_at": "2026-12-28T02:46:40Z",
+"generated_at": "2026-12-28T21:26:57Z",
 "failed": [],
 "items": [
+{
+"id": "a:37b44bf494bc88",
+"cat": "invest",
+"show": "ลงทุนแมน",
+"title": "ปี 2027 อาหารแพง เศรษฐกิจโตต่ำ คนไทยต้องเจออะไรอีกบ้าง ? | TALK ลงทุนแมน",
+"src": "https://feeds.soundcloud.com/stream/2465212737-longtunman-2027-talk-1.mp3",
+"dur": 2451,
+"published": "2026-12-28T13:00:13Z"
+},
 {
 "id": "a:dd23169fe70c03",
 "cat": "invest",
@@ -264,13 +273,22 @@
 "published": "2026-10-21T12:00:28Z"
 },
 {
-"id": "a:55bdb164bb2002",
+"id": "a:48939db7ffd07a",
 "cat": "invest",
-"show": "ลงทุนแมน",
-"title": "48 ปี ปตท. กับโจทย์พลังงานที่ไม่เหมือนเดิม | THE BRIEFCASE",
-"src": "https://feeds.soundcloud.com/stream/2419382898-longtunman-48-the-briefcase.mp3",
-"dur": 2046,
-"published": "2026-10-19T13:00:48Z"
+"show": "Finnomena Podcast",
+"title": "'ลุงโฉลก' มุมมองลงทุนปี 2027 'ทองคำ-BTC-SET' - The Investo 28/12/69",
+"src": "https://mcdn.podbean.com/mf/web/5xn2m29hk9b4nqxn/_2027_-BTC-SET_-_The_Investo_2812697jnda.mp3",
+"dur": 2535,
+"published": "2026-12-28T14:00:00Z"
+},
+{
+"id": "a:8756c493c0a2ae",
+"cat": "invest",
+"show": "Finnomena Podcast",
+"title": "เรือรบสหรัฐฯ โผล่นอกชายฝั่งคิวบา สภาฯ กังวลเปิดปฏิบัติการทางทหาร Morning Brief 28/12/2026",
+"src": "https://mcdn.podbean.com/mf/web/z2wf9d3ym7en42re/_l_Morning_Brief_28_12_2026awg4w.mp3",
+"dur": 3878,
+"published": "2026-12-28T03:45:58Z"
 },
 {
 "id": "a:5b60ba252065f1",
@@ -523,24 +541,6 @@
 "src": "https://mcdn.podbean.com/mf/web/2ap9arqgg5aqf98k/The_Investo_x_UOBAM_03126985z2e.mp3",
 "dur": 2352,
 "published": "2026-12-03T14:00:00Z"
-},
-{
-"id": "a:b706b5968b085b",
-"cat": "invest",
-"show": "Finnomena Podcast",
-"title": "TISCO OMAKASE EXTRA FUND คัดกองทุนคุณภาพ เสิร์ฟทุกโอกาสการลงทุน",
-"src": "https://mcdn.podbean.com/mf/web/bxguq39kpbuzydre/Podcast_EP59b42f1.mp3",
-"dur": 2503,
-"published": "2026-12-03T12:00:00Z"
-},
-{
-"id": "a:06cc456967b82f",
-"cat": "invest",
-"show": "Finnomena Podcast",
-"title": "สงครามยูเครน ยังไม่นิ่ง! เสี่ยงลุกลาม ทรัมป์เร่งเจรจา Morning Brief 03/12/2026",
-"src": "https://mcdn.podbean.com/mf/web/j833nvgdwekab4br/PodcastPodbean_03_12_2026.mp3",
-"dur": 4620,
-"published": "2026-12-03T02:49:25Z"
 },
 {
 "id": "a:3d21ef57222648",
@@ -1083,6 +1083,15 @@
 "published": "2024-04-24T23:00:00Z"
 },
 {
+"id": "a:f631f2a7d41dcb",
+"cat": "kid",
+"show": "PedsDocTalk (อังกฤษ)",
+"title": "The Follow-Up: Conscious Parenting",
+"src": "https://pdst.fm/e/tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL5170857331.mp3",
+"dur": 718,
+"published": "2026-12-28T07:00:00Z"
+},
+{
 "id": "a:8ab5c0265b9e7b",
 "cat": "kid",
 "show": "PedsDocTalk (อังกฤษ)",
@@ -1342,15 +1351,6 @@
 "src": "https://pdst.fm/e/tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL3157091441.mp3",
 "dur": 2786,
 "published": "2026-09-16T06:00:00Z"
-},
-{
-"id": "a:187906bdd07ea3",
-"cat": "kid",
-"show": "PedsDocTalk (อังกฤษ)",
-"title": "The Follow-Up: How to Wean",
-"src": "https://pdst.fm/e/tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL5493103145.mp3",
-"dur": 755,
-"published": "2026-09-14T06:00:00Z"
 },
 {
 "id": "a:601baac646fd49",
@@ -1803,6 +1803,15 @@
 "published": "2026-06-20T02:10:41Z"
 },
 {
+"id": "a:e87f671ce79470",
+"cat": "biz",
+"show": "The Secret Sauce",
+"title": "TSS1031 เม้าท์มอย 7 บ.ก. THE STANDARD 10 เรื่องใหญ่เขย่าโลก-ไทย 2027",
+"src": "https://anchor.fm/s/1104e5104/podcast/play/132402268/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440762472-44100-2-cf765e27bb346.mp3",
+"dur": 6038,
+"published": "2026-12-28T11:00:00Z"
+},
+{
 "id": "a:a4da4a1b7c4cb0",
 "cat": "biz",
 "show": "The Secret Sauce",
@@ -2064,13 +2073,13 @@
 "published": "2026-11-08T04:00:00Z"
 },
 {
-"id": "a:81f09c215b9101",
-"cat": "biz",
-"show": "The Secret Sauce",
-"title": "RW4 สร้างความมั่งคั่งไว้ แต่ไม่วางแผน? ส่งต่อมรดกอย่างไร ไม่ให้พลาด",
-"src": "https://anchor.fm/s/1104e5104/podcast/play/128968025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F436116581-44100-2-5c8a821c2b8a4.mp3",
-"dur": 3690,
-"published": "2026-11-07T10:55:01Z"
+"id": "a:8a8c5aa77cebf3",
+"cat": "life",
+"show": "Mission To The Moon",
+"title": "ตั้งเป้าหมายอย่างไรไม่ให้ล้มเลิกกลางทาง? พร้อม 7 ปณิธานปี 2027 ของรวิศ | MM EP.2808",
+"src": "https://mcdn.podbean.com/mf/web/urcirza3k7nebfag/MM2808_Podcast.mp3",
+"dur": 1985,
+"published": "2026-12-28T13:00:00Z"
 },
 {
 "id": "a:8dc75af250367e",
@@ -2332,15 +2341,6 @@
 "src": "https://mcdn.podbean.com/mf/web/85h2xrezwp5x9mhh/MM2780_POD.mp3",
 "dur": 2543,
 "published": "2026-11-11T13:00:00Z"
-},
-{
-"id": "a:d43dd5f81b6188",
-"cat": "life",
-"show": "Mission To The Moon",
-"title": "ล้มเป็นพันครั้ง แต่ไม่ยอมแพ้ กับคุณกระทิง พูนผล | Mission To The Moon EP.2779",
-"src": "https://mcdn.podbean.com/mf/web/96umjprkxsixu2jb/MM2779_POD7muyx.mp3",
-"dur": 3062,
-"published": "2026-11-10T13:00:00Z"
 }
 ]
 }
