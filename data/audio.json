@@ -1,7 +1,16 @@
 {
-"generated_at": "2026-12-29T04:37:58Z",
+"generated_at": "2026-12-29T18:44:30Z",
 "failed": [],
 "items": [
+{
+"id": "a:e5b9209fa021f5",
+"cat": "invest",
+"show": "ลงทุนแมน",
+"title": "เบื้องหลัง สยามพารากอน ไอคอนสยาม ทำไมแบรนด์หรูระดับโลก แย่งกันปักหมุด ? | ลงทุนแมนจะเล่าให้ฟัง",
+"src": "https://feeds.soundcloud.com/stream/2465975235-longtunman-00vwtm8unn01.mp3",
+"dur": 453,
+"published": "2026-12-29T12:00:13Z"
+},
 {
 "id": "a:37b44bf494bc88",
 "cat": "invest",
@@ -264,13 +273,22 @@
 "published": "2026-10-22T12:00:58Z"
 },
 {
-"id": "a:22ffaedcccefd0",
+"id": "a:1fee3a304e9df3",
 "cat": "invest",
-"show": "ลงทุนแมน",
-"title": "ทำไม เศรษฐกิจยุโรป โตแค่ปีละ 1 % แต่ตลาดหุ้น All-Time High ? | ลงทุนแมนจะเล่าให้ฟัง",
-"src": "https://feeds.soundcloud.com/stream/2423181885-longtunman-1-all-time-high.mp3",
-"dur": 474,
-"published": "2026-10-21T12:00:28Z"
+"show": "Finnomena Podcast",
+"title": "ทองคำปี 2027 หมดข่าวร้าย ลุ้นเป็นขาขึ้น แต่ยังไม่พ้นดอย - The Investo 29/12/69",
+"src": "https://mcdn.podbean.com/mf/web/qkia6i7qxbsp4uye/_2027_-_The_Investo_2912699i2ah.mp3",
+"dur": 1833,
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"id": "a:79362f04fcf6e7",
+"cat": "invest",
+"show": "Finnomena Podcast",
+"title": "สรุปข่าวสำคัญแห่งปี 2026 ครบทุกเดือน Morning Brief 29/12/2026",
+"src": "https://mcdn.podbean.com/mf/web/fd5sxzxvh9mqk5ya/_2026_Morning_Brief_29_12_20267ekxm.mp3",
+"dur": 4345,
+"published": "2026-12-29T05:42:04Z"
 },
 {
 "id": "a:48939db7ffd07a",
@@ -523,24 +541,6 @@
 "src": "https://mcdn.podbean.com/mf/web/zvgkvy8mec5y586w/PodcastPodbean_08_12_2026.mp3",
 "dur": 4275,
 "published": "2026-12-08T02:34:24Z"
-},
-{
-"id": "a:f38eb9addda877",
-"cat": "invest",
-"show": "Finnomena Podcast",
-"title": "AI จ่อเจาะรหัสทั้งโลก! หุ้นไซเบอร์พุ่ง Bitcoin ดิ่งต่ำสุดรอบ 2 ปี Morning Brief 04/12/2026",
-"src": "https://mcdn.podbean.com/mf/web/usdjjfn5wfy29t73/PodcastPodbean_04_12_2026.mp3",
-"dur": 5768,
-"published": "2026-12-04T03:00:51Z"
-},
-{
-"id": "a:fddcba868642f3",
-"cat": "invest",
-"show": "Finnomena Podcast",
-"title": "ตลาดผันผวน เงินเกษียณต้องรับมืออย่างไร? วางแผนลงทุนให้เงินอยู่กับเราได้นานขึ้น - The Investo 03/12/69",
-"src": "https://mcdn.podbean.com/mf/web/2ap9arqgg5aqf98k/The_Investo_x_UOBAM_03126985z2e.mp3",
-"dur": 2352,
-"published": "2026-12-03T14:00:00Z"
 },
 {
 "id": "a:3d21ef57222648",
@@ -1803,6 +1803,15 @@
 "published": "2026-06-20T02:10:41Z"
 },
 {
+"id": "a:5f9502d47c602e",
+"cat": "biz",
+"show": "The Secret Sauce",
+"title": "TSS1032 โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
+"src": "https://anchor.fm/s/1104e5104/podcast/play/132512730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440910633-44100-2-38d8f0b95517a.mp3",
+"dur": 2287,
+"published": "2026-12-29T10:22:29Z"
+},
+{
 "id": "a:e87f671ce79470",
 "cat": "biz",
 "show": "The Secret Sauce",
@@ -2064,13 +2073,13 @@
 "published": "2026-11-11T11:00:00Z"
 },
 {
-"id": "a:d367b701122080",
-"cat": "biz",
-"show": "The Secret Sauce",
-"title": "IDEA10 เป็นคนที่ใครก็ “อยากคุยด้วย” โดยไม่ฝืนเป็นคนอื่น จากหนังสือ The 11 Laws of Likability",
-"src": "https://anchor.fm/s/1104e5104/podcast/play/129027366/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436189376-44100-2-cb87f36ead186.mp3",
-"dur": 1446,
-"published": "2026-11-08T04:00:00Z"
+"id": "a:163c23d23857ed",
+"cat": "life",
+"show": "Mission To The Moon",
+"title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | MM EP.2809",
+"src": "https://mcdn.podbean.com/mf/web/34nh76bqqjqgcchq/MM2809_Podcast.mp3",
+"dur": 2542,
+"published": "2026-12-29T16:44:56Z"
 },
 {
 "id": "a:8a8c5aa77cebf3",
@@ -2332,15 +2341,6 @@
 "src": "https://mcdn.podbean.com/mf/web/6xierjt37jem9d6j/MMEP2781.mp3",
 "dur": 2870,
 "published": "2026-11-12T13:00:00Z"
-},
-{
-"id": "a:43b91f8ef00bc6",
-"cat": "life",
-"show": "Mission To The Moon",
-"title": "คนที่สร้างโอกาสเก่ง เขามีวิธีคิดอย่างไร? บทเรียนจาก Tina Seelig | MM EP.2780",
-"src": "https://mcdn.podbean.com/mf/web/85h2xrezwp5x9mhh/MM2780_POD.mp3",
-"dur": 2543,
-"published": "2026-11-11T13:00:00Z"
 }
 ]
 }
