@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:44:26Z",
+ "generated_at": "2026-12-30T03:27:09Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,8 +9,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-29T18:44:26Z",
-   "last_ok": "2026-12-29T18:44:26Z",
+   "last_checked": "2026-12-30T03:27:09Z",
+   "last_ok": "2026-12-30T03:27:09Z",
    "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
@@ -22,11 +22,10 @@
    "name": "KKP EDGE",
    "url": "https://www.youtube.com/@KKPEDGE",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-29T18:44:26Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T03:27:09Z",
    "last_ok": "2026-12-29T18:44:26Z",
-   "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
    "latest_at": "2026-12-21T05:30:12Z"
@@ -37,11 +36,10 @@
    "name": "Mission To The Moon",
    "url": "https://www.youtube.com/@MissionToTheMoonMedia",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-29T18:44:26Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T03:27:09Z",
    "last_ok": "2026-12-29T18:44:26Z",
-   "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
    "count": 60,
    "latest_title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | Mission To The Moon EP.2809",
    "latest_at": "2026-12-29T13:00:00Z"
@@ -52,11 +50,10 @@
    "name": "THE SECRET SAUCE",
    "url": "https://www.youtube.com/@TheSecretSauceTH",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-29T18:44:26Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T03:27:09Z",
    "last_ok": "2026-12-29T18:44:26Z",
-   "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
    "latest_at": "2026-12-29T11:50:34Z"
@@ -578,7 +575,7 @@
    "thumb": "https://i.ytimg.com/vi/RrAvWK-adPI/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 4999,
+   "views": 5154,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-24T17:39:13Z"
@@ -760,7 +757,7 @@
    "thumb": "https://i.ytimg.com/vi/QTCC_oRsTNo/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 3420,
+   "views": 3441,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-22T17:56:21Z"
@@ -1007,7 +1004,7 @@
    "thumb": "https://i.ytimg.com/vi/RYvwI4i3CfE/mqdefault.jpg",
    "summary": "มองถูกเทรนด์ ลงทุนถูกประเทศ แต่ทำไมพอร์ตยังขาดทุน? ปี 2026 ให้อะไรเป็นบทเรียนกับเรา และการปรับฐานของตลาดกำลังเปิดโอกาสอะไรสำหรับปี 2027? Market Brief EP. 143 Market Brief EP. 142 เทปส่งท้ายปี…",
    "is_short": false,
-   "views": 22242,
+   "views": 22273,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-20T16:03:49Z"
@@ -1163,7 +1160,7 @@
    "thumb": "https://i.ytimg.com/vi/tsH4QRFBkTg/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 10284,
+   "views": 10779,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-18T16:43:06Z"
@@ -1358,7 +1355,7 @@
    "thumb": "https://i.ytimg.com/vi/Ob2f1BXbm1A/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 6785,
+   "views": 6794,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-16T20:14:49Z"
@@ -1475,7 +1472,7 @@
    "thumb": "https://i.ytimg.com/vi/p8bjZ03T0Gw/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 8976,
+   "views": 9033,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-15T08:32:02Z"
@@ -1553,7 +1550,7 @@
    "thumb": "https://i.ytimg.com/vi/hbwngVOksyM/mqdefault.jpg",
    "summary": "สัญญาณเตือนหุ้น AI! เมื่อความเสี่ยงกำลังเปลี่ยนจาก Valuation Risk สู่ Financing Risk Market Brief EP. 142 OpenAI กำลังเผชิญความท้าทายจากรายได้ที่เติบโตต่ำกว่าเป้าหมาย การแข่งขันที่รุนแรงขึ้นจาก…",
    "is_short": false,
-   "views": 23515,
+   "views": 23519,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-14T02:25:39Z"
@@ -1683,7 +1680,7 @@
    "thumb": "https://i.ytimg.com/vi/Sz4rwMpBW3w/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 1036,
+   "views": 1041,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-11T04:19:28Z"
@@ -1800,7 +1797,7 @@
    "thumb": "https://i.ytimg.com/vi/mjN9bmVSxYU/mqdefault.jpg",
    "summary": "คืนวันศุกร์ที่ 4 ธ.ค. กลายเป็นคืนที่หุ้นกลุ่ม AI ถูกเทขายอย่างหนักจนกำไรทั้งสัปดาห์หายหมด จากข่าวร้ายที่ถาโถมเข้ามาพร้อมกัน ทั้งตัวเลขการจ้างงานสหรัฐฯ ที่ติดลบ ปัญหาการส่งงบของ Nvidia…",
    "is_short": false,
-   "views": 25810,
+   "views": 25812,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-08T00:27:02Z"
