@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:20:42Z",
+ "generated_at": "2026-12-30T06:35:17Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,7 +9,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:20:42Z",
+   "last_checked": "2026-12-30T06:35:17Z",
    "last_ok": "2026-12-30T04:55:32Z",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
@@ -23,7 +23,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:20:42Z",
+   "last_checked": "2026-12-30T06:35:17Z",
    "last_ok": "2026-12-30T05:01:48Z",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
@@ -37,7 +37,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:20:42Z",
+   "last_checked": "2026-12-30T06:35:17Z",
    "last_ok": "2026-12-30T05:09:54Z",
    "count": 60,
    "latest_title": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 #missiontothemoon #ClearYourThoughts",
@@ -49,11 +49,10 @@
    "name": "THE SECRET SAUCE",
    "url": "https://www.youtube.com/@TheSecretSauceTH",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T05:20:42Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T06:35:17Z",
    "last_ok": "2026-12-30T05:20:42Z",
-   "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
    "latest_at": "2026-12-29T11:50:34Z"
