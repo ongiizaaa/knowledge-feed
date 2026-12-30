@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:44:45Z",
+ "generated_at": "2026-12-30T04:55:32Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -7,10 +7,11 @@
    "name": "Aim Martina",
    "url": "https://www.youtube.com/@AimMartina",
    "enabled": true,
-   "ok": false,
-   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:44:45Z",
-   "last_ok": "2026-12-30T03:27:09Z",
+   "ok": true,
+   "error": "",
+   "last_checked": "2026-12-30T04:55:32Z",
+   "last_ok": "2026-12-30T04:55:32Z",
+   "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
    "latest_at": "2026-12-24T12:57:08Z"
@@ -21,11 +22,10 @@
    "name": "KKP EDGE",
    "url": "https://www.youtube.com/@KKPEDGE",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T04:44:45Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T04:55:32Z",
    "last_ok": "2026-12-30T04:44:45Z",
-   "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
    "latest_at": "2026-12-21T05:30:12Z"
@@ -38,7 +38,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:44:45Z",
+   "last_checked": "2026-12-30T04:55:32Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | Mission To The Moon EP.2809",
@@ -52,7 +52,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:44:45Z",
+   "last_checked": "2026-12-30T04:55:32Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
@@ -575,7 +575,7 @@
    "thumb": "https://i.ytimg.com/vi/RrAvWK-adPI/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 5154,
+   "views": 5211,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-24T17:39:13Z"
@@ -757,7 +757,7 @@
    "thumb": "https://i.ytimg.com/vi/QTCC_oRsTNo/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 3441,
+   "views": 3500,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-22T17:56:21Z"
@@ -1160,7 +1160,7 @@
    "thumb": "https://i.ytimg.com/vi/tsH4QRFBkTg/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 10779,
+   "views": 10919,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-18T16:43:06Z"
@@ -1472,7 +1472,7 @@
    "thumb": "https://i.ytimg.com/vi/p8bjZ03T0Gw/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 9033,
+   "views": 9102,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-15T08:32:02Z"
