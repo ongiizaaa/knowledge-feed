@@ -113,7 +113,7 @@ function load(o){for(const k in S)if(o&&o[k]!==undefined&&typeof o[k]===typeof S
 try{load(JSON.parse(localStorage.getItem(KEY)))}catch{load({})}
 let warned=0;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{if(!warned++)say('เบราว์เซอร์นี้ไม่ยอมให้จำจุดที่ค้าง')}};
 
-let feed=[], W={}, day=new Date().getDay(), seenDay=day, item=null, playing=false, yt=null, ytReady=false, ytId='', lock=null, fails=0, loaded=false, tab='q', chip='', max=24;
+let feed=[], W={}, day=new Date().getDay(), seenDay=day, tried='', item=null, playing=false, yt=null, ytReady=false, ytId='', lock=null, fails=0, loaded=false, tab='q', chip='', max=24;
 const au=$('au'), say=t=>$('msg').textContent=t||'', cat=()=>S.sch[day];
 const fmt=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x};
 // ตอนเดียวกันที่มีทั้งวิดีโอและเสียง นับว่าฟังแล้วพร้อมกัน
@@ -196,7 +196,7 @@ function pick(i){if(item?.id!==i?.id){stop();const p=item&&P();if(p?.d&&p.t/p.d>
 function start(){
   if(!item)return;say('');const p=P(), at=p.d&&p.d-p.t<15?0:p.t;
   if(item.kind==='link'){const l=item.les?.find(l=>!l.ok&&l.u);window.open(l?l.u:item.src,'_blank','noopener');return}
-  if(item.kind==='yt'){if(ytReady&&ytId===item.id){yt.playVideo();setTimeout(()=>{if(item?.kind==='yt'&&!playing&&yt.getPlayerState?.()!==3)say('แตะปุ่มเล่นบนวิดีโออีกครั้ง')},3500)}else say('กำลังโหลดวิดีโอ แตะเล่นอีกครั้ง');return}
+  if(item.kind==='yt'){if(ytReady&&ytId===item.id){tried=item.id;yt.playVideo();setTimeout(()=>{if(item?.kind==='yt'&&!playing&&yt.getPlayerState?.()!==3)say('แตะปุ่มเล่นบนวิดีโอ ถ้ายังไม่เล่นให้แตะข้ามคลิป')},3500)}else say('กำลังโหลดวิดีโอ แตะเล่นอีกครั้ง');return}
   if(au.dataset.id!==item.id){au.dataset.id=item.id;au.src=item.src;const id=item.id;au.onloadedmetadata=()=>{if(au.dataset.id===id&&at>0)au.currentTime=at;au.playbackRate=S.speed}}
   au.defaultPlaybackRate=S.speed;au.playbackRate=S.speed;
   au.play().catch(e=>{if(e.name==='NotAllowedError'){set(false);say('แตะปุ่มเล่นเพื่อเริ่ม')}});meta();
@@ -206,11 +206,11 @@ function meta(){if(!('mediaSession'in navigator))return;const m=navigator.mediaS
 function seekTo(t){t=Math.max(0,t);const p=P();if(p.d)t=Math.min(t,p.d-1);mark(t,p.d);if(item.kind==='audio'&&au.dataset.id===item.id)au.currentTime=t;if(item.kind==='yt'&&ytReady&&ytId===item.id){if(playing)yt.seekTo(t,true);else yt.cueVideoById({videoId:item.vid,startSeconds:t})}}
 const seek=n=>item&&seekTo(P().t+n);
 function ended(){if(!item)return;setDone(item,true);fails=0;const d=new Date().getDay();if(d!==seenDay)seenDay=day=d;advance(true)}
-function advance(p){item=null;playing=false;const n=autoNext();pick(n);if(p&&n&&n.kind!=='link')n.kind==='yt'&&ytReady?yt.loadVideoById({videoId:n.vid,startSeconds:P().t}):start();else wake(false)}
+function advance(p){item=null;playing=false;const n=autoNext();pick(n);if(p&&n&&n.kind!=='link')n.kind==='yt'&&ytReady?(tried=n.id,yt.loadVideoById({videoId:n.vid,startSeconds:P().t})):start();else wake(false)}
 // ข้าม = ยังไม่นับว่าฟังจบ คลิปที่ฟังค้างกลับไปหาได้ในแท็บ "ฟังค้างไว้"
 let skipped=new Set;
 function go(){if(!item)return;const p=playing;skipped.add(item.id);let n=queue().find(i=>!skipped.has(i.id));if(!n){skipped=new Set([item.id]);n=queue().find(i=>i.id!==item.id)}if(!n){say('ไม่มีรายการอื่นในหมวดนี้');return}
-  pick(n);if(p&&n.kind!=='link')n.kind==='yt'&&ytReady?yt.loadVideoById({videoId:n.vid,startSeconds:P().t}):start()}
+  pick(n);if(p&&n.kind!=='link')n.kind==='yt'&&ytReady?(tried=n.id,yt.loadVideoById({videoId:n.vid,startSeconds:P().t})):start()}
 au.onplaying=()=>{fails=0;set(true)};au.onpause=()=>{if(!au.ended&&item?.kind==='audio'){keep();if(playing)set(false)}};au.onended=ended;
 au.onerror=()=>{if(!item||item.kind!=='audio'||!au.getAttribute('src'))return;const was=item;au.removeAttribute('src');au.dataset.id='';set(false);
   say(navigator.onLine===false?'ไม่มีสัญญาณเน็ต แตะเล่นอีกครั้งเมื่อสัญญาณกลับมา':fails++?'เปิดตอนนี้ไม่ได้ แตะข้ามเพื่อไปต่อ':'สัญญาณสะดุด กำลังลองใหม่');if(fails===1&&navigator.onLine!==false)setTimeout(()=>item===was&&start(),2000)};
@@ -222,8 +222,8 @@ function cue(){
 }
 function mk(){if(yt)return;$('yt').innerHTML='<div id="ytp"></div>';yt=new YT.Player('ytp',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,origin:location.origin},events:{
   onReady(){ytReady=true;if(item?.kind==='yt')cue()},
-  onStateChange(e){if(item?.kind!=='yt'||ytId!==item.id)return;if(e.data===1){say('');yt.setPlaybackRate(S.speed);const t=yt.getVideoData?.().title;if(t&&item.auto){item.title=t;item.auto=0;S.mine.forEach(m=>{if(m.id===item.id){m.title=t;m.auto=0}});save()}set(true)}else if(e.data===2){keep();set(false)}else if(e.data===0)ended()},
-  onError(){set(false);say('คลิปนี้เล่นในแอปไม่ได้ แตะ เปิดใน YouTube')}}})}
+  onStateChange(e){if(item?.kind!=='yt'||ytId!==item.id)return;if(e.data===1){fails=0;say('');yt.setPlaybackRate(S.speed);const t=yt.getVideoData?.().title;if(t&&item.auto){item.title=t;item.auto=0;S.mine.forEach(m=>{if(m.id===item.id){m.title=t;m.auto=0}});save()}set(true)}else if(e.data===2){keep();set(false)}else if(e.data===0)ended()},
+  onError(){const was=item,p=playing||tried===item?.id;set(false);say('คลิปนี้เล่นในแอปไม่ได้ '+(p?'กำลังข้ามไปคลิปถัดไป':'แตะข้ามคลิป หรือเปิดใน YouTube'));if(p&&fails++<4)setTimeout(()=>{if(item===was){playing=true;go()}},1500)}}})}
 setInterval(()=>{if(playing)keep()},4000);
 addEventListener('pagehide',keep);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){keep();return}if(playing)wake(true);else if(new Date().getDay()!==seenDay){seenDay=day=new Date().getDay();pick(autoNext())}});
