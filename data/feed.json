@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:55:32Z",
+ "generated_at": "2026-12-30T04:58:27Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -7,11 +7,10 @@
    "name": "Aim Martina",
    "url": "https://www.youtube.com/@AimMartina",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T04:55:32Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T04:58:27Z",
    "last_ok": "2026-12-30T04:55:32Z",
-   "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
    "latest_at": "2026-12-24T12:57:08Z"
@@ -24,7 +23,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:55:32Z",
+   "last_checked": "2026-12-30T04:58:27Z",
    "last_ok": "2026-12-30T04:44:45Z",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
@@ -38,7 +37,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:55:32Z",
+   "last_checked": "2026-12-30T04:58:27Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | Mission To The Moon EP.2809",
@@ -52,7 +51,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T04:55:32Z",
+   "last_checked": "2026-12-30T04:58:27Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
