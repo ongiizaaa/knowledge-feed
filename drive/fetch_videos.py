@@ -89,9 +89,7 @@ def read_page(url):
             title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", []))
         ss = list(texts(v))
         dur = length(ss)
-        if vid == "Uga_e9cr2Sk":
-            print("DEBUG", ss, json.dumps(v)[:100], re.findall(r"BADGE_[A-Z_]+|THUMBNAIL_OVERLAY_[A-Z_]+", json.dumps(v)))
-        if any(t != title and len(t) < 40 and re.search(r"สมาชิก|members", t, re.I) for t in ss):
+        if "MEMBERS_ONLY" in json.dumps(v):
             LOCKED.add(vid)                                       # คลิปเฉพาะสมาชิกช่อง เล่นในแอปไม่ได้
             continue
         if not rows and not ago(ss):
