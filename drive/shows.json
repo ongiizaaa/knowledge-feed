@@ -3,7 +3,6 @@
   "videos_per_channel": 60,
   "shows": [
     {"cat":"invest","name":"Morning Wealth","url":"https://anchor.fm/s/3f79955c/podcast/rss"},
-    {"cat":"kid","name":"รักลูก PODCAST","url":"https://anchor.fm/s/4d896cbc/podcast/rss"},
     {"cat":"biz","name":"The Secret Sauce","url":"https://anchor.fm/s/1104e5104/podcast/rss"},
     {"cat":"biz","name":"Mission To The Moon","url":"https://feed.podbean.com/missiontothemoonmm/feed.xml"}
   ],
@@ -16,9 +15,9 @@
     {"cat":"ai","url":"https://www.youtube.com/@mewsocial"},
     {"cat":"ai","intl":true,"url":"https://www.youtube.com/@mreflow"},
     {"cat":"ai","intl":true,"url":"https://www.youtube.com/@AIDailyBrief"},
-    {"cat":"kid","url":"https://www.youtube.com/@atmindforkids"},
-    {"cat":"kid","url":"https://www.youtube.com/@punmainewlife"},
-    {"cat":"kid","url":"https://www.youtube.com/@rakluke"},
+    {"cat":"kid","name":"เลี้ยงลูกตามใจหมอ","url":"https://www.youtube.com/@SpoiledPediatrician"},
+    {"cat":"kid","name":"จิตวิทยาเด็ก อ.เกลล์","url":"https://www.youtube.com/@atmindforkids"},
+    {"cat":"kid","name":"หมอพลอย ลูกอัจฉริยะสร้างได้","url":"https://www.youtube.com/@drployishappy"},
     {"cat":"biz","url":"https://www.youtube.com/@MissionToTheMoonMedia","channel_id":"UC9sGR_RNjzW7vEiTZKj4E_Q"},
     {"cat":"biz","url":"https://www.youtube.com/@TheSecretSauceTH","channel_id":"UC9WlLtavtOylaWHDl6Uk00Q"},
     {"cat":"biz","url":"https://www.youtube.com/@Manoottangwai"},

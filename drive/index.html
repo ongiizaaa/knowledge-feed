@@ -78,7 +78,8 @@ summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}details{bor
 <div id="prog"><input id="bar" type="range" min="0" max="1" value="0" step="1" aria-label="ตำแหน่งที่ฟัง"><div class="times"><span id="now"></span><span id="left"></span></div></div>
 <div class="ctl"><button class="side" id="back">ย้อน<br>30 วิ</button><button id="play" aria-label="เล่น"></button><button class="side" id="next">ข้าม<br>คลิป</button></div>
 <p id="msg" role="status"></p>
-<div class="row"><button class="pill" id="done">ฟังจบแล้ว</button><button class="pill" id="speed"></button><a class="pill" id="open" target="_blank" rel="noopener" hidden>เปิดใน YouTube</a></div></div></div>
+<div class="row"><button class="pill" id="done">ฟังจบแล้ว</button><button class="pill" id="speed"></button><a class="pill" id="open" target="_blank" rel="noopener" hidden>เปิดใน YouTube</a></div>
+<label class="ck" id="appl" hidden><input type="checkbox" id="app">เล่นผ่านแอป YouTube (Premium ไม่มีโฆษณา)</label></div></div>
 </div></header>
 <main class="w">
 <section id="les" hidden></section>
@@ -88,8 +89,11 @@ summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}details{bor
 <h2>เพิ่มคลิปหรือคอร์ส</h2>
 <form id="add"><label for="u">ลิงก์</label><input type="text" id="u" inputmode="url" autocomplete="off" placeholder="ลิงก์คลิป YouTube หรือหน้าคอร์ส">
 <label for="nm">ชื่อ</label><input type="text" id="nm" autocomplete="off"><label for="c">หมวด</label><select id="c"></select><button class="go">เพิ่มเข้าคิว</button><p class="n" id="am" role="status"></p></form>
-<h2>ย้ายไปเครื่องอื่น</h2><p class="n">จุดที่ค้างและเครื่องหมายว่าฟังแล้วเก็บแยกในแต่ละเครื่อง คัดลอกจากเครื่องนี้ไปวางในอีกเครื่องได้</p>
-<button class="go" id="ex">คัดลอกข้อมูลเครื่องนี้</button><label for="bk">วางข้อมูลจากอีกเครื่อง</label><input type="text" id="bk" autocomplete="off"><button class="go" id="im">รวมเข้าเครื่องนี้</button><p class="n" id="bm" role="status"></p>
+<h2>ซิงก์ทุกเครื่อง</h2><p class="n" id="ss" role="status"></p>
+<div id="s0"><label for="sk">วางลิงก์ซิงก์</label><input type="text" id="sk" autocomplete="off"><button class="go" id="sc">เริ่มซิงก์</button></div>
+<div id="s1" hidden><button class="go" id="sl">คัดลอกลิงก์ซิงก์ไปเครื่องอื่น</button><button class="go" id="sx">เลิกซิงก์เครื่องนี้</button></div>
+<div id="old"><h2>ย้ายไปเครื่องอื่น</h2><p class="n">จุดที่ค้างและเครื่องหมายว่าฟังแล้วเก็บแยกในแต่ละเครื่อง คัดลอกจากเครื่องนี้ไปวางในอีกเครื่องได้</p>
+<button class="go" id="ex">คัดลอกข้อมูลเครื่องนี้</button><label for="bk">วางข้อมูลจากอีกเครื่อง</label><input type="text" id="bk" autocomplete="off"><button class="go" id="im">รวมเข้าเครื่องนี้</button><p class="n" id="bm" role="status"></p></div>
 </div><div><h2>ตารางประจำสัปดาห์</h2><div id="sch"></div>
 <label class="ck"><input type="checkbox" id="intl">เสริมช่อง AI ต่างประเทศ (ภาษาอังกฤษ)</label></div></div></details></section>
 </main>
@@ -105,26 +109,27 @@ const svg=(p,a='fill="currentColor"')=>`<svg viewBox="0 0 24 24" ${a} aria-hidde
 const ICON={play:svg('<path d="M7 4v16l13-8z"/>'),pause:svg('<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>'),open:svg('<path d="M13 5h6v6M19 5l-9 9M10 6H5v13h13v-5"/>',line),tick:svg('<path d="M4 13l5 5L20 6"/>',line)};
 
 /* ---------- ข้อมูลที่จำไว้ ---------- */
-let S={v:0,sch:[...SCH],pos:{},done:{},cur:{},mine:[],speed:1,audio:false,intl:false};
+let S={v:0,sch:[...SCH],pos:{},done:{},cur:{},mine:[],speed:1,audio:false,intl:false,app:false,sat:0};
 function load(o){for(const k in S)if(o&&o[k]!==undefined&&typeof o[k]===typeof S[k])S[k]=o[k];
   if(S.v<2){S.v=2;S.sch=[...SCH];S.cur={}}
-  S.mine.forEach(i=>i.cat=OLD[i.cat]||i.cat);S.mine=S.mine.filter(i=>CAT[i.cat]);
+  S.mine.forEach(i=>i.cat=OLD[i.cat]||i.cat);S.mine=S.mine.filter(i=>CAT[i.cat]);S.mine.forEach((i,x)=>i.c??=x+1);
   for(const k in S.done)if(typeof S.done[k]!=='object')S.done[k]={at:S.done[k]}}
 try{load(JSON.parse(localStorage.getItem(KEY)))}catch{load({})}
 let warned=0;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{if(!warned++)say('เบราว์เซอร์นี้ไม่ยอมให้จำจุดที่ค้าง')}};
 
+let Y={key:'',since:0,dirty:{}};try{const y=JSON.parse(localStorage.getItem('drive-sync'));if(y?.key)Y={key:y.key,since:+y.since||0,dirty:y.dirty||{}}}catch{}
 let feed=[], W={}, day=new Date().getDay(), seenDay=day, tried='', item=null, playing=false, yt=null, ytReady=false, ytId='', lock=null, fails=0, loaded=false, tab='q', chip='', max=24;
 const au=$('au'), say=t=>$('msg').textContent=t||'', cat=()=>S.sch[day];
 const fmt=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x};
 // ตอนเดียวกันที่มีทั้งวิดีโอและเสียง นับว่าฟังแล้วพร้อมกัน
 const ep=t=>{let m;if(m=t.match(/(?:The Secret Sauce EP\.?\s*|TSS\s?)([\d,]+)/i))return'tss'+m[1].replace(/,/g,'');if(m=t.match(/(?:Mission To The Moon EP\.?\s*|MM EP\.?\s*)(\d+)/i))return'mm'+m[1];return''};
-const isDone=i=>!!(S.done[i.id]||(ep(i.title)&&S.done[ep(i.title)]));
-const slim=i=>({id:i.id,kind:i.kind,vid:i.vid,src:i.src,img:i.img,title:i.title,show:i.show,cat:i.cat,dur:i.dur,auto:i.auto,les:i.les});
+const has=k=>!!(S.done[k]&&!S.done[k].off), isDone=i=>has(i.id)||!!(ep(i.title)&&has(ep(i.title)));
+const slim=i=>({id:i.id,kind:i.kind,vid:i.vid,src:i.src,img:i.img,title:i.title,show:i.show,cat:i.cat,dur:i.dur,auto:i.auto,les:i.les,c:i.c});
 const mine=i=>S.mine.some(m=>m.id===i.id);
 
 function queue(k=cat()){
   const out=[], seen=new Set, put=i=>{if(i&&i.cat===k&&!isDone(i)&&!seen.has(i.id)){seen.add(i.id);out.push(i)}};
-  const want=S.audio?'audio':'yt', c=S.cur[k];
+  const want=S.audio?'audio':'yt', c0=S.cur[k], c=c0&&(S.mine.find(m=>m.id===c0.id)||c0);
   if(c&&(c.kind===want||c.kind==='link'||mine(c))&&(!loaded||c.kind==='link'||mine(c)||S.pos[c.id]?.t>5||feed.some(f=>f.id===c.id)))put(c);
   S.mine.forEach(put);
   // สลับทีละช่อง ช่องที่เน้น (weight 2) ได้ 2 คลิปต่อรอบ
@@ -134,8 +139,10 @@ function queue(k=cat()){
 }
 const autoNext=()=>queue()[0];
 const P=i=>S.pos[(i||item)?.id]||{t:0,d:(i||item)?.dur||0};
-function mark(t,d){if(!item||!isFinite(t))return;S.pos[item.id]={t,d:isFinite(d)&&d>0?d:P().d,at:Date.now(),i:slim(item)};save();bar()}
-function setDone(i,on){const e=ep(i.title);if(on){S.done[i.id]={at:Date.now(),i:slim(i)};if(e)S.done[e]={at:Date.now()};if(S.cur[i.cat]?.id===i.id)delete S.cur[i.cat]}else{delete S.done[i.id];if(e)delete S.done[e];if(i.kind==='link'&&!mine(i))S.mine.push(i)}save()}
+function mark(t,d){if(!item||!isFinite(t))return;S.pos[item.id]={t,d:isFinite(d)&&d>0?d:P().d,at:Date.now(),i:slim(item)};use(playing?15e3:1500);save();bar()}
+// จำว่าหมวดนี้กำลังเรียนหรือฟังอะไรอยู่ เครื่องอื่นจะเปิดมาที่เดียวกัน
+function use(ms){S.cur[item.cat]={...slim(item),at:Date.now()};touch('c:'+item.cat,ms);touch('p:'+item.id,ms)}
+function setDone(i,on){const e=ep(i.title);const at=Date.now(),o=on?{at}:{at,off:1};S.done[i.id]=on?{at,i:slim(i)}:o;touch('d:'+i.id);if(e){S.done[e]=o;touch('d:'+e)}if(on){if(S.cur[i.cat]?.id===i.id)delete S.cur[i.cat]}else if(i.kind==='link'&&!mine(i)){S.mine.push({...slim(i),at});touch('m:'+i.id)}save()}
 
 /* ---------- วาดหน้า ---------- */
 const thumb=i=>i.kind==='yt'?`https://i.ytimg.com/vi/${encodeURIComponent(i.vid)}/mqdefault.jpg`:i.img||'';
@@ -151,13 +158,14 @@ function drawList(){
     $('chips').hidden=names.length<2;$('chips').innerHTML=['',...names].map(n=>`<button data-c="${esc(n)}" aria-pressed="${n===chip}">${esc(n)||'ทั้งหมด'}</button>`).join('');
     shown=c.filter(i=>i.id!==item?.id&&(!chip||i.show===chip))}
   else{$('chips').hidden=true;
-    shown=tab==='h'?Object.entries(S.pos).filter(([id,p])=>p.i&&p.t>5&&!isDone(p.i)).sort((a,b)=>b[1].at-a[1].at).map(([,p])=>p.i)
-      :Object.values(S.done).filter(d=>d.i).sort((a,b)=>b.at-a.at).map(d=>d.i)}
+    shown=tab==='h'?Object.entries(S.pos).filter(([id,p])=>p.i&&(p.t>5||p.o)&&!isDone(p.i)).sort((a,b)=>b[1].at-a[1].at).map(([,p])=>p.i)
+      :Object.values(S.done).filter(d=>d.i&&!d.off).sort((a,b)=>b.at-a.at).map(d=>d.i)}
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
   $('list').innerHTML=shown.slice(0,max).map(card).join('')||`<p class="n">${tab==='q'?(loaded?'ไม่มีรายการอื่นในคิว':'กำลังโหลด'):tab==='h'?'ยังไม่มีคลิปที่ฟังค้างไว้':'ยังไม่มีคลิปที่ติ๊กว่าฟังแล้ว'}</p>`;
   $('all').hidden=shown.length<=max;
 }
 function drawLessons(){
+  if(document.activeElement?.id==='lt')return;
   const c=item?.kind==='link'?item:null;$('les').hidden=!c;if(!c)return;
   const L=c.les||[],n=L.filter(l=>l.ok).length;
   $('les').innerHTML=`<h2>บทเรียนใน ${esc(c.title)}</h2>`+(L.length?`<p>เรียนแล้ว ${n} จาก ${L.length} บท</p><div class="meter"><i style="width:${n/L.length*100}%"></i></div><ol>${L.map((l,x)=>`<li class="${l.ok?'dn':''}"><button class="tk" data-l="${x}" aria-pressed="${!!l.ok}" aria-label="เรียนแล้ว: ${esc(l.t)}">${ICON.tick}</button>${l.u?`<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.t)}</a>`:`<span>${esc(l.t)}</span>`}</li>`).join('')}</ol>`:'<p class="n">ถ้าเว็บคอร์สมีรายการบทอยู่แล้ว ไม่ต้องใส่ก็ได้</p>')
@@ -168,10 +176,10 @@ function draw(){
   const r=document.documentElement.style;r.setProperty('--day',D[2]);r.setProperty('--night',D[3]);
   $('week').innerHTML=ORDER.map(n=>`<button data-d="${n}" class="${n===today?'t':''}" aria-pressed="${n===day}" aria-label="วัน${DAY[n][1]} ${CAT[S.sch[n]]}">${DAY[n][0]}</button>`).join('');
   document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===+S.audio));
-  $('day').textContent=(day===today?'วันนี้ ':'')+'วัน'+D[1];$('cat').textContent=CAT[k];
+  $('day').textContent=(day===today?'วันนี้ ':'')+'วัน'+D[1];$('cat').textContent=CAT[k];$('appl').hidden=!isYt;$('app').checked=S.app;
   $('yt').hidden=!isYt;$('art').hidden=item?.kind!=='audio';if(item?.kind==='audio'&&$('art').getAttribute('src')!==thumb(item))$('art').src=thumb(item);
   $('frame').hidden=link;$('frame').parentElement.classList.toggle('lk',link);$('blank').hidden=!!item;$('blank').textContent=loaded?(k==='course'?'ยังไม่มีคอร์ส เพิ่มได้ด้านล่าง':'หมวดนี้ฟังครบแล้ว'):'กำลังโหลดรายการ';
-  $('title').textContent=item?.title||'';$('show').textContent=item?item.show+(link?' · แตะปุ่มเพื่อเปิดเรียนต่อ':P().t>5?' · เล่นต่อจาก '+fmt(P().t):''):'';
+  $('title').textContent=item?.title||'';$('show').textContent=item?item.show+(link?' · แตะปุ่มเพื่อเปิดเรียนต่อ':P().o?' · เปิดค้างไว้ใน YouTube':P().t>5?' · เล่นต่อจาก '+fmt(P().t):''):'';
   $('prog').hidden=!item||link;$('play').disabled=!item;$('play').style.opacity=item?1:.35;
   $('play').innerHTML=link?ICON.open:playing?ICON.pause:ICON.play;$('play').ariaLabel=link?'เปิดหน้าคอร์ส':playing?'หยุด':'เล่น';
   $('back').hidden=link;$('back').style.visibility=item?'':'hidden';$('next').style.visibility=item?'':'hidden';$('next').innerHTML='ข้าม<br>'+(link?'คอร์ส':'คลิป');
@@ -188,19 +196,25 @@ function drawSettings(){
 /* ---------- เครื่องเล่น ---------- */
 async function wake(on){try{if(on&&!lock&&navigator.wakeLock){lock=await navigator.wakeLock.request('screen');lock.onrelease=()=>lock=null}else if(!on){await lock?.release();lock=null}}catch{}}
 function btn(){$('play').innerHTML=playing?ICON.pause:ICON.play;$('play').ariaLabel=playing?'หยุด':'เล่น'}
-function set(p){playing=p;wake(p);btn();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
-function keep(){if(!item)return;if(item.kind==='audio'&&au.dataset.id===item.id&&au.readyState>0&&!au.seeking)mark(au.currentTime,au.duration);else if(item.kind==='yt'&&ytReady&&ytId===item.id){const t=yt.getCurrentTime?.();if(t>0&&playing)mark(t,yt.getDuration())}}
+function set(p){if(playing&&!p&&item){touch('p:'+item.id,600);touch('c:'+item.cat,600)}playing=p;wake(p);btn();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
+function keep(){if(!item)return;if(playing&&item.kind==='audio'&&au.dataset.id===item.id&&au.readyState>0&&!au.seeking)mark(au.currentTime,au.duration);else if(item.kind==='yt'&&ytReady&&ytId===item.id){const t=yt.getCurrentTime?.();if(t>0&&playing)mark(t,yt.getDuration())}}
 function stop(){keep();au.pause();if(ytReady&&ytId)try{yt.pauseVideo()}catch{}if(playing)set(false)}
 function pick(i,play){if(item?.id!==i?.id){stop();const p=item&&P();if(p?.d&&p.t/p.d>.95&&item.kind!=='link')setDone(item,true)}
-  item=i||null;if(item){S.cur[item.cat]=slim(item);save();if(item.kind==='yt'){if(play&&ytReady){tried=ytId=item.id;yt.loadVideoById({videoId:item.vid,startSeconds:P().t})}else cue()}}draw();if(play&&item&&item.kind==='audio')start()}
+  item=i||null;if(play)hot=Date.now();if(item){const c=S.cur[item.cat];S.cur[item.cat]={...slim(item),at:c?.id===item.id?c.at:0};save();if(item.kind==='yt'){if(play&&ytReady&&!S.app){tried=ytId=item.id;yt.loadVideoById({videoId:item.vid,startSeconds:P().t})}else cue()}}draw();if(play&&item&&(item.kind==='audio'||S.app&&item.kind==='yt'))start()}
 function start(){
-  if(!item)return;say('');const p=P(), at=p.d&&p.d-p.t<15?0:p.t;
-  if(item.kind==='link'){const l=item.les?.find(l=>!l.ok&&l.u);window.open(l?l.u:item.src,'_blank','noopener');return}
+  if(!item)return;hot=Date.now();say('');const p=P(), at=p.d&&p.d-p.t<15?0:p.t;
+  if(item.kind==='link'){const l=item.les?.find(l=>!l.ok&&l.u);use();save();window.open(l?l.u:item.src,'_blank','noopener');return}
+  if(item.kind==='yt'&&S.app){openApp();return}
   if(item.kind==='yt'){if(ytReady&&ytId===item.id){tried=item.id;yt.playVideo();setTimeout(()=>{if(item?.kind==='yt'&&!playing&&yt.getPlayerState?.()!==3)say('แตะปุ่มเล่นบนวิดีโอ ถ้ายังไม่เล่นให้แตะข้ามคลิป')},3500)}else say('กำลังโหลดวิดีโอ แตะเล่นอีกครั้ง');return}
   if(au.dataset.id!==item.id){au.dataset.id=item.id;au.src=item.src;const id=item.id;au.onloadedmetadata=()=>{if(au.dataset.id===id&&at>0)au.currentTime=at;au.playbackRate=S.speed}}
   au.defaultPlaybackRate=S.speed;au.playbackRate=S.speed;
   au.play().catch(e=>{if(e.name==='NotAllowedError'){set(false);say('แตะปุ่มเล่นเพื่อเริ่ม')}});meta();
 }
+// เล่นผ่าน YouTube เอง: บัญชี Premium จึงไม่มีโฆษณา แต่แอปนี้มองไม่เห็นว่าฟังถึงไหน YouTube เป็นคนจำแทน
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1;
+function openApp(){const p=P(),u='www.youtube.com/watch?v='+item.vid+(p.t>5&&!p.o?'&t='+Math.floor(p.t)+'s':'');
+  S.pos[item.id]={t:p.t,d:p.d,at:Date.now(),i:slim(item),o:1};use();save();draw();say('เปิดใน YouTube แล้ว ฟังจบเมื่อไรกลับมาแตะ "ฟังจบแล้ว"');
+  if(ios)location.href='youtube://'+u;else window.open('https://'+u,'_blank','noopener')}
 function meta(){if(!('mediaSession'in navigator))return;const m=navigator.mediaSession;m.metadata=new MediaMetadata({title:item.title,artist:item.show,album:CAT[item.cat],artwork:item.img?[{src:item.img}]:[]});
   for(const[a,f]of[['play',start],['pause',stop],['previoustrack',()=>seek(-30)],['nexttrack',()=>go()]])try{m.setActionHandler(a,f)}catch{}}
 function seekTo(t){t=Math.max(0,t);const p=P();if(p.d)t=Math.min(t,p.d-1);mark(t,p.d);if(item.kind==='audio'&&au.dataset.id===item.id)au.currentTime=t;if(item.kind==='yt'&&ytReady&&ytId===item.id){if(playing)yt.seekTo(t,true);else yt.cueVideoById({videoId:item.vid,startSeconds:t})}}
@@ -208,7 +222,7 @@ const seek=n=>item&&seekTo(P().t+n);
 function ended(){if(!item)return;setDone(item,true);fails=0;const d=new Date().getDay();if(d!==seenDay)seenDay=day=d;advance(true)}
 function advance(p){item=null;playing=false;const n=autoNext();pick(n,p);if(!p||!n||n.kind==='link')wake(false)}
 // ข้าม = ยังไม่นับว่าฟังจบ คลิปที่ฟังค้างกลับไปหาได้ในแท็บ "ฟังค้างไว้"
-let skipped=new Set;
+let skipped=new Set, hot=0;
 function go(){if(!item)return;const p=playing;skipped.add(item.id);let n=queue().find(i=>!skipped.has(i.id));if(!n){skipped=new Set([item.id]);n=queue().find(i=>i.id!==item.id)}if(!n){say('ไม่มีรายการอื่นในหมวดนี้');return}
   pick(n,p)}
 au.onplaying=()=>{fails=0;set(true)};au.onpause=()=>{if(!au.ended&&item?.kind==='audio'){keep();if(playing)set(false)}};au.onended=ended;
@@ -225,8 +239,8 @@ function mk(){if(yt)return;$('yt').innerHTML='<div id="ytp"></div>';yt=new YT.Pl
   onStateChange(e){if(item?.kind!=='yt'||ytId!==item.id)return;if(e.data===1){fails=0;say('');yt.setPlaybackRate(S.speed);const t=yt.getVideoData?.().title;if(t&&item.auto){item.title=t;item.auto=0;S.mine.forEach(m=>{if(m.id===item.id){m.title=t;m.auto=0}});save()}set(true)}else if(e.data===2){keep();set(false)}else if(e.data===0)ended()},
   onError(){const was=item,p=playing||tried===item?.id;set(false);say('คลิปนี้เล่นในแอปไม่ได้ '+(p?'กำลังข้ามไปคลิปถัดไป':'แตะข้ามคลิป หรือเปิดใน YouTube'));if(p&&fails++<4)setTimeout(()=>{if(item===was){playing=true;go()}},1500)}}})}
 setInterval(()=>{if(playing)keep()},4000);
-addEventListener('pagehide',keep);
-document.addEventListener('visibilitychange',()=>{if(document.hidden){keep();return}if(playing)wake(true);else if(new Date().getDay()!==seenDay){seenDay=day=new Date().getDay();pick(autoNext())}});
+addEventListener('pagehide',()=>{keep();sync(1)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){keep();sync(1);return}sync();if(playing)wake(true);else if(new Date().getDay()!==seenDay){seenDay=day=new Date().getDay();pick(autoNext())}});
 
 /* ---------- ปุ่ม ---------- */
 $('play').onclick=()=>playing?stop():start();$('back').onclick=()=>seek(-30);$('next').onclick=go;
@@ -240,40 +254,101 @@ $('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(b){chip=b.dataset
 $('all').onclick=()=>{max+=24;drawList()};
 $('list').onclick=e=>{const b=e.target.closest('[data-p],[data-k]');if(!b)return;const i=shown.find(x=>x.id===(b.dataset.p||b.dataset.k));if(!i)return;
   if(b.dataset.k){setDone(i,!isDone(i));drawList();return}
-  if(isDone(i)){setDone(i,false);delete S.pos[i.id]}
+  if(isDone(i)){setDone(i,false);if(S.pos[i.id]){S.pos[i.id]={t:0,d:S.pos[i.id].d,at:Date.now(),i:slim(i)};touch('p:'+i.id)}}
   if(S.sch[day]!==i.cat){const d=ORDER.find(n=>S.sch[n]===i.cat);if(d!==undefined)day=d}
   tab='q';if(item?.id===i.id)start();else pick(i,true);scrollTo({top:0,behavior:'smooth'})};
-const keepCourse=()=>{const x=S.mine.findIndex(m=>m.id===item.id);if(x>=0)S.mine[x]=slim(item);else S.mine.push(slim(item));S.cur[item.cat]=slim(item);save()};
-$('les').onclick=e=>{const b=e.target.closest('[data-l]');if(b){const l=item.les[b.dataset.l];l.ok=l.ok?0:Date.now();keepCourse();drawLessons();drawList();return}
+const keepCourse=()=>{const x=S.mine.findIndex(m=>m.id===item.id),n={...slim(item),at:Date.now()};if(x>=0)S.mine[x]=n;else S.mine.push(n);touch('m:'+item.id);use();save()};
+$('les').onclick=e=>{const b=e.target.closest('[data-l]');if(b){const l=item.les[b.dataset.l];l.a=Date.now();l.ok=l.ok?0:l.a;keepCourse();drawLessons();drawList();return}
   if(e.target.id==='ls'){const v=$('lt').value.trim(),was=Object.fromEntries((item.les||[]).map(l=>[l.t,l.ok]));
     item.les=/^\d{1,3}$/.test(v)?Array.from({length:+v},(_,x)=>({t:'บทที่ '+(x+1)})):v.split('\n').map(s=>s.trim()).filter(Boolean).map(s=>{const[t,u]=s.split(' | ');return{t,u:/^https?:\/\//.test(u||'')?u:undefined}});
-    item.les.forEach(l=>l.ok=was[l.t]||0);if(!item.les.length)delete item.les;keepCourse();drawLessons();drawList()}};
-$('sch').onchange=e=>{const n=e.target.dataset.s;if(n===undefined)return;S.sch[n]=e.target.value;save();if(+n===day)pick(autoNext());else draw()};
-$('intl').onchange=e=>{S.intl=e.target.checked;save();drawList()};
+    item.les.forEach(l=>{l.ok=was[l.t]||0;l.a=l.ok});if(!item.les.length)delete item.les;$('lt').blur();keepCourse();drawLessons();drawList()}};
+$('sch').onchange=e=>{const n=e.target.dataset.s;if(n===undefined)return;S.sch[n]=e.target.value;prefs();if(+n===day)pick(autoNext());else draw()};
+$('intl').onchange=e=>{S.intl=e.target.checked;prefs();drawList()};
+const prefs=()=>{S.sat=Date.now();touch('s:1');save()};
+$('app').onchange=e=>{stop();S.app=e.target.checked;save();say('');if(!S.app&&item?.kind==='yt')cue()};
 function mkLink(url,name,c){const u=new URL(url);if(!/^https?:$/.test(u.protocol))throw 0;const h=u.hostname.replace(/^(www|m|music)\./,'');
   if(h==='youtu.be'||h==='youtube.com'){const v=h==='youtu.be'?u.pathname.slice(1):u.searchParams.get('v')||u.pathname.match(/^\/(?:live|shorts|embed)\/([\w-]+)/)?.[1];if(!/^[\w-]{11}$/.test(v||''))return null;return{id:'yt:'+v,kind:'yt',vid:v,title:name||'คลิป YouTube',auto:name?0:1,show:'เพิ่มเอง',cat:c}}
   return{id:'l:'+u.href,kind:'link',src:u.href,title:name||h,show:h,cat:c}}
 $('add').onsubmit=e=>{e.preventDefault();let i;const c=$('c').value;try{i=mkLink($('u').value.trim(),$('nm').value.trim(),c)}catch{$('am').textContent='ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย https://';return}
   if(!i){$('am').textContent='ช่องนี้รับทีละคลิป ถ้าอยากตามทั้งช่อง ส่งลิงก์ช่องให้ Claude เพิ่มให้';return}
-  delete S.done[i.id];S.mine=[...S.mine.filter(x=>x.id!==i.id),i];save();$('u').value=$('nm').value='';$('am').textContent='เพิ่มเข้าหมวด '+CAT[c]+' แล้ว';if(!item)pick(autoNext());else draw()};
+  if(has(i.id))setDone(i,false);i.c=i.at=Date.now();S.mine=[...S.mine.filter(x=>x.id!==i.id),i];touch('m:'+i.id);save();$('u').value=$('nm').value='';$('am').textContent='เพิ่มเข้าหมวด '+CAT[c]+' แล้ว';if(!item)pick(autoNext());else draw()};
 $('ex').onclick=async()=>{const t=JSON.stringify(S);$('bk').value=t;try{await navigator.clipboard.writeText(t);$('bm').textContent='คัดลอกแล้ว นำไปวางในอีกเครื่อง'}catch{$('bk').select();$('bm').textContent='เลือกข้อความในช่องแล้วคัดลอกเอง'}};
 $('im').onclick=()=>{try{const o=JSON.parse($('bk').value);if(!o||typeof o.pos!=='object'||typeof o.done!=='object'||!Array.isArray(o.mine))throw 0;keep();
   for(const k of['pos','done'])for(const id in o[k]){const n=o[k][id],a=n?.at||0;if(!S[k][id]||a>(S[k][id].at||0))S[k][id]=n}
   o.mine.forEach(i=>{if(!i?.id||!CAT[i.cat]||i.src&&!/^https?:/.test(i.src))return;const m=S.mine.find(x=>x.id===i.id);if(!m)S.mine.push(i);else if(i.les){if(!m.les)m.les=i.les;else i.les.forEach(l=>{const q=m.les.find(x=>x.t===l.t);if(q&&l.ok)q.ok=l.ok})}});
-  S.cur={};save();pick(autoNext());$('bm').textContent='รวมข้อมูลแล้ว'}catch{$('bm').textContent='ข้อมูลไม่ถูกต้อง คัดลอกจากปุ่มในอีกเครื่องแล้ววางใหม่'}};
+  S.cur={};S.mine.forEach(m=>m.at??=Date.now());all();save();pick(autoNext());$('bm').textContent='รวมข้อมูลแล้ว'}catch{$('bm').textContent='ข้อมูลไม่ถูกต้อง คัดลอกจากปุ่มในอีกเครื่องแล้ววางใหม่'}};
 addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT|BUTTON|SUMMARY|^A$/.test(e.target.tagName))return;if(e.key===' '){e.preventDefault();$('play').click()}if(e.key==='ArrowLeft')seek(-10);if(e.key==='ArrowRight')seek(10)});
+
+/* ---------- ซิงก์ทุกเครื่อง ---------- */
+// คีย์นี้เป็นคีย์สาธารณะ เข้าถึงข้อมูลไม่ได้ถ้าไม่มีรหัสซิงก์ ซึ่งไม่อยู่ในโค้ด
+const API='https://pwurykquihdwghsosgcr.supabase.co/rest/v1/rpc/drive_sync', PUB='sb_publishable_WeQ5r8a8rVqDtejBVlpqdA_2Vgnt9d4';
+function saveY(){try{localStorage.setItem('drive-sync',JSON.stringify(Y))}catch{}}
+let timer=0, due=0, busy=0, again=0;
+function touch(k,ms=1500){if(!Y.key)return;Y.dirty[k]=1;saveY();const t=Date.now()+ms;if(!timer||t<due){clearTimeout(timer);due=t;timer=setTimeout(()=>{timer=0;sync()},ms)}}
+function all(){for(const k in S.pos)touch('p:'+k);for(const k in S.done)touch('d:'+k);for(const k in S.cur)if(S.cur[k].at)touch('c:'+k);S.mine.forEach(m=>touch('m:'+m.id));if(S.sat)touch('s:1')}
+function val(k){const x=k.slice(2);return{p:S.pos[x],d:S.done[x],c:S.cur[x],m:S.mine.find(m=>m.id===x),s:{at:S.sat,sch:S.sch,intl:S.intl}}[k[0]]}
+const okI=i=>i&&CAT[i.cat]&&typeof i.title==='string'&&(i.kind==='yt'?/^[\w-]{11}$/.test(i.vid):/^https?:/.test(i.src||''));
+function mergeM(id,r){
+  const x=S.mine.findIndex(m=>m.id===id), l=S.mine[x];if(!l){S.mine.push(r);return}
+  // รายชื่อบทใช้ชุดที่แก้ล่าสุด ส่วนการติ๊กเทียบทีละบท สองเครื่องติ๊กคนละบทก็ไม่หาย
+  const b=structuredClone((r.at||0)>=(l.at||0)?r:l), o=b.at===r.at?l:r, sig=m=>JSON.stringify([m.title,(m.les||[]).map(q=>[q.t,q.u,q.ok||0])]);
+  b.les?.forEach(q=>{const w=o.les?.find(z=>z.t===q.t);if(w&&(w.a||w.ok||0)>(q.a||q.ok||0)){q.ok=w.ok;q.a=w.a}});
+  if(sig(b)!==sig(r)){b.at=Date.now();touch('m:'+id)}
+  S.mine[x]=b;if(item?.id===id){item.les=b.les;item.title=b.title}
+}
+function apply(rows){
+  let n=0;const was=item&&S.pos[item.id]?.at;
+  for(const{k,at,v}of rows){const x=k.slice(2),l=val(k);if(!v)continue;
+    if(k[0]==='m'){if(okI(v)){mergeM(x,{...v,at});n++}continue}
+    if(at<=(l?.at||0))continue;
+    if(k[0]==='p'){if(v.i&&!okI(v.i)||!isFinite(v.t)||playing&&item?.id===x)continue;S.pos[x]={...v,at}}
+    else if(k[0]==='d'){if(v.i&&!okI(v.i))continue;S.done[x]={...v,at}}
+    else if(k[0]==='c'){if(!CAT[x]||!okI(v)||playing&&item?.cat===x)continue;S.cur[x]={...v,at}}
+    else if(k[0]==='s'&&Array.isArray(v.sch)&&v.sch.length===7&&v.sch.every(c=>CAT[c])){S.sch=v.sch;S.intl=!!v.intl;S.sat=at}
+    n++}
+  if(!n)return;S.mine.sort((a,b)=>(a.c||0)-(b.c||0));save();$('intl').checked=S.intl;document.querySelectorAll('#sch select').forEach(e=>e.value=S.sch[e.dataset.s]);
+  if(playing||Date.now()-hot<8000){drawLessons();drawList();return}
+  const q=autoNext();if(q?.id!==item?.id){item=null;pick(q);return}
+  if(item&&S.pos[item.id]?.at!==was){if(item.kind==='yt')cue();else if(au.dataset.id===item.id)au.currentTime=P().t}
+  draw();
+}
+async function sync(bye){
+  if(!Y.key)return;if(busy&&!bye){again=1;return}
+  const ks=Object.keys(Y.dirty).slice(0,bye?40:300), sent={}, items=[];if(bye&&!ks.length)return;
+  for(const k of ks){const v=val(k);if(v){sent[k]=v.at||1;const{at,...o}=v;items.push({k,at:sent[k],v:o})}else delete Y.dirty[k]}
+  if(!bye)busy=1;const key=Y.key;
+  try{const x=await fetch(API,{method:'POST',keepalive:!!bye,headers:{apikey:PUB,'Content-Type':'application/json'},body:JSON.stringify({p_key:key,p_since:Y.since,p_items:items})});
+    if(!x.ok)throw 0;const d=await x.json();if(Y.key!==key)return;
+    if(!d){Y={key:'',since:0,dirty:{}};saveY();history.replaceState(null,'',location.pathname);drawSync('ลิงก์ซิงก์ไม่ถูกต้อง ลองคัดลอกใหม่ทั้งลิงก์');return}
+    for(const k in sent)if((val(k)?.at||1)===sent[k])delete Y.dirty[k];
+    Y.since=Math.max(Y.since,d.seq);apply(d.items);saveY();if(Object.keys(Y.dirty).length&&!timer)again=1;
+    drawSync('ซิงก์ล่าสุด '+new Date().toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'})+' น.');
+  }catch{drawSync('ยังซิงก์ไม่ได้ จะลองใหม่เอง ข้อมูลในเครื่องนี้ยังอยู่ครบ')}
+  finally{if(!bye){busy=0;if(again){again=0;setTimeout(sync,1000)}}}
+}
+function drawSync(t){$('s0').hidden=!!Y.key;$('s1').hidden=!Y.key;$('old').hidden=!!Y.key;$('ss').textContent=t||(Y.key?'กำลังซิงก์':'ให้มือถือ iPad และคอมจำจุดเดียวกัน')}
+// รหัสอยู่หลัง # ในลิงก์เสมอ ไอคอนบนหน้าจอโฮมจึงได้รหัสติดไปด้วย
+const syncUrl=()=>location.origin+location.pathname+'#sync='+Y.key;
+function join(t){const m=String(t).trim().match(/(?:^|#sync=)([\w-]{32,64})$/);if(!m)return false;if(m[1]!==Y.key){Y={key:m[1],since:0,dirty:{}};S.mine.forEach(i=>i.at??=1);all();saveY()}history.replaceState(null,'','#sync='+Y.key);drawSync();return true}
+$('sc').onclick=()=>{if(join($('sk').value)){$('sk').value='';sync()}else drawSync('ลิงก์ซิงก์ไม่ถูกต้อง ลองคัดลอกใหม่ทั้งลิงก์')};
+$('sl').onclick=async()=>{try{await navigator.clipboard.writeText(syncUrl());drawSync('คัดลอกแล้ว เปิดลิงก์นี้ในอีกเครื่อง ลิงก์นี้คือรหัสของคุณ อย่าส่งให้คนอื่น')}catch{drawSync(syncUrl())}};
+$('sx').onclick=()=>{Y={key:'',since:0,dirty:{}};saveY();history.replaceState(null,'',location.pathname);drawSync()};
+setInterval(()=>{if(!document.hidden)sync()},60000);
+addEventListener('online',()=>sync());
+addEventListener('hashchange',()=>location.reload());
 
 /* ---------- เริ่มทำงาน ---------- */
 // ลิงก์ตั้งค่า #add=... มีรายชื่อคอร์ส ใช้ครั้งเดียว ข้อมูลอยู่หลัง # จึงไม่ถูกส่งไปที่เซิร์ฟเวอร์
 function setup(){const m=location.hash.match(/^#add=([\w-]+)$/);if(!m)return 0;history.replaceState(null,'',location.pathname);
   try{const b=atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),rows=JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt())));let n=0;
-    for(const[name,url,les,show]of rows){const i=mkLink(url,String(name),'course');if(!i)continue;if(show)i.show=String(show);if(S.mine.some(x=>x.id===i.id)||S.done[i.id])continue;if(Array.isArray(les))i.les=les.map(l=>({t:String(l[0]),u:/^https?:\/\//.test(l[1])?l[1]:undefined,ok:0}));S.mine.push(i);n++}
+    for(const[name,url,les,show]of rows){const i=mkLink(url,String(name),'course');if(!i)continue;if(show)i.show=String(show);if(S.mine.some(x=>x.id===i.id)||has(i.id))continue;if(Array.isArray(les))i.les=les.map(l=>({t:String(l[0]),u:/^https?:\/\//.test(l[1])?l[1]:undefined,ok:0}));i.at=Date.now();i.c=i.at+n;S.mine.push(i);touch('m:'+i.id);n++}
     save();return n||-1}catch{return 0}}
 async function get(p){const h=location.hostname.match(/^([\w-]+)\.github\.io$/),r=location.pathname.split('/')[1];
   for(const u of[h&&`https://raw.githubusercontent.com/${h[1]}/${r}/main/${p}`,'../'+p])if(u)try{const x=await fetch(u,{cache:'no-cache'});if(x.ok)return await x.json()}catch{}return null}
 async function boot(){
   const added=setup();if(added)day=ORDER.find(n=>S.sch[n]==='course')??day;
-  drawSettings();draw();
+  const h=location.hash.startsWith('#sync=')?location.hash:'';if(!(h&&join(h))&&Y.key)join(Y.key);drawSync();
+  drawSettings();draw();sync();
   const[a,v]=await Promise.all([get('data/audio.json'),get('data/videos.json')]);
   feed=(a?.items||[]).filter(i=>CAT[i.cat]).map(i=>({...i,kind:'audio'}));
   const ch={};v?.channels?.forEach(c=>{ch[c.url]=c;W[c.name]=c.weight});
