@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:27:09Z",
+ "generated_at": "2026-12-30T04:44:45Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -7,11 +7,10 @@
    "name": "Aim Martina",
    "url": "https://www.youtube.com/@AimMartina",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T03:27:09Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T04:44:45Z",
    "last_ok": "2026-12-30T03:27:09Z",
-   "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
    "latest_at": "2026-12-24T12:57:08Z"
@@ -22,10 +21,11 @@
    "name": "KKP EDGE",
    "url": "https://www.youtube.com/@KKPEDGE",
    "enabled": true,
-   "ok": false,
-   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T03:27:09Z",
-   "last_ok": "2026-12-29T18:44:26Z",
+   "ok": true,
+   "error": "",
+   "last_checked": "2026-12-30T04:44:45Z",
+   "last_ok": "2026-12-30T04:44:45Z",
+   "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
    "latest_at": "2026-12-21T05:30:12Z"
@@ -38,7 +38,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T03:27:09Z",
+   "last_checked": "2026-12-30T04:44:45Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | Mission To The Moon EP.2809",
@@ -52,7 +52,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T03:27:09Z",
+   "last_checked": "2026-12-30T04:44:45Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
@@ -978,7 +978,7 @@
    "thumb": "https://i.ytimg.com/vi/IVXMl2nRb6Q/mqdefault.jpg",
    "summary": "ตรงประเด็น [21 ธ.ค. 69] | KKP EDGE ทวีศักดิ์ เผ่าพัลลภ หัวหน้าฝ่ายวิเคราะห์เศรษฐกิจและการลงทุน บริษัทหลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน) #ตลาดหุ้นโลก #เงินเฟ้อ #ลงทุน #หุ้นโลก #หุ้นสหรัฐฯ #Fed…",
    "is_short": false,
-   "views": 3209,
+   "views": 3212,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-21T20:11:01Z"
@@ -1147,7 +1147,7 @@
    "thumb": "https://i.ytimg.com/vi/LS-UHYCqGtg/mqdefault.jpg",
    "summary": "ให้เรื่องลดหย่อนภาษีกับแผนเกษียณ เป็นเรื่องที่ไปด้วยกันได้ เพราะทั้ง 2 เรื่องนี้เป็นเรื่องที่ทุกคนต้องวางแผน และเป็นแผนในระยะยาวที่ทำให้เป็นไปได้จริง EP. นี้ คุณ นัยน์ปพร ทิพย์มณี, CFA…",
    "is_short": false,
-   "views": 12128,
+   "views": 12522,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-19T01:59:25Z"
@@ -1875,7 +1875,7 @@
    "thumb": "https://i.ytimg.com/vi/s3qZV0mInhI/mqdefault.jpg",
    "summary": "ทำความรู้จักกับบัตรใหม่ล่าสุดที่จะช่วยให้ทุกการใช้จ่ายทั่วโลกของคุณสะดวกและคุ้มค่ากว่าเดิม ไม่ว่าจะเป็นสายเดินทาง สายช้อป หรือคนที่กำลังมองหาตัวช่วยจัดการค่าใช้จ่ายในต่างประเทศ…",
    "is_short": false,
-   "views": 11031,
+   "views": 11426,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-04T11:29:49Z"
@@ -1914,7 +1914,7 @@
    "thumb": "https://i.ytimg.com/vi/muTV0Hk6YKs/mqdefault.jpg",
    "summary": "โค้งสุดท้ายของปี 2026 ตลาดหุ้นโลกปรับฐานลงมาเป็นโอกาสในการทยอยสะสมหรือยัง? และปี 2027 ที่กำลังจะมาถึง นักลงทุนควรปรับพอร์ตอย่างไรเพื่อรับมือกับ 3 ความท้าทายหลักอย่าง High Rate, High Volatility และ…",
    "is_short": false,
-   "views": 7931,
+   "views": 8099,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-12-02T18:08:20Z"
@@ -2135,7 +2135,7 @@
    "thumb": "https://i.ytimg.com/vi/f09Bj9Lr2uQ/mqdefault.jpg",
    "summary": "ตรงประเด็น [16 พ.ย. 69] | KKP EDGE ทวีศักดิ์ เผ่าพัลลภ หัวหน้าฝ่ายวิเคราะห์เศรษฐกิจและการลงทุน บริษัทหลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน) #ตลาดหุ้นโลก #เงินเฟ้อ #ลงทุน #หุ้นโลก #หุ้นสหรัฐฯ #Fed…",
    "is_short": false,
-   "views": 2246,
+   "views": 2247,
    "source_id": "youtube-c81b302d5a",
    "type": "youtube",
    "first_seen": "2026-11-30T17:40:18Z"

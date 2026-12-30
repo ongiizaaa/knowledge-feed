@@ -1,0 +1,693 @@
+{
+"generated_at": "2026-12-30T04:54:19Z",
+"channels": [
+{
+"url": "https://www.youtube.com/@AimMartina",
+"cat": "invest",
+"weight": 2,
+"intl": false,
+"channel_id": "",
+"name": "AimMartina",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@KKPEDGE",
+"cat": "invest",
+"weight": 2,
+"intl": false,
+"channel_id": "",
+"name": "ตรงประเด็น (KKP EDGE)",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@TheStandardWealth",
+"cat": "invest",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "TheStandardWealth",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@peesamac",
+"cat": "ai",
+"weight": 1,
+"intl": false,
+"channel_id": "UCMFRHfMTump_IPQv15LPnzw",
+"name": "Peesamac",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@LittleMomentsTH",
+"cat": "ai",
+"weight": 1,
+"intl": false,
+"channel_id": "UC-Kk9Kr6K_J-dr7jK0RcOCg",
+"name": "Little Moments",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@mewsocial",
+"cat": "ai",
+"weight": 1,
+"intl": false,
+"channel_id": "UCKfhurjoMYX6bRIatNh5F_g",
+"name": "Mew Social",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@mreflow",
+"cat": "ai",
+"weight": 1,
+"intl": true,
+"channel_id": "UChpleBmo18P08aKCIgti38g",
+"name": "mreflow",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@AIDailyBrief",
+"cat": "ai",
+"weight": 1,
+"intl": true,
+"channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+"name": "The AI Daily Brief: Artificial Intelligence News",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@atmindforkids",
+"cat": "kid",
+"weight": 1,
+"intl": false,
+"channel_id": "UCY9N0WDj7q66C5KC_Hduiqg",
+"name": "จิตวิทยาเด็กและวัยรุ่นโดยนักจิตวิทยา",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@punmainewlife",
+"cat": "kid",
+"weight": 1,
+"intl": false,
+"channel_id": "UCxJfMkfo0j8ZvtW6fXbonuw",
+"name": "ปั้นใหม่ โดยอาจารย์หมออุมาพร",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@rakluke",
+"cat": "kid",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "rakluke",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@MissionToTheMoonMedia",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
+"name": "Mission To The Moon",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@TheSecretSauceTH",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "TheSecretSauceTH",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@Manoottangwai",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "Manoottangwai",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@PaTedTalk",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "UC5HASc8B3olePnPLNTDuWOg",
+"name": "PaTedTalk",
+"ok": true,
+"error": ""
+},
+{
+"url": "https://www.youtube.com/@WOODYWORLD",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "WOODYWORLD",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable"
+},
+{
+"url": "https://www.youtube.com/@perspectivetv",
+"cat": "biz",
+"weight": 1,
+"intl": false,
+"channel_id": "",
+"name": "perspectivetv",
+"ok": false,
+"error": "ดึงไม่ได้: HTTP Error 404: Not Found"
+}
+],
+"items": [
+{
+"vid": "l4-aqJMl328",
+"ch": "https://www.youtube.com/@peesamac",
+"title": "ลองใช้ OpenAI Skydive สั่ง Mac ด้วยเสียง ปั้น 3D จนได้โปสเตอร์กับวิดีโอ",
+"published": "2026-12-16T11:59:03Z"
+},
+{
+"vid": "5Ce0MR1qHdc",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "สรุป AI Trends 2026 ปีนี้เปลี่ยนอะไร? ปีหน้าเทรนด์ไหนน่าจับตามอง? | 🔥 Highlight Tech Cafe Live #8",
+"published": "2026-12-26T01:00:33Z"
+},
+{
+"vid": "2MUlDQjm9us",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "ChatGPT Dots คืออะไร? มีข้อดี ข้อเสียอะไรบ้าง แล้วช่วยงานได้เหมือนมีเลขาส่วนตัวจริงไหม? มาดูกันครับ",
+"published": "2026-12-19T01:00:22Z"
+},
+{
+"vid": "XXnr3MJOkY8",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "Local AI คืออะไร? รัน AI บนคอมตัวเอง ทำอะไรได้บ้าง? | สอนติดตั้ง Local AI และลองใช้จริง",
+"published": "2026-12-12T01:00:19Z"
+},
+{
+"vid": "ZP4033xoQ8A",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "AI แฮกยังไง? พาดูเคสจริงที่คนร้ายใช้ AI ช่วยเจาะระบบ แล้ว AI เข้ามาช่วยตรงไหนบ้างในการโจมตีครั้งนี้?",
+"published": "2026-12-05T01:00:28Z"
+},
+{
+"vid": "Ju21Xmzur5E",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "แชร์วิธีส่วนตัวที่ผมใช้ AI Second Brain ด้วย Hermes และ Obsidian",
+"published": "2026-11-28T01:00:11Z"
+},
+{
+"vid": "qI1jEKa3HUE",
+"ch": "https://www.youtube.com/@LittleMomentsTH",
+"title": "Second Brain คืออะไร? ทำยังไงให้ AI จำข้อมูลของเราได้มากขึ้น | 🔥 Highlight Tech Cafe Live #6",
+"published": "2026-11-21T01:00:27Z"
+},
+{
+"vid": "V3-ga5t7fc8",
+"ch": "https://www.youtube.com/@mewsocial",
+"title": "GPT-6.3 Astra | โชว์ 5 งานจริงในธุรกิจลองสด ChatGPT Skydive พูดแล้ว AI คลิกให้",
+"published": "2026-12-28T12:00:37Z"
+},
+{
+"vid": "NtJtFWdv65k",
+"ch": "https://www.youtube.com/@mewsocial",
+"title": "LIVE | Gemini 4 ใช้ยังไงตัวฟรี Helium vs Neon vs Carbon เลือกให้ถูกงาน ลองจริง 5 งานธุรกิจ",
+"published": "2026-12-23T22:14:49Z"
+},
+{
+"vid": "JZEhiOPv0Fs",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "I Asked Claude Opus 5.6 to Impress Me...",
+"published": "2026-12-22T06:20:38Z"
+},
+{
+"vid": "shv234jzvXY",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: We Got A Flood of New AI This Week!",
+"published": "2026-12-18T19:09:21Z"
+},
+{
+"vid": "LMPo_oh-T1U",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "ChatGPT Just Changed How I Use My Computer",
+"published": "2026-12-16T19:58:28Z"
+},
+{
+"vid": "SNiOGPa752Q",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "GPT-6.3 Astra is WAY Better Than I Expected!",
+"published": "2026-12-15T00:08:48Z"
+},
+{
+"vid": "4jnAd8OTUCg",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: 5 Things That Blew My Mind This Week",
+"published": "2026-12-11T20:15:34Z"
+},
+{
+"vid": "Bf2pAcn394M",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "Sneaky AI Breakthroughs Everybody Missed",
+"published": "2026-12-09T15:30:31Z"
+},
+{
+"vid": "vWbrjkqwXkQ",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: Did AI Just Break The Entire Internet?",
+"published": "2026-12-04T20:20:12Z"
+},
+{
+"vid": "wqNIzUmNt9M",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: This Is The Make or Break Week!!",
+"published": "2026-11-20T19:00:16Z"
+},
+{
+"vid": "-oA6oLxWpJg",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "Insane AI Breakthroughs Nobody Is Talking About",
+"published": "2026-11-18T22:08:16Z"
+},
+{
+"vid": "JVHkb8PTMvc",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "OpenAI GPT-6.2 Astra is Here - It's Not What You Think",
+"published": "2026-11-18T01:43:27Z"
+},
+{
+"vid": "G_Jrexy_5Bg",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: Things Will Never Be The Same",
+"published": "2026-11-13T17:21:49Z"
+},
+{
+"vid": "pvl3z_GyU2Y",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "How To Build An AI Operating System For Your Life",
+"published": "2026-11-11T16:00:07Z"
+},
+{
+"vid": "2TM8W66NI_8",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "Anthropic's Fable 5.2 is the World’s Best AI Model",
+"published": "2026-11-09T23:16:34Z"
+},
+{
+"vid": "IrAHINf0M6E",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "AI News: New ChatGPT & Google Models (14 Updates Worth Knowing)",
+"published": "2026-11-06T18:20:31Z"
+},
+{
+"vid": "ep4psgAFOqc",
+"ch": "https://www.youtube.com/@mreflow",
+"title": "How I Get Claude To Edit My Videos (Step-By-Step)",
+"published": "2026-11-04T16:40:16Z"
+},
+{
+"vid": "qP3nuKW7Hwo",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "How What Using AI Means Changed This Year",
+"published": "2026-12-30T02:18:14Z"
+},
+{
+"vid": "zVrcMZuhml0",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "The Most Important AI Stories of 2026",
+"published": "2026-12-28T20:00:06Z"
+},
+{
+"vid": "1UDYWmmcplE",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "The New Age of AI Models We Can t Use",
+"published": "2026-12-28T13:13:25Z"
+},
+{
+"vid": "T7UQ6aPqtuU",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "AI Projects for Your Holiday Break",
+"published": "2026-12-28T00:08:05Z"
+},
+{
+"vid": "lUzcXzdtUBE",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "Opus 5.6's Powerful Mixed-Bag",
+"published": "2026-12-23T12:44:23Z"
+},
+{
+"vid": "37IV_gAraek",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "12 Ways Real People Are Using AI",
+"published": "2026-12-22T20:30:10Z"
+},
+{
+"vid": "0zBgjItYKOI",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "Outrage at Anthropic's Newest Policy",
+"published": "2026-12-22T13:35:04Z"
+},
+{
+"vid": "36pzvQzuV1k",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "How AI Acceleration Heals the World",
+"published": "2026-12-19T16:12:31Z"
+},
+{
+"vid": "-mInMlAqM8M",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "Why AI is Leaving Some Behind And How to Fix It",
+"published": "2026-12-18T22:00:06Z"
+},
+{
+"vid": "c0C39cPLWZw",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "Why AI Anxiety is Worse than AI Unemployment For Now",
+"published": "2026-12-18T15:05:00Z"
+},
+{
+"vid": "EYxMsKTXoZ8",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "The Two Great Fears Driving the AI Debate",
+"published": "2026-12-17T15:29:22Z"
+},
+{
+"vid": "nTwsphzog1I",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "A Potentially Massive Shift in How We Use AI",
+"published": "2026-12-16T13:57:50Z"
+},
+{
+"vid": "6pXrp2Kvqsw",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "How OpenAI Astra 6.3 Changes AI Building",
+"published": "2026-12-15T19:00:09Z"
+},
+{
+"vid": "5VgrjHYNEqA",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "An AI Pause is Getting More Likely",
+"published": "2026-12-15T14:00:10Z"
+},
+{
+"vid": "aFtdz7ZrzCI",
+"ch": "https://www.youtube.com/@AIDailyBrief",
+"title": "What I Got Right and Wrong About AI This Year",
+"published": "2026-12-12T20:32:09Z"
+},
+{
+"vid": "QM5W5utkk38",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "ปัญหาลูกไม่มั่นใจในตัวเอง Teaser l มนุษย์ลูก Podcast EP.5",
+"published": "2026-12-29T13:00:28Z"
+},
+{
+"vid": "3D9P4ZnOeFM",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "ภาวะลูกพูดช้า สู่ปัญหา Slow to warm up ตอนโต (Full Episode)  l Pa-Ma Turn Pro EP.87",
+"published": "2026-12-26T13:00:21Z"
+},
+{
+"vid": "RfBQGF1QS4s",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "ความยากในการสมดุลชีวิตคู่กับความเป็นแม่ Teaser l คลายปมพอดแคส EP.7",
+"published": "2026-12-22T13:00:02Z"
+},
+{
+"vid": "Ur84RBxSu4A",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "ลูกยังไม่คว่ำหงาย แม่ช่วยเสริมพัฒนาการได้เองที่บ้าน (Full Episode)  l Pa-Ma Turn Pro EP.86",
+"published": "2026-12-19T12:57:29Z"
+},
+{
+"vid": "ErBatrcFUv0",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "Unbox ของเล่นของไทย พร้อมทริคการเลือกใช้สีสำหรับเด็ก l ห้องของเล่น EP. 5 (Teaser)",
+"published": "2026-12-15T14:46:06Z"
+},
+{
+"vid": "w2idWjPa2TM",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "สมดุลชีวิตเมื่อ CEO ต้องมารับบทบาท Working Mom (Full Episode)  l Pa-Ma Turn Pro EP.85",
+"published": "2026-12-12T13:00:31Z"
+},
+{
+"vid": "xkY04A8xvpY",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "การเลี้ยงลูกบนที่ราบ เพื่อลูกมีความสุขง่ายตอนโต Teaser l มนุษย์ลูก Podcast EP4",
+"published": "2026-12-08T09:30:22Z"
+},
+{
+"vid": "4KOMdf6UcTA",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "หมอโรคกระดูกและข้อเด็กชวนคุย ปัญหาเท้าแบน เดินเป็ด และการคลาน Full Episode l Pa-Ma Turn Pro EP.84",
+"published": "2026-12-05T13:00:11Z"
+},
+{
+"vid": "_nZ3vzkPnC4",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "Live  คุณพ่อคุณแม่ถามมานักจิตวิทยาตอบให้วันที่ 3 ธันวาคม 2569",
+"published": "2026-12-04T03:09:39Z"
+},
+{
+"vid": "rsOJ7k5-DvU",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "แม่ฟูลไทม์ชีวิตที่ไม่ง่าย Teaser l คลายปมพอดแคส EP.6",
+"published": "2026-12-01T09:01:09Z"
+},
+{
+"vid": "Tcwdw0uL19M",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "การโทษตัวเองของแม่ และความยาก เมื่อลูกคลอดก่อนกำหนด Full Episode l Pa-Ma Turn Pro EP.83",
+"published": "2026-11-28T13:00:21Z"
+},
+{
+"vid": "JQ5rumUY37w",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "วิธีรับมือปัญหาลูกโกหก แบบไหนที่ไม่ควรปล่อยผ่าน Teaser l มนุษย์ลูก Podcast",
+"published": "2026-11-24T09:00:21Z"
+},
+{
+"vid": "FVkiUXA5YRU",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "กว่าจะมีวันที่แม่พาลูกก้าวผ่านภาวะปรับตัวช้า (Slow To Warm Up) l Pa-Ma Turn Pro EP.82",
+"published": "2026-11-21T13:00:21Z"
+},
+{
+"vid": "QZIhIjuUTqA",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "Unbox ชวนเล่นของเล่นสัญชาติญี่ปุ่น l ห้องของเล่น EP. 4 (FULL EPISODE)",
+"published": "2026-11-17T10:02:47Z"
+},
+{
+"vid": "y7uMEvP_XV8",
+"ch": "https://www.youtube.com/@atmindforkids",
+"title": "Unbox ชวนเล่นของเล่นสัญชาติญี่ปุ่น l ห้องของเล่น EP. 4 (TEASER)",
+"published": "2026-11-17T09:00:24Z"
+},
+{
+"vid": "Nglp9HeT-98",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "มาออกแบบชีวิตลูกกัน",
+"published": "2026-10-06T03:00:30Z"
+},
+{
+"vid": "y_ifW2Obpwo",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "การติดตามเด็กออทิสติกหลังตรวจครั้งแรก",
+"published": "2026-03-20T02:26:13Z"
+},
+{
+"vid": "LJYBjKoKawQ",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "การตรวจเด็กออทิสติก ครั้งแรก",
+"published": "2026-03-20T02:23:39Z"
+},
+{
+"vid": "1kLTckEjB1c",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "ทักษะในการตัดสินใจเลือกเป็นสิ่งสำคัญ",
+"published": "2026-02-19T07:31:58Z"
+},
+{
+"vid": "XQRjob4_qYM",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "เด็กผู้ชายมักไม่ค่อยเล่าปัญหา",
+"published": "2026-02-19T07:17:55Z"
+},
+{
+"vid": "Csp3ej9WJYM",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "สอนลูกอนุบาลให้รักการอ่าน",
+"published": "2026-02-19T06:02:35Z"
+},
+{
+"vid": "Q3S4aDTW1eU",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "สัมภาษณ์ตอนที่ 4",
+"published": "2026-01-09T03:00:25Z"
+},
+{
+"vid": "vxZxMf4nung",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "#สอนที่โรงพยาบาลจุฬาฯ แยกระหว่างออทิสติกกับซึมเศร้า",
+"published": "2026-01-08T13:41:21Z"
+},
+{
+"vid": "m_nG3Ev598s",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "ลูกขี้กังวล ขาดความมั่นใจ",
+"published": "2026-01-08T13:40:58Z"
+},
+{
+"vid": "4UN2ZSze2JQ",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "ช่วยลูกตั้งเป้าหมายที่เป็นไปได้",
+"published": "2026-01-08T13:39:38Z"
+},
+{
+"vid": "Gcd3BFJ9cW4",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "#เติบโตอย่างรอบด้าน #สัมภาษณ์ตอนที่ 3",
+"published": "2025-11-07T00:00:30Z"
+},
+{
+"vid": "IPnnWpM-tME",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "#เติบโตอย่างรอบด้าน #สัมภาษณ์ตอนที่2",
+"published": "2025-11-04T00:00:18Z"
+},
+{
+"vid": "MaG1nE0JaBo",
+"ch": "https://www.youtube.com/@punmainewlife",
+"title": "#เติบโตอย่างรอบด้าน   ตอนที่ 1",
+"published": "2025-11-01T23:00:21Z"
+},
+{
+"vid": "EInZ6kyx0TU",
+"ch": "https://www.youtube.com/@MissionToTheMoonMedia",
+"title": "บทเรียนชีวิตราคาแพงในวัย 20 30 40 ยิ่งรู้เร็วยิ่งดี | Mission To The Moon EP.2809",
+"published": "2026-12-29T13:00:00Z"
+},
+{
+"vid": "r48AuGaCeSU",
+"ch": "https://www.youtube.com/@MissionToTheMoonMedia",
+"title": "ตั้งเป้าหมายอย่างไรไม่ให้ล้มเลิกกลางทาง? พร้อม 7 ปณิธานปี 2027 ของรวิศ | Mission To The Moon EP.2808",
+"published": "2026-12-28T13:00:04Z"
+},
+{
+"vid": "HkSd04zF68s",
+"ch": "https://www.youtube.com/@MissionToTheMoonMedia",
+"title": "ไม่อยากรับจบทุกคำขอ ต้องมี ‘คู่มือปฏิเสธคน’ | วัย Time งาน EP.18",
+"published": "2026-12-27T13:00:19Z"
+},
+{
+"vid": "TYLaC8evIZI",
+"ch": "https://www.youtube.com/@MissionToTheMoonMedia",
+"title": "กลไกลวงความสนใจ ที่ขโมยชีวิตไปทีละนาที #สรุปหนังสือ The Sirens' Call | Mission To The Moon EP.2807",
+"published": "2026-12-26T13:00:37Z"
+},
+{
+"vid": "YAc1Jw4BymM",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "ไลอ้อนควีน “ตัวจริง” !! เกี๊ยว มังกรหยก หัวหน้าคณะผู้พลิกโฉมการเชิดสิงโต | ป๋าเต็ดทอล์ก",
+"published": "2026-12-25T12:00:05Z"
+},
+{
+"vid": "akCHH0bsfqw",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "(FULL EP.) แฟนพันธุ์ท้อ “BUS”",
+"published": "2026-12-18T12:35:27Z"
+},
+{
+"vid": "s7-Q4wfVrPw",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "(ตอนจบ) อย่ายึดติดกับ ‘ ปัน ’ | PUN PART 2 | ป๋าเต็ดทอล์ก",
+"published": "2026-12-11T12:27:50Z"
+},
+{
+"vid": "RV0F49PiZK4",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "กว่าจะเป็น ‘ปัน’ มัน.. ไม่ง่ายอย่างที่คิด | PUN PART 1 | ป๋าเต็ดทอล์ก",
+"published": "2026-12-04T12:31:17Z"
+},
+{
+"vid": "8b-pHVELUKQ",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "KEF XIO ซาวด์บาร์ “ตัวท็อป” ที่อัปเกรดให้สุดขึ้นได้อีก ด้วย KEF KW2 #ป๋าเต็ด #ลองของ",
+"published": "2026-12-03T12:00:22Z"
+},
+{
+"vid": "xLEAWZed3as",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "(PART 2) สิ่งที่การแสดงมอบให้ และพรากไปจากชีวิตของใบเฟิร์น พิมพ์ชนก | ป๋าเต็ดทอล์ก",
+"published": "2026-11-27T12:00:02Z"
+},
+{
+"vid": "RcqWDbkGjek",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "(PART 1) “ความอ่อนไหว” ใน “วัยเด็ก” ของด.ญ.พิมพ์ชนก | ป๋าเต็ดทอล์ก",
+"published": "2026-11-20T12:00:40Z"
+},
+{
+"vid": "r9Q9N7QYods",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "(เทปลับ dox) คนกลุ่มแรกที่ได้ดูสารคดีหนึ่งในวงประหลาดสุดในโลก I SPECIAL EP. LUNATIC SUMMER PARADOX",
+"published": "2026-11-13T15:36:24Z"
+},
+{
+"vid": "z36uEB2gsUU",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "ใจฟู..ไม่ไหวแล้ว Prod. DJ PATED #ป๋าเต็ด #djpated",
+"published": "2026-11-13T06:58:05Z"
+},
+{
+"vid": "pbU3Ax_nvdY",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "ภูมิใจนำเสนอ “KIKI”",
+"published": "2026-11-06T12:00:10Z"
+},
+{
+"vid": "LyfOjCGNWFM",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "แฟนพันธุ์ท้อ “POTATO”",
+"published": "2026-10-30T12:00:39Z"
+},
+{
+"vid": "TUnHeCL6eso",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "นิ้ง ชัญญา ความพยายาม 3 ปี เพื่อปรากฏตัว 1 นาทีบนหนังของโจวชิงฉือ | ป๋าเต็ดทอล์ก",
+"published": "2026-10-28T12:44:05Z"
+},
+{
+"vid": "3adt9HHtrZI",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "The \"NEXT CHAPTER\" of Nene Royal | HIGHLIGHT [WITH ENGLISH CC.]",
+"published": "2026-10-26T12:00:23Z"
+},
+{
+"vid": "PBTcWUZ3BkM",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "Surprise Collab with “Linkin Park” | HIGHLIGHT [WITH ENGLISH CC.]",
+"published": "2026-10-25T12:00:39Z"
+},
+{
+"vid": "1dGzy2voyNg",
+"ch": "https://www.youtube.com/@PaTedTalk",
+"title": "A Last Performance “Seven Nation Army” | HIGHLIGHT [WITH ENGLISH CC.]",
+"published": "2026-10-24T12:00:26Z"
+}
+]
+}
