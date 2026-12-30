@@ -125,7 +125,7 @@ const mine=i=>S.mine.some(m=>m.id===i.id);
 function queue(k=cat()){
   const out=[], seen=new Set, put=i=>{if(i&&i.cat===k&&!isDone(i)&&!seen.has(i.id)){seen.add(i.id);out.push(i)}};
   const want=S.audio?'audio':'yt', c=S.cur[k];
-  if(c&&(c.kind===want||c.kind==='link'||mine(c)))put(c);
+  if(c&&(c.kind===want||c.kind==='link'||mine(c))&&(!loaded||c.kind==='link'||mine(c)||S.pos[c.id]?.t>5||feed.some(f=>f.id===c.id)))put(c);
   S.mine.forEach(put);
   // สลับทีละช่อง ช่องที่เน้น (weight 2) ได้ 2 คลิปต่อรอบ
   const rr=kind=>{const g={};feed.filter(i=>i.kind===kind&&(!i.intl||S.intl)&&i.cat===k&&!isDone(i)).forEach(i=>(g[i.show]??=[]).push(i));const c=Object.entries(g);for(let go=1;go;){go=0;for(const[n,a]of c)for(let w=W[n]||1;w--&&a.length;go=1)put(a.shift())}};
