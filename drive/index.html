@@ -191,8 +191,8 @@ function btn(){$('play').innerHTML=playing?ICON.pause:ICON.play;$('play').ariaLa
 function set(p){playing=p;wake(p);btn();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
 function keep(){if(!item)return;if(item.kind==='audio'&&au.dataset.id===item.id&&au.readyState>0&&!au.seeking)mark(au.currentTime,au.duration);else if(item.kind==='yt'&&ytReady&&ytId===item.id){const t=yt.getCurrentTime?.();if(t>0&&playing)mark(t,yt.getDuration())}}
 function stop(){keep();au.pause();if(ytReady&&ytId)try{yt.pauseVideo()}catch{}if(playing)set(false)}
-function pick(i){if(item?.id!==i?.id){stop();const p=item&&P();if(p?.d&&p.t/p.d>.95&&item.kind!=='link')setDone(item,true)}
-  item=i||null;if(item){S.cur[item.cat]=slim(item);save();if(item.kind==='yt')cue()}draw()}
+function pick(i,play){if(item?.id!==i?.id){stop();const p=item&&P();if(p?.d&&p.t/p.d>.95&&item.kind!=='link')setDone(item,true)}
+  item=i||null;if(item){S.cur[item.cat]=slim(item);save();if(item.kind==='yt'){if(play&&ytReady){tried=ytId=item.id;yt.loadVideoById({videoId:item.vid,startSeconds:P().t})}else cue()}}draw();if(play&&item&&item.kind==='audio')start()}
 function start(){
   if(!item)return;say('');const p=P(), at=p.d&&p.d-p.t<15?0:p.t;
   if(item.kind==='link'){const l=item.les?.find(l=>!l.ok&&l.u);window.open(l?l.u:item.src,'_blank','noopener');return}
@@ -206,11 +206,11 @@ function meta(){if(!('mediaSession'in navigator))return;const m=navigator.mediaS
 function seekTo(t){t=Math.max(0,t);const p=P();if(p.d)t=Math.min(t,p.d-1);mark(t,p.d);if(item.kind==='audio'&&au.dataset.id===item.id)au.currentTime=t;if(item.kind==='yt'&&ytReady&&ytId===item.id){if(playing)yt.seekTo(t,true);else yt.cueVideoById({videoId:item.vid,startSeconds:t})}}
 const seek=n=>item&&seekTo(P().t+n);
 function ended(){if(!item)return;setDone(item,true);fails=0;const d=new Date().getDay();if(d!==seenDay)seenDay=day=d;advance(true)}
-function advance(p){item=null;playing=false;const n=autoNext();pick(n);if(p&&n&&n.kind!=='link')n.kind==='yt'&&ytReady?(tried=n.id,yt.loadVideoById({videoId:n.vid,startSeconds:P().t})):start();else wake(false)}
+function advance(p){item=null;playing=false;const n=autoNext();pick(n,p);if(!p||!n||n.kind==='link')wake(false)}
 // ข้าม = ยังไม่นับว่าฟังจบ คลิปที่ฟังค้างกลับไปหาได้ในแท็บ "ฟังค้างไว้"
 let skipped=new Set;
 function go(){if(!item)return;const p=playing;skipped.add(item.id);let n=queue().find(i=>!skipped.has(i.id));if(!n){skipped=new Set([item.id]);n=queue().find(i=>i.id!==item.id)}if(!n){say('ไม่มีรายการอื่นในหมวดนี้');return}
-  pick(n);if(p&&n.kind!=='link')n.kind==='yt'&&ytReady?(tried=n.id,yt.loadVideoById({videoId:n.vid,startSeconds:P().t})):start()}
+  pick(n,p)}
 au.onplaying=()=>{fails=0;set(true)};au.onpause=()=>{if(!au.ended&&item?.kind==='audio'){keep();if(playing)set(false)}};au.onended=ended;
 au.onerror=()=>{if(!item||item.kind!=='audio'||!au.getAttribute('src'))return;const was=item;au.removeAttribute('src');au.dataset.id='';set(false);
   say(navigator.onLine===false?'ไม่มีสัญญาณเน็ต แตะเล่นอีกครั้งเมื่อสัญญาณกลับมา':fails++?'เปิดตอนนี้ไม่ได้ แตะข้ามเพื่อไปต่อ':'สัญญาณสะดุด กำลังลองใหม่');if(fails===1&&navigator.onLine!==false)setTimeout(()=>item===was&&start(),2000)};
@@ -242,7 +242,7 @@ $('list').onclick=e=>{const b=e.target.closest('[data-p],[data-k]');if(!b)return
   if(b.dataset.k){setDone(i,!isDone(i));drawList();return}
   if(isDone(i)){setDone(i,false);delete S.pos[i.id]}
   if(S.sch[day]!==i.cat){const d=ORDER.find(n=>S.sch[n]===i.cat);if(d!==undefined)day=d}
-  tab='q';pick(i);if(i.kind==='yt'&&ytReady)yt.loadVideoById({videoId:i.vid,startSeconds:P().t});else if(i.kind!=='link')start();scrollTo({top:0,behavior:'smooth'})};
+  tab='q';if(item?.id===i.id)start();else pick(i,true);scrollTo({top:0,behavior:'smooth'})};
 const keepCourse=()=>{const x=S.mine.findIndex(m=>m.id===item.id);if(x>=0)S.mine[x]=slim(item);else S.mine.push(slim(item));S.cur[item.cat]=slim(item);save()};
 $('les').onclick=e=>{const b=e.target.closest('[data-l]');if(b){const l=item.les[b.dataset.l];l.ok=l.ok?0:Date.now();keepCourse();drawLessons();drawList();return}
   if(e.target.id==='ls'){const v=$('lt').value.trim(),was=Object.fromEntries((item.les||[]).map(l=>[l.t,l.ok]));
