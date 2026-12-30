@@ -11,6 +11,7 @@ on:
       - fetch.py
       - drive/shows.json
       - drive/fetch_audio.py
+      - drive/fetch_videos.py
       - .github/workflows/update.yml
 
 permissions:
@@ -33,7 +34,9 @@ jobs:
 
       - name: Fetch podcast audio for drive/
         if: always()
-        run: python3 drive/fetch_audio.py
+        run: |
+          python3 drive/fetch_audio.py
+          python3 drive/fetch_videos.py
 
       - name: Commit new data
         if: always()

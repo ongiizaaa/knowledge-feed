@@ -52,8 +52,10 @@ def iso(text):
 
 
 def parse(xml, show, limit):
-    rows = []
-    for it in ET.fromstring(xml).iter("item"):
+    rows, root = [], ET.fromstring(xml)
+    pic = lambda el: re.sub(r"^http://", "https://", el.get("href") or "") if el is not None else ""
+    cover = pic(root.find("channel/" + ITUNES + "image"))
+    for it in root.iter("item"):
         enc = it.find("enclosure")
         src = (enc.get("url") or "").strip() if enc is not None else ""
         if not re.match(r"https?://", src):
@@ -66,6 +68,7 @@ def parse(xml, show, limit):
             "title": html.unescape((it.findtext("title") or "ไม่มีชื่อตอน").strip()),
             "src": src, "dur": seconds(it.findtext(ITUNES + "duration")),
             "published": iso(it.findtext("pubDate")),
+            "img": pic(it.find(ITUNES + "image")) or cover,
         })
     rows.sort(key=lambda r: r["published"], reverse=True)
     return rows[:limit]

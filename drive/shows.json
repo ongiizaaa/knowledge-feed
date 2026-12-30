@@ -1,15 +1,29 @@
 {
   "episodes_per_show": 30,
+  "videos_per_channel": 60,
   "shows": [
-    {"cat":"invest","name":"ลงทุนแมน","url":"https://feeds.soundcloud.com/users/soundcloud:users:915879652/sounds.rss"},
-    {"cat":"invest","name":"Finnomena Podcast","url":"https://feed.podbean.com/finnomena/feed.xml"},
-    {"cat":"ai","name":"The Artificial Intelligence Show (อังกฤษ)","url":"https://feeds.captivate.fm/theartificialintelligenceshow/"},
+    {"cat":"invest","name":"Morning Wealth","url":"https://anchor.fm/s/3f79955c/podcast/rss"},
     {"cat":"kid","name":"รักลูก PODCAST","url":"https://anchor.fm/s/4d896cbc/podcast/rss"},
-    {"cat":"kid","name":"PedsDocTalk (อังกฤษ)","url":"https://feeds.megaphone.fm/FAMM2866220157"},
-    {"cat":"slide","name":"The Presentation Podcast (อังกฤษ)","url":"https://rss.libsyn.com/shows/78659/destinations/357614.xml"},
-    {"cat":"slide","name":"Next Slide Please (อังกฤษ)","url":"https://api.riverside.com/hosting/K0paafVK.rss"},
     {"cat":"biz","name":"The Secret Sauce","url":"https://anchor.fm/s/1104e5104/podcast/rss"},
-    {"cat":"life","name":"Mission To The Moon","url":"https://feed.podbean.com/missiontothemoonmm/feed.xml"}
+    {"cat":"biz","name":"Mission To The Moon","url":"https://feed.podbean.com/missiontothemoonmm/feed.xml"}
   ],
-  "youtube": {"KKP EDGE":"invest","Aim Martina":"invest"}
+  "channels": [
+    {"cat":"invest","weight":2,"url":"https://www.youtube.com/@AimMartina","channel_id":"UChPKw4Ve9XPwM03JO9pbMMw"},
+    {"cat":"invest","weight":2,"name":"ตรงประเด็น (KKP EDGE)","url":"https://www.youtube.com/@KKPEDGE","channel_id":"UCPAohlaU7tWI5nenULLO7TQ","playlist_id":"PL5XrOyaYOQHIOg0kfm07UTVlH1TexCoAT","match":"ตรงประเด็น"},
+    {"cat":"invest","weight":1,"url":"https://www.youtube.com/@TheStandardWealth"},
+    {"cat":"ai","url":"https://www.youtube.com/@peesamac"},
+    {"cat":"ai","url":"https://www.youtube.com/@LittleMomentsTH"},
+    {"cat":"ai","url":"https://www.youtube.com/@mewsocial"},
+    {"cat":"ai","intl":true,"url":"https://www.youtube.com/@mreflow"},
+    {"cat":"ai","intl":true,"url":"https://www.youtube.com/@AIDailyBrief"},
+    {"cat":"kid","url":"https://www.youtube.com/@atmindforkids"},
+    {"cat":"kid","url":"https://www.youtube.com/@punmainewlife"},
+    {"cat":"kid","url":"https://www.youtube.com/@rakluke"},
+    {"cat":"biz","url":"https://www.youtube.com/@MissionToTheMoonMedia","channel_id":"UC9sGR_RNjzW7vEiTZKj4E_Q"},
+    {"cat":"biz","url":"https://www.youtube.com/@TheSecretSauceTH","channel_id":"UC9WlLtavtOylaWHDl6Uk00Q"},
+    {"cat":"biz","url":"https://www.youtube.com/@Manoottangwai"},
+    {"cat":"biz","url":"https://www.youtube.com/@PaTedTalk"},
+    {"cat":"biz","url":"https://www.youtube.com/@WOODYWORLD"},
+    {"cat":"biz","url":"https://www.youtube.com/@perspectivetv"}
+  ]
 }
