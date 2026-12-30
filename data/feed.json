@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:05:33Z",
+ "generated_at": "2026-12-30T05:09:54Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,7 +9,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:05:33Z",
+   "last_checked": "2026-12-30T05:09:54Z",
    "last_ok": "2026-12-30T04:55:32Z",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
@@ -23,7 +23,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:05:33Z",
+   "last_checked": "2026-12-30T05:09:54Z",
    "last_ok": "2026-12-30T05:01:48Z",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
@@ -35,10 +35,11 @@
    "name": "Mission To The Moon",
    "url": "https://www.youtube.com/@MissionToTheMoonMedia",
    "enabled": true,
-   "ok": false,
-   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:05:33Z",
-   "last_ok": "2026-12-30T05:01:48Z",
+   "ok": true,
+   "error": "",
+   "last_checked": "2026-12-30T05:09:54Z",
+   "last_ok": "2026-12-30T05:09:54Z",
+   "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
    "count": 60,
    "latest_title": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 #missiontothemoon #ClearYourThoughts",
    "latest_at": "2026-12-30T04:43:30Z"
@@ -51,7 +52,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:05:33Z",
+   "last_checked": "2026-12-30T05:09:54Z",
    "last_ok": "2026-12-29T18:44:26Z",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
@@ -67,7 +68,7 @@
    "thumb": "https://i.ytimg.com/vi/IgdCgdzCmqI/mqdefault.jpg",
    "summary": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 . คอมเมนต์จากผู้เรียนที่ทำให้วิทยากรของเราประทับใจที่สุด . ขอบคุณเดอะแบกทุกท่านที่มาเรียนรู้ด้วยกันใน Clear Your Thoughts คอร์สสำหรับเดอะแบก ขอให้ปีใหม่นี้ “ชัด…",
    "is_short": true,
-   "views": 4,
+   "views": 11,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T05:01:48Z"
@@ -80,7 +81,7 @@
    "thumb": "https://i.ytimg.com/vi/EInZ6kyx0TU/mqdefault.jpg",
    "summary": "ถ้าย้อนกลับไปคุยกับตัวเองตอนอายุ 20 ได้ คุณอยากเตือนตัวเองเรื่องอะไร? . Mark Manson นักเขียนชื่อดัง เคยรวบรวมบทเรียนจากประสบการณ์ของตัวเอง รวมถึงคำแนะนำจากผู้อ่านอีกหลายร้อยคน จนพบเรื่องน่าสนใจว่า…",
    "is_short": false,
-   "views": 42712,
+   "views": 43867,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -119,7 +120,7 @@
    "thumb": "https://i.ytimg.com/vi/Ai6CUAHYIok/mqdefault.jpg",
    "summary": "ทำไมปณิธานปีใหม่ของคนส่วนใหญ่ถึงล้มเหลว? . ดูคลิป วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805 แบบเต็มๆ ได้ที่ Mission To The Moon . #พัฒนาตัวเอง #DanKoe…",
    "is_short": true,
-   "views": 760,
+   "views": 763,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -132,7 +133,7 @@
    "thumb": "https://i.ytimg.com/vi/gguRV_zHZMA/mqdefault.jpg",
    "summary": "จำเป็นไหมที่เราต้องเร่งตัวเองให้เก่งขึ้น ในวันที่ต้องวิ่งแข่งกับเวลาและเทคโนโลยี... . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 1117,
+   "views": 1124,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -171,7 +172,7 @@
    "thumb": "https://i.ytimg.com/vi/r48AuGaCeSU/mqdefault.jpg",
    "summary": "ทุกต้นปีเราเต็มไปด้วยความตั้งใจ อยากออกกำลังกายให้มากขึ้น อยากเก็บเงินให้ได้เยอะขึ้น อยากเปลี่ยนตัวเองให้ดีขึ้นกว่าเดิม . แต่พอผ่านไปไม่กี่สัปดาห์ ความตั้งใจเหล่านั้นก็เริ่มหายไป…",
    "is_short": false,
-   "views": 36410,
+   "views": 36512,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -236,7 +237,7 @@
    "thumb": "https://i.ytimg.com/vi/4kK_CsEmKlc/mqdefault.jpg",
    "summary": "ในยุคที่เปิดกว้างในการสร้างรายได้…เราจะมีโอกาสสร้างเงินได้แม้ไม่มีงานทำได้จริงแค่ไหน . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 2645,
+   "views": 2681,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -262,7 +263,7 @@
    "thumb": "https://i.ytimg.com/vi/HkSd04zF68s/mqdefault.jpg",
    "summary": "ตอบรับคำขอคนอื่นไปเพราะอยากให้อีกฝ่ายสบายใจ แต่กลายเป็นคนที่ต้อง ‘รับจบ’ ในทุกๆ เรื่องซะงั้น! . ไม่ว่าจะเรื่องงาน คนใกล้ตัว เพื่อน หรือครอบครัว หลายคนมักตกอยู่ในภาวะจำใจตกปากรับคำ เพียงเพราะพูดคำว่า…",
    "is_short": false,
-   "views": 12703,
+   "views": 12728,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -275,7 +276,7 @@
    "thumb": "https://i.ytimg.com/vi/-CDRLdW9z3c/mqdefault.jpg",
    "summary": "โชคชะตาของชีวิตเรา อาจถูกกำหนดด้วย วิธีที่เรารับมือกับความบังเอิญในชีวิต . ดูคลิป บทเรียนจาก Forrest Gump ไม่มีแผนมา 5 ปี แต่สำเร็จทุกอย่าง? | Mission To The Moon EP.2797 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 3353,
+   "views": 3344,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -353,7 +354,7 @@
    "thumb": "https://i.ytimg.com/vi/TYLaC8evIZI/mqdefault.jpg",
    "summary": "ทำไมเราถึงทนอยู่กับ \"ความเงียบ\" ไม่ได้อีกต่อไป? เพียงแค่วางมือถือลงไม่กี่วินาที โลกก็ดูเหมือนจะน่าอึดอัดขึ้นมาทันที . ความจริงก็คือ เรากำลังตกอยู่ใน \"กลไกลวงความสนใจ\"…",
    "is_short": false,
-   "views": 33602,
+   "views": 33641,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
