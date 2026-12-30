@@ -10,6 +10,7 @@ sys.path.insert(0, str(HERE.parent))
 from fetch import MAX_BYTES, UA, http_get, parse_youtube
 
 OUT = HERE.parent / "data" / "videos.json"
+LOCKED = set()
 FEED = "https://www.youtube.com/feeds/videos.xml?"
 
 
@@ -88,6 +89,9 @@ def read_page(url):
             title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", []))
         ss = list(texts(v))
         dur = length(ss)
+        if any(t != title and len(t) < 40 and re.search(r"สมาชิก|members", t, re.I) for t in ss):
+            LOCKED.add(vid)                                       # คลิปเฉพาะสมาชิกช่อง เล่นในแอปไม่ได้
+            continue
         if not rows and not ago(ss):
             print("    ไม่พบวันที่ใน", ss[:14])
         if re.fullmatch(r"[\w-]{11}", vid) and title and dur:       # ไม่มีความยาว = ไลฟ์ที่ยังไม่จบหรือคลิปที่ซ่อน
@@ -172,6 +176,7 @@ def main():
                 failed.append(ch)
             if ch.get("match"):
                 rows = {v: r for v, r in rows.items() if ch.get("playlist_id") or ch["match"] in r["title"]}
+            rows = {v: r for v, r in rows.items() if v not in LOCKED}
             for r in rows.values():
                 r.setdefault("dur", 0)
             items[ch["url"]] = sorted(rows.values(), key=lambda r: r["published"], reverse=True)[:limit]
@@ -182,6 +187,7 @@ def main():
         time.sleep(20)
     for e in status.values():
         print("ok  " if e["ok"] else "FAIL", e["name"], len(items[e["url"]]), e["error"])
+    print("คลิปเฉพาะสมาชิกที่ตัดออก", len(LOCKED))
     OUT.write_text(json.dumps({"generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "channels": [status[c["url"]] for c in conf["channels"]],
                                "items": [i for c in conf["channels"] for i in items[c["url"]]]},
