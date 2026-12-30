@@ -2,208 +2,284 @@
 <html lang="th"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ขึ้นรถฟัง</title>
-<meta name="claude:search" content="เว็บแอปฟังความรู้ตอนขับรถ แบ่งหมวดตามวัน กดปุ่มเดียวเล่นหมวดของวันนี้ต่อจากจุดที่ค้างไว้ พื้นหน้าจอเป็นสีประจำวัน มีคิวพอดแคสต์ คลิป YouTube และคอร์สออนไลน์">
+<meta name="description" content="ฟังและดูความรู้วันละหมวด เล่นต่อจากจุดที่ค้างไว้">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
 <style>
 /* สีพื้นคือสีประจำวันของไทย มองแวบเดียวรู้ว่าวันนี้หมวดไหน */
 :root{color-scheme:light dark;--day:#ffd23f;--night:#3b2f00;--bg:light-dark(var(--day),var(--night));--ink:light-dark(#17130a,#fbf7ec);--sheet:light-dark(#fff,#15130f);--sink:light-dark(#17130a,#fbf7ec);--mute:light-dark(#5d5850,#b9b3a7);--line:light-dark(#dedad2,#3a362f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Anuphan,"Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
-button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--sheet);color:var(--sink);font:16px/1.5 Anuphan,"Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.w{max-width:620px;margin:auto;padding:0 20px}[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:12px 0 0}
-#week button{height:48px;border:0;border-radius:12px;background:none;font-weight:600;position:relative}
+.w{max-width:1320px;margin:auto;padding:0 16px}h1,h2,p{margin:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+#top{background:var(--bg);color:var(--ink);padding-bottom:20px}
+.bar{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding:10px 0}
+#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;flex:1 1 320px;max-width:460px}
+#week button{height:44px;border:0;border-radius:12px;background:none;font-weight:600;position:relative}
 #week [aria-pressed=true]{background:var(--ink);color:var(--bg)}
-#week .t::after{content:"";position:absolute;left:50%;bottom:5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:currentColor}
-h1{font-size:clamp(34px,10vw,48px);line-height:1.15;margin:20px 0 14px;text-wrap:balance}
-#day{font-weight:600;display:block;font-size:17px;line-height:1.5}
-#title{font-size:20px;line-height:1.4;font-weight:600;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:56px}
-#show{margin:4px 0 14px}
-#bar{width:100%;height:44px;margin:0;accent-color:var(--ink);display:block}
+#week .t::after{content:"";position:absolute;left:50%;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:currentColor}
+.seg{display:flex;border:2px solid var(--ink);border-radius:99px;overflow:hidden;margin-inline-start:auto}
+.seg button{border:0;background:none;padding:0 16px;height:40px;font-weight:600}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:4px 0 12px}#day{font-size:17px;font-weight:600;display:block}
+.stage{display:grid;gap:16px}
+#frame{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;position:relative}
+#frame iframe{width:100%;height:100%;border:0;display:block}#art{width:100%;height:100%;object-fit:contain;display:block}
+#blank{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:20px;font-weight:600}
+#title{font-size:19px;line-height:1.45;font-weight:600}#show{margin-top:2px}
+#bar{width:100%;height:36px;margin:6px 0 0;accent-color:var(--ink);display:block}
 .times{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:15px}
-.ctl{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-items:center;padding:14px 0 10px}
-#play{width:148px;height:148px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center}
-#play svg{width:68px;height:68px}.side{width:84px;height:84px;border-radius:50%;border:3px solid var(--ink);background:none;font-weight:700;font-size:17px;line-height:1.2}
-#msg{min-height:26px;margin:0 0 6px;text-align:center;font-weight:600}
-.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding-bottom:26px}
-.pill{min-height:44px;border:2px solid var(--ink);background:none;border-radius:99px;padding:6px 16px;font-weight:600;text-decoration:none;color:inherit;display:inline-flex;align-items:center}
-#yt{aspect-ratio:16/9;background:#000;margin:8px 0;border-radius:12px;overflow:hidden}#yt iframe{width:100%;height:100%;border:0;display:block}
-#pv{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:6px 16px}
-</style>
-<div id="pv" hidden>ตัวอย่าง: ชื่อตอนเป็นข้อมูลสมมติ และไม่มีเสียงจริง</div>
-<main class="w">
-<nav id="week" aria-label="เลือกวัน"></nav>
-<h1><span id="day"></span><span id="cat"></span></h1>
-<div id="yt" hidden></div>
-<p id="title">กำลังโหลดรายการ</p><p id="show"></p>
-<div id="prog"><input id="bar" type="range" min="0" max="1" value="0" step="1" aria-label="ตำแหน่งที่ฟัง"><div class="times"><span id="now"></span><span id="left"></span></div></div>
-<div class="ctl"><button class="side" id="back">ย้อน<br>30 วิ</button><button id="play" aria-label="เล่น"></button><button class="side" id="next">ข้าม<br>ตอน</button></div>
-<p id="msg" role="status"></p>
-<div class="row"><button class="pill" id="speed"></button><button class="pill" id="done">ฟังจบแล้ว</button><a class="pill" id="open" target="_blank" rel="noopener" hidden>เปิดในแอป YouTube</a></div>
-</main>
-<style>
-#sheet{background:var(--sheet);color:var(--sink);padding:8px 0 60px}
-h2{font-size:22px;line-height:1.3;margin:28px 0 8px}
-.q{list-style:none;margin:0;padding:0}.q li{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--line)}
-.q button.i{flex:1;text-align:start;background:none;border:0;padding:12px 0;min-height:60px}.q b{display:block;font-weight:600;overflow-wrap:anywhere}.q small{font-size:14px;color:var(--mute)}
-.x{flex:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--mute);font-size:14px}
+.ctl{display:flex;align-items:center;justify-content:center;gap:20px;padding:10px 0}
+#play{width:112px;height:112px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+#play svg{width:54px;height:54px}.side{width:76px;height:76px;border-radius:50%;border:3px solid var(--ink);background:none;font-weight:700;font-size:16px;line-height:1.2}
+#msg{min-height:24px;margin-bottom:6px;text-align:center;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.pill{min-height:44px;border:2px solid var(--ink);background:none;border-radius:99px;padding:6px 16px;font-weight:600;text-decoration:none;color:inherit;display:inline-flex;align-items:center;gap:8px}
+@media(min-width:900px){.stage{grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:28px;align-items:center}#frame{max-height:66vh;width:100%}}
+
+.stage.lk{grid-template-columns:minmax(0,1fr)}
+.tabs{display:flex;gap:4px 18px;border-bottom:1px solid var(--line);margin-top:18px;overflow-x:auto}
+.tabs button{flex:none;border:0;border-bottom:4px solid transparent;background:none;padding:10px 2px;font-weight:700;font-size:18px;color:var(--mute)}
+.tabs [aria-selected=true]{color:var(--sink);border-color:var(--sink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px}.chips button{flex:none;border:1px solid var(--mute);background:none;border-radius:99px;min-height:40px;padding:4px 14px;font-size:15px}
+.chips [aria-pressed=true]{background:var(--sink);color:var(--sheet);border-color:var(--sink)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px 16px;padding:14px 0}
+.card .th{display:block;width:100%;padding:0;border:0;background:var(--line);border-radius:12px;overflow:hidden;aspect-ratio:16/9;position:relative}
+.th img{width:100%;height:100%;object-fit:cover;display:block}.th.sq img{object-fit:contain}
+.th i{position:absolute;left:0;bottom:0;height:5px;background:#e3261b}.th span{position:absolute;right:6px;bottom:9px;background:#000c;color:#fff;font-size:13px;line-height:1.4;padding:1px 6px;border-radius:5px}
+.th.lk{display:grid;place-items:center;background:var(--sink);color:var(--sheet);font-weight:700;font-size:20px;padding:12px}
+.tx{display:flex;gap:6px;padding-top:8px}.tx button.o{flex:1;border:0;background:none;padding:0;text-align:start}
+.tx b{font-weight:600;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.tx small{color:var(--mute);font-size:14px;display:block}
+.tk{flex:none;width:44px;height:44px;border:2px solid var(--mute);border-radius:50%;background:none;color:transparent;display:grid;place-items:center}
+.tk svg{width:22px;height:22px}.tk[aria-pressed=true]{background:#157a3c;border-color:#157a3c;color:#fff}
+.card.dn img{opacity:.5}.n{color:var(--mute);font-size:15px}.go{min-height:48px;border:0;border-radius:12px;background:var(--sink);color:var(--sheet);font-weight:700;padding:0 20px;width:100%}
+@media(max-width:560px){#list{gap:14px}.card{display:grid;grid-template-columns:42% minmax(0,1fr);gap:10px;align-items:start}.tx{padding:0}.tx b{-webkit-line-clamp:3;font-size:15px}.tk{width:40px;height:40px}}
+
+#les{padding:14px 0}#les ol{list-style:none;margin:0;padding:0}#les li{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+#les a,#les li span{flex:1;color:inherit;min-height:44px;display:flex;align-items:center}#les .dn a,#les .dn span{color:var(--mute);text-decoration:line-through}
+.meter{height:10px;border-radius:9px;background:var(--line);margin:8px 0;overflow:hidden}.meter i{display:block;height:100%;background:#157a3c}
+h2{font-size:21px;line-height:1.35;margin:28px 0 8px}
+.set{display:grid;gap:0 48px}@media(min-width:900px){.set{grid-template-columns:1fr 1fr}}
 label{display:block;font-weight:600;margin:12px 0 4px}
-#sheet input[type=text],#sheet select{width:100%;height:48px;border:1px solid var(--mute);border-radius:10px;background:var(--sheet);padding:0 12px;font-size:16px}
-.go{width:100%;min-height:50px;margin-top:14px;border:0;border-radius:12px;background:var(--sink);color:var(--sheet);font-weight:700}
-.d{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:10px;margin:6px 0}
-.d span{border-inline-start:12px solid var(--c);padding-inline-start:10px}
+#more input[type=text],#more select,textarea{width:100%;min-height:48px;border:1px solid var(--mute);border-radius:10px;background:var(--sheet);padding:0 12px;font-size:16px}textarea{padding:10px 12px;min-height:120px}
+#more .go,#les .go{margin-top:12px}.d{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:10px;margin:6px 0}.d span{border-inline-start:12px solid var(--c);padding-inline-start:10px}
 .ck{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:400}.ck input{width:24px;height:24px;flex:none;accent-color:var(--sink)}
-.n{color:var(--mute);font-size:15px;margin:6px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-</style>
-<section id="sheet"><div class="w">
-<h2 id="qh">คิวถัดไป</h2><ul class="q" id="q"></ul>
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}details{border-top:1px solid var(--line);margin-top:20px}#more{padding-bottom:60px}
+</style></head><body>
+<header id="top"><div class="w">
+<div class="bar"><nav id="week" aria-label="เลือกวัน"></nav><div class="seg" id="mode"><button data-m="0">วิดีโอ</button><button data-m="1">เสียงล้วน</button></div></div>
+<h1><span id="day"></span><span id="cat"></span></h1>
+<div class="stage"><div id="frame"><div id="yt" style="height:100%" hidden></div><img id="art" alt="" hidden><div id="blank">กำลังโหลดรายการ</div></div>
+<div><p id="title"></p><p id="show"></p>
+<div id="prog"><input id="bar" type="range" min="0" max="1" value="0" step="1" aria-label="ตำแหน่งที่ฟัง"><div class="times"><span id="now"></span><span id="left"></span></div></div>
+<div class="ctl"><button class="side" id="back">ย้อน<br>30 วิ</button><button id="play" aria-label="เล่น"></button><button class="side" id="next">ข้าม<br>คลิป</button></div>
+<p id="msg" role="status"></p>
+<div class="row"><button class="pill" id="done">ฟังจบแล้ว</button><button class="pill" id="speed"></button><a class="pill" id="open" target="_blank" rel="noopener" hidden>เปิดใน YouTube</a></div></div></div>
+</div></header>
+<main class="w">
+<section id="les" hidden></section>
+<div class="tabs" role="tablist" id="tabs"><button role="tab" data-t="q">คิว</button><button role="tab" data-t="h">ฟังค้างไว้</button><button role="tab" data-t="d">ฟังแล้ว</button></div>
+<div class="chips" id="chips"></div><div id="list"></div><button class="go" id="all" hidden>ดูเพิ่ม</button>
+<section id="more"><details id="set"><summary>เพิ่มคลิป คอร์ส และตั้งค่า</summary><div class="set"><div>
 <h2>เพิ่มคลิปหรือคอร์ส</h2>
-<form id="add"><label for="u">ลิงก์</label><input type="text" id="u" inputmode="url" autocomplete="off" placeholder="วางลิงก์คลิป YouTube หรือหน้าคอร์สที่เรียนค้าง">
-<label for="nm">ชื่อ</label><input type="text" id="nm" autocomplete="off" placeholder="เช่น คอร์ส Data Storytelling บทที่ 3">
-<label for="c">หมวด</label><select id="c"></select><button class="go">เพิ่มเข้าคิว</button><p class="n" id="am" role="status">คอร์สที่ต้องล็อกอินจะเปิดที่เว็บของคอร์สเอง ไม่ต้องใส่รหัสผ่านที่นี่</p></form>
-<h2>ตารางประจำสัปดาห์</h2><div id="sch"></div>
-<label class="ck"><input type="checkbox" id="mix">สลับคลิปจากช่อง YouTube เข้าคิวด้วย (ต้องเปิดจอค้างไว้)</label>
-<h2>สำรองข้อมูล</h2><p class="n">จุดที่ฟังค้างเก็บอยู่ในเบราว์เซอร์เครื่องนี้ คัดลอกเก็บไว้ได้ และนำไปวางในเครื่องอื่นได้</p>
-<div class="two"><button class="go" id="ex">คัดลอกข้อมูล</button><button class="go" id="im">กู้คืนจากช่องล่าง</button></div><label for="bk">ข้อมูลสำรอง</label><input type="text" id="bk" autocomplete="off"><p class="n" id="bm" role="status"></p>
-</div></section>
+<form id="add"><label for="u">ลิงก์</label><input type="text" id="u" inputmode="url" autocomplete="off" placeholder="ลิงก์คลิป YouTube หรือหน้าคอร์ส">
+<label for="nm">ชื่อ</label><input type="text" id="nm" autocomplete="off"><label for="c">หมวด</label><select id="c"></select><button class="go">เพิ่มเข้าคิว</button><p class="n" id="am" role="status"></p></form>
+<h2>ย้ายไปเครื่องอื่น</h2><p class="n">จุดที่ค้างและเครื่องหมายว่าฟังแล้วเก็บแยกในแต่ละเครื่อง คัดลอกจากเครื่องนี้ไปวางในอีกเครื่องได้</p>
+<button class="go" id="ex">คัดลอกข้อมูลเครื่องนี้</button><label for="bk">วางข้อมูลจากอีกเครื่อง</label><input type="text" id="bk" autocomplete="off"><button class="go" id="im">รวมเข้าเครื่องนี้</button><p class="n" id="bm" role="status"></p>
+</div><div><h2>ตารางประจำสัปดาห์</h2><div id="sch"></div>
+<label class="ck"><input type="checkbox" id="intl">เสริมช่อง AI ต่างประเทศ (ภาษาอังกฤษ)</label></div></div></details></section>
+</main>
 <audio id="au" preload="none"></audio>
-<!--PREVIEW-->
 <script>
 {
-const $=i=>document.getElementById(i), PV=window.PREVIEW, KEY='drive-v1';
+const $=i=>document.getElementById(i), KEY='drive-v1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const CAT={invest:'การเงินการลงทุน',ai:'AI',kid:'เรื่องลูก',slide:'สไลด์และ Presentation',biz:'ธุรกิจ',life:'ชีวิตทั่วไป',course:'คอร์สที่ซื้อไว้'};
+const CAT={invest:'การเงินการลงทุน',ai:'AI',kid:'เรื่องลูก',biz:'ธุรกิจและชีวิต',course:'คอร์สที่ซื้อไว้'};
 const DAY=[['อา','อาทิตย์','#ff6b5e','#4a120c'],['จ','จันทร์','#ffd23f','#3b2f00'],['อ','อังคาร','#ff9ec4','#4b1230'],['พ','พุธ','#6fd08c','#0d3a1f'],['พฤ','พฤหัสบดี','#ff9c45','#472200'],['ศ','ศุกร์','#79c4f5','#0b3350'],['ส','เสาร์','#bfa2f0','#2d1a54']];
-const ORDER=[1,2,3,4,5,6,0], ICON={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>',pause:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',open:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M13 5h6v6M19 5l-9 9M10 6H5v13h13v-5"/></svg>'};
-let S={sch:['course','invest','ai','kid','slide','biz','life'],pos:{},done:{},cur:{},mine:[],speed:1,mix:false};
-const load=o=>{for(const k in S)if(o&&o[k]!==undefined&&typeof o[k]===typeof S[k])S[k]=o[k]};
-try{load(JSON.parse(localStorage.getItem(KEY)))}catch{}
-let warned=0;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{if(!warned++)say('เบราว์เซอร์นี้ไม่ยอมให้จำจุดที่ค้าง')}};
-let feed=[], day=new Date().getDay(), item=null, playing=false, yt=null, ytReady=false, ytId='', lock=null, fails=0, simT, loaded=false;
+const ORDER=[1,2,3,4,5,6,0], SCH=['course','invest','ai','kid','ai','biz','course'], OLD={slide:'ai',life:'biz'};
+const svg=(p,a='fill="currentColor"')=>`<svg viewBox="0 0 24 24" ${a} aria-hidden="true">${p}</svg>`, line='fill="none" stroke="currentColor" stroke-width="2.6"';
+const ICON={play:svg('<path d="M7 4v16l13-8z"/>'),pause:svg('<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>'),open:svg('<path d="M13 5h6v6M19 5l-9 9M10 6H5v13h13v-5"/>',line),tick:svg('<path d="M4 13l5 5L20 6"/>',line)};
+
+/* ---------- ข้อมูลที่จำไว้ ---------- */
+let S={v:0,sch:[...SCH],pos:{},done:{},cur:{},mine:[],speed:1,audio:false,intl:false};
+function load(o){for(const k in S)if(o&&o[k]!==undefined&&typeof o[k]===typeof S[k])S[k]=o[k];
+  if(S.v<2){S.v=2;S.sch=[...SCH];S.cur={}}
+  S.mine.forEach(i=>i.cat=OLD[i.cat]||i.cat);S.mine=S.mine.filter(i=>CAT[i.cat]);
+  for(const k in S.done)if(typeof S.done[k]!=='object')S.done[k]={at:S.done[k]}}
+try{load(JSON.parse(localStorage.getItem(KEY)))}catch{load({})}
+let warned=0;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{if(!warned++)say('เบราว์เซอร์นี้ไม่ยอมให้จำจุดที่ค้าง')}};
+
+let feed=[], W={}, day=new Date().getDay(), seenDay=day, item=null, playing=false, yt=null, ytReady=false, ytId='', lock=null, fails=0, loaded=false, tab='q', chip='', max=24;
 const au=$('au'), say=t=>$('msg').textContent=t||'', cat=()=>S.sch[day];
 const fmt=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x};
+// ตอนเดียวกันที่มีทั้งวิดีโอและเสียง นับว่าฟังแล้วพร้อมกัน
+const ep=t=>{let m;if(m=t.match(/(?:The Secret Sauce EP\.?\s*|TSS\s?)([\d,]+)/i))return'tss'+m[1].replace(/,/g,'');if(m=t.match(/(?:Mission To The Moon EP\.?\s*|MM EP\.?\s*)(\d+)/i))return'mm'+m[1];return''};
+const isDone=i=>!!(S.done[i.id]||(ep(i.title)&&S.done[ep(i.title)]));
+const slim=i=>({id:i.id,kind:i.kind,vid:i.vid,src:i.src,img:i.img,title:i.title,show:i.show,cat:i.cat,dur:i.dur,auto:i.auto,les:i.les});
+const mine=i=>S.mine.some(m=>m.id===i.id);
 
 function queue(k=cat()){
-  const ok=i=>i.cat===k&&!S.done[i.id], out=[], seen=new Set, put=i=>{if(i&&ok(i)&&!seen.has(i.id)){seen.add(i.id);out.push(i)}};
-  put(S.cur[k]); S.mine.forEach(put);
-  // วนทีละรายการ ไม่ให้รายการที่ลงทุกวันยึดคิว
-  const rr=list=>{const g={};list.filter(ok).forEach(i=>(g[i.show]??=[]).push(i));const c=Object.values(g);for(let n=0;c.some(a=>a[n]);n++)c.forEach(a=>put(a[n]))};
-  if(S.mix)rr(feed);else{rr(feed.filter(i=>i.kind!=='yt'));rr(feed.filter(i=>i.kind==='yt'))}
+  const out=[], seen=new Set, put=i=>{if(i&&i.cat===k&&!isDone(i)&&!seen.has(i.id)){seen.add(i.id);out.push(i)}};
+  const want=S.audio?'audio':'yt', c=S.cur[k];
+  if(c&&(c.kind===want||c.kind==='link'||mine(c)))put(c);
+  S.mine.forEach(put);
+  // สลับทีละช่อง ช่องที่เน้น (weight 2) ได้ 2 คลิปต่อรอบ
+  const rr=kind=>{const g={};feed.filter(i=>i.kind===kind&&(!i.intl||S.intl)&&i.cat===k&&!isDone(i)).forEach(i=>(g[i.show]??=[]).push(i));const c=Object.entries(g);for(let go=1;go;){go=0;for(const[n,a]of c)for(let w=W[n]||1;w--&&a.length;go=1)put(a.shift())}};
+  rr(want);if(!out.some(i=>i.kind===want))rr(S.audio?'yt':'audio');
   return out;
 }
-const autoNext=()=>queue().find(i=>i.kind!=='yt'||S.mix||S.mine.some(m=>m.id===i.id)||S.cur[cat()]?.id===i.id);
-const P=()=>S.pos[item?.id]||{t:0,d:item?.dur||0};
-function mark(t,d){if(!item||!isFinite(t))return;S.pos[item.id]={t,d:isFinite(d)&&d>0?d:P().d,at:Date.now()};save();bar()}
+const autoNext=()=>queue()[0];
+const P=i=>S.pos[(i||item)?.id]||{t:0,d:(i||item)?.dur||0};
+function mark(t,d){if(!item||!isFinite(t))return;S.pos[item.id]={t,d:isFinite(d)&&d>0?d:P().d,at:Date.now(),i:slim(item)};save();bar()}
+function setDone(i,on){const e=ep(i.title);if(on){S.done[i.id]={at:Date.now(),i:slim(i)};if(e)S.done[e]={at:Date.now()};if(S.cur[i.cat]?.id===i.id)delete S.cur[i.cat]}else{delete S.done[i.id];if(e)delete S.done[e];if(i.kind==='link'&&!mine(i))S.mine.push(i)}save()}
 
+/* ---------- วาดหน้า ---------- */
+const thumb=i=>i.kind==='yt'?`https://i.ytimg.com/vi/${encodeURIComponent(i.vid)}/mqdefault.jpg`:i.img||'';
 function bar(){const p=P();$('bar').max=Math.max(1,Math.floor(p.d||1));$('bar').value=p.t;$('now').textContent=fmt(p.t);$('left').textContent=p.d?'เหลือ '+fmt(p.d-p.t):''}
+function card(i){const p=S.pos[i.id],d=isDone(i),pc=p?.d?Math.min(100,p.t/p.d*100):0,link=i.kind==='link',n=i.les?.filter(l=>l.ok).length;
+  const time=p?.t>5&&!d?'ค้างที่ '+fmt(p.t):i.dur||p?.d?fmt(i.dur||p.d):'';
+  return`<article class="card${d?' dn':''}"><button class="th${link?' lk':i.kind==='audio'?' sq':''}" data-p="${esc(i.id)}" aria-label="เล่น ${esc(i.title)}">${link?esc(i.title):`<img src="${esc(thumb(i))}" alt="" loading="lazy">`}${time?`<span>${time}</span>`:''}${!d&&pc?`<i style="width:${pc}%"></i>`:''}</button>
+  <div class="tx"><button class="o" data-p="${esc(i.id)}" tabindex="-1"><b>${esc(i.title)}</b><small>${esc(i.show)}${i.kind==='audio'?' · เสียง':''}${i.les?` · เรียนแล้ว ${n}/${i.les.length} บท`:''}</small></button><button class="tk" data-k="${esc(i.id)}" aria-pressed="${d}" aria-label="ฟังแล้ว: ${esc(i.title)}" title="ติ๊กว่าฟังแล้ว">${ICON.tick}</button></div></article>`}
+let shown=[];
+function drawList(){
+  const k=cat();
+  if(tab==='q'){const c=queue(k);const names=[...new Set(c.map(i=>i.show))];if(chip&&!names.includes(chip))chip='';
+    $('chips').hidden=names.length<2;$('chips').innerHTML=['',...names].map(n=>`<button data-c="${esc(n)}" aria-pressed="${n===chip}">${esc(n)||'ทั้งหมด'}</button>`).join('');
+    shown=c.filter(i=>i.id!==item?.id&&(!chip||i.show===chip))}
+  else{$('chips').hidden=true;
+    shown=tab==='h'?Object.entries(S.pos).filter(([id,p])=>p.i&&p.t>5&&!isDone(p.i)).sort((a,b)=>b[1].at-a[1].at).map(([,p])=>p.i)
+      :Object.values(S.done).filter(d=>d.i).sort((a,b)=>b.at-a.at).map(d=>d.i)}
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+  $('list').innerHTML=shown.slice(0,max).map(card).join('')||`<p class="n">${tab==='q'?(loaded?'ไม่มีรายการอื่นในคิว':'กำลังโหลด'):tab==='h'?'ยังไม่มีคลิปที่ฟังค้างไว้':'ยังไม่มีคลิปที่ติ๊กว่าฟังแล้ว'}</p>`;
+  $('all').hidden=shown.length<=max;
+}
+function drawLessons(){
+  const c=item?.kind==='link'?item:null;$('les').hidden=!c;if(!c)return;
+  const L=c.les||[],n=L.filter(l=>l.ok).length;
+  $('les').innerHTML=`<h2>บทเรียนใน ${esc(c.title)}</h2>`+(L.length?`<p>เรียนแล้ว ${n} จาก ${L.length} บท</p><div class="meter"><i style="width:${n/L.length*100}%"></i></div><ol>${L.map((l,x)=>`<li class="${l.ok?'dn':''}"><button class="tk" data-l="${x}" aria-pressed="${!!l.ok}" aria-label="เรียนแล้ว: ${esc(l.t)}">${ICON.tick}</button>${l.u?`<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.t)}</a>`:`<span>${esc(l.t)}</span>`}</li>`).join('')}</ol>`:'<p class="n">ถ้าเว็บคอร์สมีรายการบทอยู่แล้ว ไม่ต้องใส่ก็ได้</p>')
+   +`<details><summary>${L.length?'แก้รายชื่อบท':'ใส่รายชื่อบทไว้ติ๊กเอง'}</summary><label for="lt">บรรทัดละบท หรือใส่แค่ตัวเลขจำนวนบท เช่น 12</label><textarea id="lt">${esc(L.map(l=>l.t+(l.u?' | '+l.u:'')).join('\n'))}</textarea><button class="go" id="ls">บันทึกรายชื่อบท</button></details>`;
+}
 function draw(){
-  const k=cat(), D=DAY[day], today=new Date().getDay(), link=item?.kind==='link';
+  const k=cat(), D=DAY[day], today=new Date().getDay(), link=item?.kind==='link', isYt=item?.kind==='yt';
   const r=document.documentElement.style;r.setProperty('--day',D[2]);r.setProperty('--night',D[3]);
   $('week').innerHTML=ORDER.map(n=>`<button data-d="${n}" class="${n===today?'t':''}" aria-pressed="${n===day}" aria-label="วัน${DAY[n][1]} ${CAT[S.sch[n]]}">${DAY[n][0]}</button>`).join('');
+  document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===+S.audio));
   $('day').textContent=(day===today?'วันนี้ ':'')+'วัน'+D[1];$('cat').textContent=CAT[k];
-  $('title').textContent=item?item.title:loaded?(k==='course'?'ยังไม่มีคอร์สในคิว':'หมวดนี้ฟังครบแล้ว'):'กำลังโหลดรายการ';
-  $('show').textContent=item?item.show+(P().t>5?(link?'':' · ฟังต่อจากที่ค้างไว้'):''):loaded?'เพิ่มลิงก์ได้ด้านล่าง หรือแตะเลือกวันอื่น':'';
+  $('yt').hidden=!isYt;$('art').hidden=item?.kind!=='audio';if(item?.kind==='audio'&&$('art').getAttribute('src')!==thumb(item))$('art').src=thumb(item);
+  $('frame').hidden=link;$('frame').parentElement.classList.toggle('lk',link);$('blank').hidden=!!item;$('blank').textContent=loaded?(k==='course'?'ยังไม่มีคอร์ส เพิ่มได้ด้านล่าง':'หมวดนี้ฟังครบแล้ว'):'กำลังโหลดรายการ';
+  $('title').textContent=item?.title||'';$('show').textContent=item?item.show+(link?' · แตะปุ่มเพื่อเปิดเรียนต่อ':P().t>5?' · เล่นต่อจาก '+fmt(P().t):''):'';
   $('prog').hidden=!item||link;$('play').disabled=!item;$('play').style.opacity=item?1:.35;
   $('play').innerHTML=link?ICON.open:playing?ICON.pause:ICON.play;$('play').ariaLabel=link?'เปิดหน้าคอร์ส':playing?'หยุด':'เล่น';
-  $('back').style.visibility=link||!item?'hidden':'';$('next').style.visibility=item?'':'hidden';
-  $('speed').hidden=link||!item;$('speed').textContent='ความเร็ว '+S.speed+'x';$('done').hidden=!item;
-  const o=$('open');o.hidden=item?.kind!=='yt';if(!o.hidden)o.href='https://www.youtube.com/watch?v='+item.vid+'&t='+Math.floor(P().t)+'s';
-  $('yt').hidden=item?.kind!=='yt'||!!PV;
-  const q=queue(k).filter(i=>i.id!==item?.id);$('qh').textContent='คิวถัดไป: '+CAT[k];
-  $('q').innerHTML=q.slice(0,12).map(i=>`<li><button class="i" data-p="${esc(i.id)}"><b>${esc(i.title)}</b><small>${esc(i.show)}${i.kind==='yt'?' · YouTube':''}${S.pos[i.id]?.t>5?' · ค้างที่ '+fmt(S.pos[i.id].t):i.dur?' · '+Math.round(i.dur/60)+' นาที':''}</small></button><button class="x" data-x="${esc(i.id)}" aria-label="เอาออกจากคิว ${esc(i.title)}">เอาออก</button></li>`).join('')||'<li class="n">ไม่มีรายการอื่นในคิว</li>';
-  bar();
+  $('back').hidden=link;$('back').style.visibility=item?'':'hidden';$('next').style.visibility=item?'':'hidden';$('next').innerHTML='ข้าม<br>'+(link?'คอร์ส':'คลิป');
+  $('speed').hidden=link||!item;$('speed').textContent='ความเร็ว '+S.speed+'x';$('done').hidden=!item;$('done').textContent=link?'เรียนจบคอร์สแล้ว':'ฟังจบแล้ว';
+  const o=$('open');o.hidden=!isYt;if(isYt)o.href='https://www.youtube.com/watch?v='+item.vid+'&t='+Math.floor(P().t)+'s';
+  bar();drawLessons();drawList();
 }
 function drawSettings(){
   $('c').innerHTML=Object.entries(CAT).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');$('c').value='course';
   $('sch').innerHTML=ORDER.map(n=>`<div class="d"><span style="--c:${DAY[n][2]}">${DAY[n][1]}</span><select data-s="${n}" aria-label="หมวดวัน${DAY[n][1]}">${Object.entries(CAT).map(([k,v])=>`<option value="${k}"${S.sch[n]===k?' selected':''}>${v}</option>`).join('')}</select></div>`).join('');
-  $('mix').checked=S.mix;
+  $('intl').checked=S.intl;
 }
 
 /* ---------- เครื่องเล่น ---------- */
 async function wake(on){try{if(on&&!lock&&navigator.wakeLock){lock=await navigator.wakeLock.request('screen');lock.onrelease=()=>lock=null}else if(!on){await lock?.release();lock=null}}catch{}}
-function set(p){playing=p;wake(p);draw();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
-function keep(){if(!item)return;if(PV)return;if(item.kind==='audio'&&au.dataset.id===item.id&&au.readyState>0&&!au.seeking)mark(au.currentTime,au.duration);else if(item.kind==='yt'&&ytReady&&ytId===item.id){const t=yt.getCurrentTime?.();if(t>0)mark(t,yt.getDuration())}}
-function stop(){keep();clearInterval(simT);au.pause();if(ytReady&&ytId)try{yt.pauseVideo()}catch{}if(playing)set(false)}
-function pick(i){if(item?.id!==i?.id)stop();item=i||null;if(item){S.cur[item.cat]=item;save();if(item.kind==='yt'&&!PV)cue()}draw()}
+function btn(){$('play').innerHTML=playing?ICON.pause:ICON.play;$('play').ariaLabel=playing?'หยุด':'เล่น'}
+function set(p){playing=p;wake(p);btn();if('mediaSession'in navigator)navigator.mediaSession.playbackState=p?'playing':'paused'}
+function keep(){if(!item)return;if(item.kind==='audio'&&au.dataset.id===item.id&&au.readyState>0&&!au.seeking)mark(au.currentTime,au.duration);else if(item.kind==='yt'&&ytReady&&ytId===item.id){const t=yt.getCurrentTime?.();if(t>0&&playing)mark(t,yt.getDuration())}}
+function stop(){keep();au.pause();if(ytReady&&ytId)try{yt.pauseVideo()}catch{}if(playing)set(false)}
+function pick(i){if(item?.id!==i?.id){stop();const p=item&&P();if(p?.d&&p.t/p.d>.95&&item.kind!=='link')setDone(item,true)}
+  item=i||null;if(item){S.cur[item.cat]=slim(item);save();if(item.kind==='yt')cue()}draw()}
 function start(){
   if(!item)return;say('');const p=P(), at=p.d&&p.d-p.t<15?0:p.t;
-  if(item.kind==='link'){window.open(item.src,'_blank','noopener');return}
-  if(PV){clearInterval(simT);simT=setInterval(()=>{const q=P();q.t+S.speed>=q.d?ended():mark(q.t+S.speed,q.d)},1000);set(true);return}
-  if(item.kind==='yt'){if(ytReady&&ytId===item.id){yt.playVideo();setTimeout(()=>{if(item?.kind==='yt'&&!playing)say('แตะปุ่มเล่นบนวิดีโออีกครั้ง')},3000)}else say('กำลังโหลดวิดีโอ แตะเล่นอีกครั้ง');return}
+  if(item.kind==='link'){const l=item.les?.find(l=>!l.ok&&l.u);window.open(l?l.u:item.src,'_blank','noopener');return}
+  if(item.kind==='yt'){if(ytReady&&ytId===item.id){yt.playVideo();setTimeout(()=>{if(item?.kind==='yt'&&!playing&&yt.getPlayerState?.()!==3)say('แตะปุ่มเล่นบนวิดีโออีกครั้ง')},3500)}else say('กำลังโหลดวิดีโอ แตะเล่นอีกครั้ง');return}
   if(au.dataset.id!==item.id){au.dataset.id=item.id;au.src=item.src;const id=item.id;au.onloadedmetadata=()=>{if(au.dataset.id===id&&at>0)au.currentTime=at;au.playbackRate=S.speed}}
   au.defaultPlaybackRate=S.speed;au.playbackRate=S.speed;
   au.play().catch(e=>{if(e.name==='NotAllowedError'){set(false);say('แตะปุ่มเล่นเพื่อเริ่ม')}});meta();
 }
-function meta(){if(!('mediaSession'in navigator))return;const m=navigator.mediaSession;m.metadata=new MediaMetadata({title:item.title,artist:item.show,album:CAT[item.cat]});
+function meta(){if(!('mediaSession'in navigator))return;const m=navigator.mediaSession;m.metadata=new MediaMetadata({title:item.title,artist:item.show,album:CAT[item.cat],artwork:item.img?[{src:item.img}]:[]});
   for(const[a,f]of[['play',start],['pause',stop],['previoustrack',()=>seek(-30)],['nexttrack',()=>go()]])try{m.setActionHandler(a,f)}catch{}}
-function seekTo(t){t=Math.max(0,t);const p=P();if(p.d)t=Math.min(t,p.d-1);mark(t,p.d);if(PV)return;if(item.kind==='audio'&&au.dataset.id===item.id)au.currentTime=t;if(item.kind==='yt'&&ytReady&&ytId===item.id)yt.seekTo(t,true)}
+function seekTo(t){t=Math.max(0,t);const p=P();if(p.d)t=Math.min(t,p.d-1);mark(t,p.d);if(item.kind==='audio'&&au.dataset.id===item.id)au.currentTime=t;if(item.kind==='yt'&&ytReady&&ytId===item.id){if(playing)yt.seekTo(t,true);else yt.cueVideoById({videoId:item.vid,startSeconds:t})}}
 const seek=n=>item&&seekTo(P().t+n);
-function finish(){S.done[item.id]=Date.now();delete S.cur[item.cat];delete S.pos[item.id];S.mine=S.mine.filter(i=>i.id!==item.id);save()}
-function ended(){clearInterval(simT);if(!item)return;finish();fails=0;const d=new Date().getDay();if(d!==day)day=d;advance(true)}
-function advance(p){item=null;playing=false;const n=autoNext();pick(n);if(p&&n&&n.kind!=='link')start();else wake(false)}
-// ข้าม = พักตอนนี้ไว้ท้ายคิว จุดที่ค้างยังอยู่ (ไม่นับว่าฟังจบ)
-function go(){if(!item)return;const p=playing,id=item.id,k=cat(),q=queue(k).filter(i=>i.id!==id),n=q.find(i=>i.kind!=='yt'||S.mix||S.mine.some(m=>m.id===i.id))||q[0];if(!n){say('ไม่มีตอนอื่นในหมวดนี้');return}
-  stop();const old=item;delete S.cur[k];if(!S.mine.some(i=>i.id===old.id)&&P().t>60)S.mine.push(old);else if(S.mine.some(i=>i.id===old.id))S.mine=[...S.mine.filter(i=>i.id!==old.id),old];pick(n);if(p&&n.kind!=='link')start()}
+function ended(){if(!item)return;setDone(item,true);fails=0;const d=new Date().getDay();if(d!==seenDay)seenDay=day=d;advance(true)}
+function advance(p){item=null;playing=false;const n=autoNext();pick(n);if(p&&n&&n.kind!=='link')n.kind==='yt'&&ytReady?yt.loadVideoById({videoId:n.vid,startSeconds:P().t}):start();else wake(false)}
+// ข้าม = ยังไม่นับว่าฟังจบ คลิปที่ฟังค้างกลับไปหาได้ในแท็บ "ฟังค้างไว้"
+let skipped=new Set;
+function go(){if(!item)return;const p=playing;skipped.add(item.id);let n=queue().find(i=>!skipped.has(i.id));if(!n){skipped=new Set([item.id]);n=queue().find(i=>i.id!==item.id)}if(!n){say('ไม่มีรายการอื่นในหมวดนี้');return}
+  pick(n);if(p&&n.kind!=='link')n.kind==='yt'&&ytReady?yt.loadVideoById({videoId:n.vid,startSeconds:P().t}):start()}
 au.onplaying=()=>{fails=0;set(true)};au.onpause=()=>{if(!au.ended&&item?.kind==='audio'){keep();if(playing)set(false)}};au.onended=ended;
 au.onerror=()=>{if(!item||item.kind!=='audio'||!au.getAttribute('src'))return;const was=item;au.removeAttribute('src');au.dataset.id='';set(false);
-  say(navigator.onLine===false?'ไม่มีสัญญาณเน็ต แตะเล่นอีกครั้งเมื่อสัญญาณกลับมา':fails++?'เปิดตอนนี้ไม่ได้ แตะ ข้ามตอน เพื่อไปต่อ':'สัญญาณสะดุด กำลังลองใหม่');if(fails===1&&navigator.onLine!==false)setTimeout(()=>item===was&&start(),2000)};
+  say(navigator.onLine===false?'ไม่มีสัญญาณเน็ต แตะเล่นอีกครั้งเมื่อสัญญาณกลับมา':fails++?'เปิดตอนนี้ไม่ได้ แตะข้ามเพื่อไปต่อ':'สัญญาณสะดุด กำลังลองใหม่');if(fails===1&&navigator.onLine!==false)setTimeout(()=>item===was&&start(),2000)};
 function cue(){
-  const id=item.id,v=item.vid;
-  if(ytReady){ytId=id;yt.cueVideoById({videoId:v,startSeconds:P().t});return}
+  if(ytReady){ytId=item.id;yt.cueVideoById({videoId:item.vid,startSeconds:P().t});return}
   if(window.YT?.Player){mk();return}
   if(!$('ytapi')){const s=document.createElement('script');s.id='ytapi';s.src='https://www.youtube.com/iframe_api';s.onerror=()=>say('โหลด YouTube ไม่ได้');document.head.append(s)}
   window.onYouTubeIframeAPIReady=()=>item?.kind==='yt'&&mk();
 }
 function mk(){if(yt)return;$('yt').innerHTML='<div id="ytp"></div>';yt=new YT.Player('ytp',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,origin:location.origin},events:{
   onReady(){ytReady=true;if(item?.kind==='yt')cue()},
-  onStateChange(e){if(item?.kind!=='yt'||ytId!==item.id)return;if(e.data===1){say('');yt.setPlaybackRate(S.speed);const t=yt.getVideoData?.().title;if(t&&item.auto){item.title=t;item.auto=0;save()}set(true)}else if(e.data===2){keep();set(false)}else if(e.data===0)ended()},
-  onError(){set(false);say('คลิปนี้เล่นในแอปไม่ได้ แตะ เปิดในแอป YouTube')}}})}
+  onStateChange(e){if(item?.kind!=='yt'||ytId!==item.id)return;if(e.data===1){say('');yt.setPlaybackRate(S.speed);const t=yt.getVideoData?.().title;if(t&&item.auto){item.title=t;item.auto=0;S.mine.forEach(m=>{if(m.id===item.id){m.title=t;m.auto=0}});save()}set(true)}else if(e.data===2){keep();set(false)}else if(e.data===0)ended()},
+  onError(){set(false);say('คลิปนี้เล่นในแอปไม่ได้ แตะ เปิดใน YouTube')}}})}
 setInterval(()=>{if(playing)keep()},4000);
 addEventListener('pagehide',keep);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){keep();return}if(playing)wake(true);else if(new Date().getDay()!==seenDay){seenDay=day=new Date().getDay();pick(autoNext())}});
-let seenDay=day;
 
 /* ---------- ปุ่ม ---------- */
 $('play').onclick=()=>playing?stop():start();$('back').onclick=()=>seek(-30);$('next').onclick=go;
 $('bar').oninput=e=>{$('now').textContent=fmt(+e.target.value)};$('bar').onchange=e=>item&&seekTo(+e.target.value);
-$('speed').onclick=()=>{const a=[1,1.25,1.5,1.75,2];S.speed=a[(a.indexOf(S.speed)+1)%5];save();au.playbackRate=S.speed;if(ytReady)yt.setPlaybackRate(S.speed);draw()};
-$('done').onclick=()=>{if(!item)return;const p=playing;stop();finish();advance(p)};
-$('week').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;stop();say('');day=+b.dataset.d;pick(autoNext())};
-$('q').onclick=e=>{const b=e.target.closest('[data-p],[data-x]');if(!b)return;const id=b.dataset.p||b.dataset.x,i=queue().find(x=>x.id===id);if(!i)return;
-  if(b.dataset.x){S.done[id]=Date.now();S.mine=S.mine.filter(x=>x.id!==id);if(S.cur[cat()]?.id===id)delete S.cur[cat()];save();draw();return}
-  stop();const o=item;if(o&&P().t>60&&!S.mine.some(x=>x.id===o.id))S.mine.push(o);pick(i);if(i.kind==='audio'||PV)start();scrollTo({top:0,behavior:'smooth'})};
-$('sch').onchange=e=>{const n=e.target.dataset.s;if(n===undefined)return;S.sch[n]=e.target.value;save();if(+n===day){stop();pick(autoNext())}};
-$('mix').onchange=e=>{S.mix=e.target.checked;save();draw()};
-$('add').onsubmit=e=>{e.preventDefault();let u;try{u=new URL($('u').value.trim());if(!/^https?:$/.test(u.protocol))throw 0}catch{$('am').textContent='ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย https://';return}
-  const h=u.hostname.replace(/^(www|m|music)\./,''),name=$('nm').value.trim(),c=$('c').value;let i;
-  if(h==='youtu.be'||h==='youtube.com'){const v=h==='youtu.be'?u.pathname.slice(1):u.searchParams.get('v')||u.pathname.match(/^\/(?:live|shorts|embed)\/([\w-]+)/)?.[1];
-    if(!/^[\w-]{11}$/.test(v||'')){$('am').textContent='ช่องนี้รับลิงก์คลิปทีละคลิป ถ้าอยากตามทั้งช่อง ส่งชื่อช่องให้ Claude เพิ่มให้';return}i={id:'yt:'+v,kind:'yt',vid:v,title:name||'คลิป YouTube',auto:name?0:1,show:'เพิ่มเอง'}}
-  else if(/\.(mp3|m4a)$/i.test(u.pathname))i={id:'m:'+u.href,kind:'audio',src:u.href,title:name||'ไฟล์เสียง',show:'เพิ่มเอง'};
-  else i={id:'l:'+u.href,kind:'link',src:u.href,title:name||h,show:'เปิดที่ '+h};
-  i.cat=c;delete S.done[i.id];S.mine=[...S.mine.filter(x=>x.id!==i.id),i];save();$('u').value=$('nm').value='';$('am').textContent='เพิ่มเข้าหมวด '+CAT[c]+' แล้ว';if(!item)pick(autoNext());else draw()};
-$('ex').onclick=async()=>{const t=JSON.stringify(S);$('bk').value=t;try{await navigator.clipboard.writeText(t);$('bm').textContent='คัดลอกแล้ว วางเก็บไว้ในโน้ตได้เลย'}catch{$('bk').select();$('bm').textContent='คัดลอกจากช่องด้านบน'}};
-$('im').onclick=()=>{try{const o=JSON.parse($('bk').value);if(!Array.isArray(o.sch)||o.sch.length!==7||!o.sch.every(k=>CAT[k])||!Array.isArray(o.mine))throw 0;stop();load(o);save();drawSettings();pick(autoNext());$('bm').textContent='กู้คืนแล้ว'}catch{$('bm').textContent='ข้อมูลสำรองไม่ถูกต้อง'}};
+$('speed').onclick=()=>{const a=[1,1.25,1.5,1.75,2];S.speed=a[(a.indexOf(S.speed)+1)%5];save();au.playbackRate=S.speed;if(ytReady)yt.setPlaybackRate(S.speed);$('speed').textContent='ความเร็ว '+S.speed+'x'};
+$('done').onclick=()=>{if(!item)return;const p=playing;stop();setDone(item,true);advance(p)};
+$('week').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;stop();say('');chip='';tab='q';max=24;day=+b.dataset.d;pick(autoNext())};
+$('mode').onclick=e=>{const b=e.target.closest('[data-m]');if(!b||+b.dataset.m===+S.audio)return;stop();S.audio=!!+b.dataset.m;save();const n=autoNext();pick(n);say(S.audio&&n?.kind==='yt'?'หมวดนี้ยังไม่มีแบบเสียงล้วน ใช้วิดีโอแทน':'')};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;max=24;drawList()}};
+$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(b){chip=b.dataset.c;max=24;drawList()}};
+$('all').onclick=()=>{max+=24;drawList()};
+$('list').onclick=e=>{const b=e.target.closest('[data-p],[data-k]');if(!b)return;const i=shown.find(x=>x.id===(b.dataset.p||b.dataset.k));if(!i)return;
+  if(b.dataset.k){setDone(i,!isDone(i));drawList();return}
+  if(isDone(i)){setDone(i,false);delete S.pos[i.id]}
+  if(S.sch[day]!==i.cat){const d=ORDER.find(n=>S.sch[n]===i.cat);if(d!==undefined)day=d}
+  tab='q';pick(i);if(i.kind==='yt'&&ytReady)yt.loadVideoById({videoId:i.vid,startSeconds:P().t});else if(i.kind!=='link')start();scrollTo({top:0,behavior:'smooth'})};
+const keepCourse=()=>{const x=S.mine.findIndex(m=>m.id===item.id);if(x>=0)S.mine[x]=slim(item);else S.mine.push(slim(item));S.cur[item.cat]=slim(item);save()};
+$('les').onclick=e=>{const b=e.target.closest('[data-l]');if(b){const l=item.les[b.dataset.l];l.ok=l.ok?0:Date.now();keepCourse();drawLessons();drawList();return}
+  if(e.target.id==='ls'){const v=$('lt').value.trim(),was=Object.fromEntries((item.les||[]).map(l=>[l.t,l.ok]));
+    item.les=/^\d{1,3}$/.test(v)?Array.from({length:+v},(_,x)=>({t:'บทที่ '+(x+1)})):v.split('\n').map(s=>s.trim()).filter(Boolean).map(s=>{const[t,u]=s.split(' | ');return{t,u:/^https?:\/\//.test(u||'')?u:undefined}});
+    item.les.forEach(l=>l.ok=was[l.t]||0);if(!item.les.length)delete item.les;keepCourse();drawLessons();drawList()}};
+$('sch').onchange=e=>{const n=e.target.dataset.s;if(n===undefined)return;S.sch[n]=e.target.value;save();if(+n===day)pick(autoNext());else draw()};
+$('intl').onchange=e=>{S.intl=e.target.checked;save();drawList()};
+function mkLink(url,name,c){const u=new URL(url);if(!/^https?:$/.test(u.protocol))throw 0;const h=u.hostname.replace(/^(www|m|music)\./,'');
+  if(h==='youtu.be'||h==='youtube.com'){const v=h==='youtu.be'?u.pathname.slice(1):u.searchParams.get('v')||u.pathname.match(/^\/(?:live|shorts|embed)\/([\w-]+)/)?.[1];if(!/^[\w-]{11}$/.test(v||''))return null;return{id:'yt:'+v,kind:'yt',vid:v,title:name||'คลิป YouTube',auto:name?0:1,show:'เพิ่มเอง',cat:c}}
+  return{id:'l:'+u.href,kind:'link',src:u.href,title:name||h,show:h,cat:c}}
+$('add').onsubmit=e=>{e.preventDefault();let i;const c=$('c').value;try{i=mkLink($('u').value.trim(),$('nm').value.trim(),c)}catch{$('am').textContent='ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย https://';return}
+  if(!i){$('am').textContent='ช่องนี้รับทีละคลิป ถ้าอยากตามทั้งช่อง ส่งลิงก์ช่องให้ Claude เพิ่มให้';return}
+  delete S.done[i.id];S.mine=[...S.mine.filter(x=>x.id!==i.id),i];save();$('u').value=$('nm').value='';$('am').textContent='เพิ่มเข้าหมวด '+CAT[c]+' แล้ว';if(!item)pick(autoNext());else draw()};
+$('ex').onclick=async()=>{const t=JSON.stringify(S);$('bk').value=t;try{await navigator.clipboard.writeText(t);$('bm').textContent='คัดลอกแล้ว นำไปวางในอีกเครื่อง'}catch{$('bk').select();$('bm').textContent='เลือกข้อความในช่องแล้วคัดลอกเอง'}};
+$('im').onclick=()=>{try{const o=JSON.parse($('bk').value);if(!o||typeof o.pos!=='object'||typeof o.done!=='object'||!Array.isArray(o.mine))throw 0;keep();
+  for(const k of['pos','done'])for(const id in o[k]){const n=o[k][id],a=n?.at||0;if(!S[k][id]||a>(S[k][id].at||0))S[k][id]=n}
+  o.mine.forEach(i=>{if(!i?.id||!CAT[i.cat]||i.src&&!/^https?:/.test(i.src))return;const m=S.mine.find(x=>x.id===i.id);if(!m)S.mine.push(i);else if(i.les){if(!m.les)m.les=i.les;else i.les.forEach(l=>{const q=m.les.find(x=>x.t===l.t);if(q&&l.ok)q.ok=l.ok})}});
+  S.cur={};save();pick(autoNext());$('bm').textContent='รวมข้อมูลแล้ว'}catch{$('bm').textContent='ข้อมูลไม่ถูกต้อง คัดลอกจากปุ่มในอีกเครื่องแล้ววางใหม่'}};
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT|BUTTON|SUMMARY|^A$/.test(e.target.tagName))return;if(e.key===' '){e.preventDefault();$('play').click()}if(e.key==='ArrowLeft')seek(-10);if(e.key==='ArrowRight')seek(10)});
 
-/* ---------- ข้อมูล ---------- */
+/* ---------- เริ่มทำงาน ---------- */
+// ลิงก์ตั้งค่า #add=... มีรายชื่อคอร์ส ใช้ครั้งเดียว ข้อมูลอยู่หลัง # จึงไม่ถูกส่งไปที่เซิร์ฟเวอร์
+function setup(){const m=location.hash.match(/^#add=([\w-]+)$/);if(!m)return 0;history.replaceState(null,'',location.pathname);
+  try{const b=atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),rows=JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt())));let n=0;
+    for(const[name,url,les,show]of rows){const i=mkLink(url,String(name),'course');if(!i)continue;if(show)i.show=String(show);if(S.mine.some(x=>x.id===i.id)||S.done[i.id])continue;if(Array.isArray(les))i.les=les.map(l=>({t:String(l[0]),u:/^https?:\/\//.test(l[1])?l[1]:undefined,ok:0}));S.mine.push(i);n++}
+    save();return n||-1}catch{return 0}}
 async function get(p){const h=location.hostname.match(/^([\w-]+)\.github\.io$/),r=location.pathname.split('/')[1];
   for(const u of[h&&`https://raw.githubusercontent.com/${h[1]}/${r}/main/${p}`,'../'+p])if(u)try{const x=await fetch(u,{cache:'no-cache'});if(x.ok)return await x.json()}catch{}return null}
 async function boot(){
-  drawSettings();item=S.cur[cat()]||null;draw();
-  if(PV){feed=PV;$('pv').hidden=false}else{
-    const[a,f,c]=await Promise.all([get('data/audio.json'),get('data/feed.json'),get('drive/shows.json')]);
-    feed=(a?.items||[]).map(i=>({...i,kind:'audio'}));const nm={};f?.sources?.forEach(s=>nm[s.id]=s.name);
-    f?.items?.forEach(i=>{const n=nm[i.source_id],k=c?.youtube?.[n];if(k&&i.type==='youtube'&&!i.is_short)feed.push({id:i.id,kind:'yt',vid:i.id.slice(3),title:i.title,show:n,cat:k,published:i.published})});
-    if(!a&&!f)say('โหลดรายการไม่ได้ เช็กสัญญาณเน็ต');
-  }
-  loaded=true;if(!playing)pick(autoNext());else draw();
+  const added=setup();if(added)day=ORDER.find(n=>S.sch[n]==='course')??day;
+  drawSettings();draw();
+  const[a,v]=await Promise.all([get('data/audio.json'),get('data/videos.json')]);
+  feed=(a?.items||[]).filter(i=>CAT[i.cat]).map(i=>({...i,kind:'audio'}));
+  const ch={};v?.channels?.forEach(c=>{ch[c.url]=c;W[c.name]=c.weight});
+  v?.items?.forEach(i=>{const c=ch[i.ch];if(c&&CAT[c.cat])feed.push({id:'yt:'+i.vid,kind:'yt',vid:i.vid,title:i.title,show:c.name,cat:c.cat,intl:c.intl,dur:i.dur})});
+  loaded=true;if(!playing)pick(autoNext());
+  say(added>0?'เพิ่มคอร์สแล้ว '+added+' คอร์ส':added<0?'คอร์สชุดนี้เพิ่มไว้แล้ว':!a&&!v?'โหลดรายการไม่ได้ เช็กสัญญาณเน็ต':'');
 }
 boot();
 }

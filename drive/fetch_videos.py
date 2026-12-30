@@ -13,9 +13,9 @@ OUT = HERE.parent / "data" / "videos.json"
 FEED = "https://www.youtube.com/feeds/videos.xml?"
 
 
-UNITS = {"วินาที": 0, "นาที": 0, "ชั่วโมง": 1 / 24, "วัน": 1, "สัปดาห์": 7, "เดือน": 30.4, "ปี": 365,
+UNITS = {"วินาที": 0, "ชม.": 1 / 24, "นาที": 0, "ชั่วโมง": 1 / 24, "วัน": 1, "สัปดาห์": 7, "เดือน": 30.4, "ปี": 365,
          "sec": 0, "min": 0, "h": 1 / 24, "d": 1, "w": 7, "mo": 30.4, "y": 365}
-AGO = re.compile(r"(\d+)\s*(วินาที|นาที|ชั่วโมง|วัน|สัปดาห์|เดือน|ปี|sec|min|mo|h|d|w|y)[a-z]*\s*(?:ที่ผ่านมา|ที่แล้ว|ago)")
+AGO = re.compile(r"(\d+)\s*(วินาที|นาที|ชั่วโมง|ชม\.|วัน|สัปดาห์|เดือน|ปี|sec|min|mo|h|d|w|y)[a-z]*\s*(?:ที่ผ่านมา|ที่แล้ว|ago)")
 
 
 def walk(node):
@@ -158,12 +158,13 @@ def main():
                 if title and not ch.get("name"):
                     entry["name"] = title.removesuffix(" - YouTube")
                 for r in got:
-                    if 0 < r["dur"] < 180:                             # ตัดทีเซอร์และสปอตสั้น ๆ
+                    if 0 < r["dur"] < 180 or "teaser" in r["title"].lower():   # ตัดทีเซอร์และสปอตสั้น ๆ
                         rows.pop(r["vid"], None)
                         continue
                     was = rows.get(r["vid"], {})
                     if was.get("published") and r["published"][:10] != was["published"][:10] and not r["dur"] == 0:
                         r["published"] = was["published"]          # วันที่เดิมละเอียดกว่าค่าประมาณ
+                    r["published"] = r["published"] or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                     r["dur"] = r["dur"] or was.get("dur", 0)
                     rows[r["vid"]] = dict(r, ch=ch["url"])
             except Exception as exc:
