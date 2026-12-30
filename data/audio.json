@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T06:36:09Z",
+"generated_at": "2026-12-30T18:23:22Z",
 "failed": [],
 "items": [
 {
@@ -603,6 +603,16 @@
 "img": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45585353/45585353-1794381741771-cb8d8ecd64cb3.jpg"
 },
 {
+"id": "a:fddc3c153904b5",
+"cat": "biz",
+"show": "Mission To The Moon",
+"title": "รวมเหตุการณ์สำคัญ 2026 ที่เปลี่ยนชีวิตคนทำงาน ปีนี้สอนอะไรบ้าง? | MM EP.2810",
+"src": "https://mcdn.podbean.com/mf/web/t8jd38p3rwshzsg3/MM2810_POD_Wed30dec.mp3",
+"dur": 3043,
+"published": "2026-12-30T08:52:00Z",
+"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2810_Wed30dec.jpg"
+},
+{
 "id": "a:163c23d23857ed",
 "cat": "biz",
 "show": "Mission To The Moon",
@@ -891,16 +901,6 @@
 "dur": 3046,
 "published": "2026-11-14T13:00:00Z",
 "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2782-Podcast.jpg"
-},
-{
-"id": "a:952a45b10f7ff1",
-"cat": "biz",
-"show": "Mission To The Moon",
-"title": "อนาคตการบินไทย ในยุคอากาศยานซึ่งไม่มีนักบิน กับผู้อำนวยการ CAAT | MM EP.2781",
-"src": "https://mcdn.podbean.com/mf/web/6xierjt37jem9d6j/MMEP2781.mp3",
-"dur": 2870,
-"published": "2026-11-12T13:00:00Z",
-"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MMEP2781.jpg"
 }
 ]
 }
