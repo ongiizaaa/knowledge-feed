@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """ดึงรายชื่อคลิปจากช่อง YouTube สำหรับหน้า drive/ (ไม่ใช้ API key)
 สะสมคลิปเก่าไว้ใน data/videos.json และเก็บของเดิมเมื่อช่องไหนดึงไม่ได้ชั่วคราว"""
-import html, json, re, sys, time
+import html, json, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from fetch import http_get, parse_youtube
+from fetch import MAX_BYTES, UA, http_get, parse_youtube
 
 OUT = HERE.parent / "data" / "videos.json"
 FEED = "https://www.youtube.com/feeds/videos.xml?"
@@ -54,9 +54,18 @@ def length(strings):
     return 0
 
 
+def get_page(url, thai):
+    """ขอหน้าเว็บเป็นภาษาเดียวกับช่อง YouTube จะได้ไม่แปลชื่อคลิปให้"""
+    lang = "th" if thai else "en"
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": lang,
+                                               "Cookie": f"SOCS=CAI; CONSENT=YES+1; PREF=hl={lang}&gl=TH"})
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return resp.read(MAX_BYTES).decode("utf-8", "replace")
+
+
 def read_page(url):
     """อ่านรายชื่อคลิปจากหน้าช่องหรือหน้าเพลย์ลิสต์ คืน (channel_id, ชื่อ, คลิป)"""
-    page = http_get(url, tries=1).decode("utf-8", "replace")
+    page = get_page(url, "hl=th" in url)
     m = re.search(r"ytInitialData\s*=\s*(\{.*?\});\s*</script>", page, re.S)
     if not m:
         raise RuntimeError("หน้าเว็บไม่มีรายการคลิป")
@@ -149,6 +158,9 @@ def main():
                 if title and not ch.get("name"):
                     entry["name"] = title.removesuffix(" - YouTube")
                 for r in got:
+                    if 0 < r["dur"] < 180:                             # ตัดทีเซอร์และสปอตสั้น ๆ
+                        rows.pop(r["vid"], None)
+                        continue
                     was = rows.get(r["vid"], {})
                     if was.get("published") and r["published"][:10] != was["published"][:10] and not r["dur"] == 0:
                         r["published"] = was["published"]          # วันที่เดิมละเอียดกว่าค่าประมาณ
@@ -157,6 +169,8 @@ def main():
             except Exception as exc:
                 entry["error"] = str(exc)[:160]
                 failed.append(ch)
+            if ch.get("match"):
+                rows = {v: r for v, r in rows.items() if ch.get("playlist_id") or ch["match"] in r["title"]}
             for r in rows.values():
                 r.setdefault("dur", 0)
             items[ch["url"]] = sorted(rows.values(), key=lambda r: r["published"], reverse=True)[:limit]
