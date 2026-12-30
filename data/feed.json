@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:17:51Z",
+ "generated_at": "2026-12-30T05:20:42Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,7 +9,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:17:51Z",
+   "last_checked": "2026-12-30T05:20:42Z",
    "last_ok": "2026-12-30T04:55:32Z",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
@@ -23,7 +23,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:17:51Z",
+   "last_checked": "2026-12-30T05:20:42Z",
    "last_ok": "2026-12-30T05:01:48Z",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
@@ -37,7 +37,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:17:51Z",
+   "last_checked": "2026-12-30T05:20:42Z",
    "last_ok": "2026-12-30T05:09:54Z",
    "count": 60,
    "latest_title": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 #missiontothemoon #ClearYourThoughts",
@@ -51,8 +51,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-30T05:17:51Z",
-   "last_ok": "2026-12-30T05:17:51Z",
+   "last_checked": "2026-12-30T05:20:42Z",
+   "last_ok": "2026-12-30T05:20:42Z",
    "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
@@ -94,7 +94,7 @@
    "thumb": "https://i.ytimg.com/vi/nm9QvD3J4hU/mqdefault.jpg",
    "summary": "ชมคลิปเต็มทาง YouTube https://youtu.be/Lpp2z0UunX8 #TheSecretSauce #โรงแรมภูเก็ต #พ่อณรงค์ Host & Show Creator นครินทร์ วนกิจไพบูลย์ Manager ปวริศา ตั้งตุลานนท์ Content Team Lead ชาคร ฉายเพชร…",
    "is_short": true,
-   "views": 1632,
+   "views": 1643,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -302,7 +302,7 @@
    "thumb": "https://i.ytimg.com/vi/eBJxBGxQBR4/mqdefault.jpg",
    "summary": "ก่อนที่โลกจะจดจำชื่อ ‘เนเน่’ คนไทยคนแรกผู้คว้าแชมป์ AGT เคยมีเด็กผู้หญิงคนหนึ่งชื่อ ‘แพรว’ รัตติกานต์ อำลอย แพรวเกิดและเติบโตในจังหวัดภูเก็ต ท่ามกลางครอบครัวที่คุณพ่อเป็นช่างปั้น…",
    "is_short": false,
-   "views": 354995,
+   "views": 355199,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -406,7 +406,7 @@
    "thumb": "https://i.ytimg.com/vi/StSV_xdLGAw/mqdefault.jpg",
    "summary": "เชื่อว่าปีใหม่นี้ หลายคนตั้งใจจะเก็บเงินให้มากขึ้น และ เริ่มลงทุน เพื่อสร้างอิสรภาพทางการเงินและใช้ชีวิตได้อย่างสบายใจ แต่คำถามคือ…",
    "is_short": false,
-   "views": 45824,
+   "views": 45828,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
@@ -432,7 +432,7 @@
    "thumb": "https://i.ytimg.com/vi/xi3SYB7-TK0/mqdefault.jpg",
    "summary": "1 สิ่งที่เลิกทำ แล้วชีวิตดีขึ้น #TheSecretShorts #short",
    "is_short": true,
-   "views": 8407,
+   "views": 8409,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
