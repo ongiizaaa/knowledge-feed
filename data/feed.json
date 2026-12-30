@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:09:54Z",
+ "generated_at": "2026-12-30T05:17:51Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,7 +9,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:09:54Z",
+   "last_checked": "2026-12-30T05:17:51Z",
    "last_ok": "2026-12-30T04:55:32Z",
    "count": 30,
    "latest_title": "Lesson Learn 2026 and My Plan for 2027!",
@@ -23,7 +23,7 @@
    "enabled": true,
    "ok": false,
    "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:09:54Z",
+   "last_checked": "2026-12-30T05:17:51Z",
    "last_ok": "2026-12-30T05:01:48Z",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
@@ -35,11 +35,10 @@
    "name": "Mission To The Moon",
    "url": "https://www.youtube.com/@MissionToTheMoonMedia",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T05:09:54Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-30T05:17:51Z",
    "last_ok": "2026-12-30T05:09:54Z",
-   "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
    "count": 60,
    "latest_title": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 #missiontothemoon #ClearYourThoughts",
    "latest_at": "2026-12-30T04:43:30Z"
@@ -50,10 +49,11 @@
    "name": "THE SECRET SAUCE",
    "url": "https://www.youtube.com/@TheSecretSauceTH",
    "enabled": true,
-   "ok": false,
-   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
-   "last_checked": "2026-12-30T05:09:54Z",
-   "last_ok": "2026-12-29T18:44:26Z",
+   "ok": true,
+   "error": "",
+   "last_checked": "2026-12-30T05:17:51Z",
+   "last_ok": "2026-12-30T05:17:51Z",
+   "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "โรงแรม Thavorn ใช้สวนสร้างชีวิต ศิลปะงานปั้นพ่อเนเน่",
    "latest_at": "2026-12-29T11:50:34Z"
@@ -94,7 +94,7 @@
    "thumb": "https://i.ytimg.com/vi/nm9QvD3J4hU/mqdefault.jpg",
    "summary": "ชมคลิปเต็มทาง YouTube https://youtu.be/Lpp2z0UunX8 #TheSecretSauce #โรงแรมภูเก็ต #พ่อณรงค์ Host & Show Creator นครินทร์ วนกิจไพบูลย์ Manager ปวริศา ตั้งตุลานนท์ Content Team Lead ชาคร ฉายเพชร…",
    "is_short": true,
-   "views": 884,
+   "views": 1632,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -107,7 +107,7 @@
    "thumb": "https://i.ytimg.com/vi/Lpp2z0UunX8/mqdefault.jpg",
    "summary": "เมื่อธรรมชาติมารวมกับประติมากรรม ที่แห่งนี้คือสวรรค์” นี่คือคำพูดของเจริญ ถาวรว่องวงษ์ ผู้บริหารโรงแรมถาวร (Thavorn) ผู้ร่วมสร้างสรรค์สวนแห่งนี้กับคุณณรงค์ ช่างปั้นผู้เป็นคุณพ่อของเนเน่…",
    "is_short": false,
-   "views": 41036,
+   "views": 64060,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -159,7 +159,7 @@
    "thumb": "https://i.ytimg.com/vi/fY6Rn6k6Zi4/mqdefault.jpg",
    "summary": "ความรู้สึกของผู้นำคือพลวัตของทีม ฟังเต็มๆ ทาง Youtube | The Idea EP.12 เข้าใจตัวเอง เข้าใจคนอื่น ฝึก EQ ให้ทำงานและใช้ชีวิตง่ายขึ้น จากหนังสือ Optimal #TheIdeaShorts #short",
    "is_short": true,
-   "views": 247,
+   "views": 365,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -198,7 +198,7 @@
    "thumb": "https://i.ytimg.com/vi/i9lfbVniV3U/mqdefault.jpg",
    "summary": "เม้าท์มอย 7 บ.ก. THE STANDARD 10 เรื่องใหญ่เขย่าโลก-ไทย 2027 ชมคลิปเต็มทาง YouTube: The Secret Sauce EP.1,031 #TheSecretSauce #เทรนด์โลก2027 #เศรษฐกิจไทย #short",
    "is_short": true,
-   "views": 2438,
+   "views": 2572,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -211,7 +211,7 @@
    "thumb": "https://i.ytimg.com/vi/IxagryrCCIM/mqdefault.jpg",
    "summary": "ขณะที่โลกกำลังเปลี่ยนแปลงไปในหลายมิติ ตั้งแต่ภูมิรัฐศาสตร์ที่กำลังจัดระเบียบอำนาจโลกใหม่ เทคโนโลยี AI ที่กำลังพลิกโฉมเศรษฐกิจ ไปจนถึงวิกฤตสิ่งแวดล้อมที่ส่งผลต่อชีวิตผู้คนทั่วโลก คำถามสำคัญคือ ในปี…",
    "is_short": false,
-   "views": 76826,
+   "views": 89061,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -224,7 +224,7 @@
    "thumb": "https://i.ytimg.com/vi/T6pn64A5OJE/mqdefault.jpg",
    "summary": "เปิดแนวคิดผู้นำ Makro ปั้นเทค รื้อระบบรีเทล ดัน Makro PRO ขึ้นแท่นเบอร์หนึ่ง แพลตฟอร์มอีคอมเมิร์ซแบบ 1P ในอาเซียน ชมคลิปเต็มทาง YouTube: The Secret Sauce EP.1,026 #Makro #TheSecretSauce #short",
    "is_short": true,
-   "views": 1515,
+   "views": 1653,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -289,7 +289,7 @@
    "thumb": "https://i.ytimg.com/vi/JjN6V_q-ugQ/mqdefault.jpg",
    "summary": "เบื้องหลัง ‘เนเน่’ จากเด็กภูเก็ต กลายเป็นร็อกสตาร์ขวัญใจคนทั้งโลกได้อย่างไร? ชมคลิปเต็มทาง YouTube: The Secret Sauce EP.1,030 #NeneRoyal #AGT #TheSecretSauce #short",
    "is_short": true,
-   "views": 16930,
+   "views": 17230,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -302,7 +302,7 @@
    "thumb": "https://i.ytimg.com/vi/eBJxBGxQBR4/mqdefault.jpg",
    "summary": "ก่อนที่โลกจะจดจำชื่อ ‘เนเน่’ คนไทยคนแรกผู้คว้าแชมป์ AGT เคยมีเด็กผู้หญิงคนหนึ่งชื่อ ‘แพรว’ รัตติกานต์ อำลอย แพรวเกิดและเติบโตในจังหวัดภูเก็ต ท่ามกลางครอบครัวที่คุณพ่อเป็นช่างปั้น…",
    "is_short": false,
-   "views": 334595,
+   "views": 354995,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -341,7 +341,7 @@
    "thumb": "https://i.ytimg.com/vi/SF0sYtd3PLk/mqdefault.jpg",
    "summary": "รู้ทันสภาวะของตัวเองคือจุดเริ่มต้นของความสงบในจิตใจ ฟังเต็มๆ ทาง Youtube | The Idea EP.12 เข้าใจตัวเอง เข้าใจคนอื่น ฝึก EQ ให้ทำงานและใช้ชีวิตง่ายขึ้น จากหนังสือ Optimal #TheIdeaShorts #short",
    "is_short": true,
-   "views": 1355,
+   "views": 1410,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"
@@ -393,7 +393,7 @@
    "thumb": "https://i.ytimg.com/vi/b27OkfWuuao/mqdefault.jpg",
    "summary": "ปี 2027 วางแผนการเงินอย่างไร ให้เงินทำงาน สู่ความมั่งคั่งและอิสรภาพชีวิต ชมคลิปเต็มทาง YouTube: Reimagine WEALTH EP.6 #ReimagineWealth #TheSecretSauce #วางแผนการเงิน #short",
    "is_short": true,
-   "views": 2615,
+   "views": 2706,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
@@ -406,7 +406,7 @@
    "thumb": "https://i.ytimg.com/vi/StSV_xdLGAw/mqdefault.jpg",
    "summary": "เชื่อว่าปีใหม่นี้ หลายคนตั้งใจจะเก็บเงินให้มากขึ้น และ เริ่มลงทุน เพื่อสร้างอิสรภาพทางการเงินและใช้ชีวิตได้อย่างสบายใจ แต่คำถามคือ…",
    "is_short": false,
-   "views": 45336,
+   "views": 45824,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
@@ -432,7 +432,7 @@
    "thumb": "https://i.ytimg.com/vi/xi3SYB7-TK0/mqdefault.jpg",
    "summary": "1 สิ่งที่เลิกทำ แล้วชีวิตดีขึ้น #TheSecretShorts #short",
    "is_short": true,
-   "views": 7994,
+   "views": 8407,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-26T16:49:45Z"
@@ -471,7 +471,7 @@
    "thumb": "https://i.ytimg.com/vi/Q-ISb9TsBjI/mqdefault.jpg",
    "summary": "บุก Xiaomi ถึงจีน เจาะลึกนวัตกรรมเบื้องหลังอาณาจักร Human × Car × Home ชมคลิปเต็มทาง YouTube: The Secret Sauce EP.1,029 #TheSecretSauce #XiaomiThailandxTheSecretSauce #Xiaomi18ProSeries #BackForMore…",
    "is_short": true,
-   "views": 1215,
+   "views": 1222,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-25T17:38:17Z"
@@ -484,7 +484,7 @@
    "thumb": "https://i.ytimg.com/vi/5NKyD4x9Px8/mqdefault.jpg",
    "summary": "ในวันที่หลายคนยังจำ Xiaomi ในฐานะแบรนด์มือถือราคาคุ้มค่า วันนี้ Xiaomi นิยามตัวเองใหม่เป็นบริษัทด้านอิเล็กทรอนิกส์สำหรับผู้บริโภคและการผลิตอัจฉริยะ ที่มีทั้งสมาร์ตโฟน ฮาร์ดแวร์อัจฉริยะ และแพลตฟอร์ม…",
    "is_short": false,
-   "views": 168771,
+   "views": 171554,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-25T17:38:17Z"
@@ -510,7 +510,7 @@
    "thumb": "https://i.ytimg.com/vi/fLkYxKO83uo/mqdefault.jpg",
    "summary": "ปีหน้า โลกจะร้อนแบบที่ไม่เคยเป็นมาก่อน ? เปิดคำทำนายปี 2027 จากพี่ออฟ พลวุฒิ Feature Editor THE STANDARD #TheSecretShorts #TheSecretSauce #short",
    "is_short": true,
-   "views": 3372,
+   "views": 3396,
    "source_id": "youtube-0fa004aba0",
    "type": "youtube",
    "first_seen": "2026-12-25T09:40:49Z"
