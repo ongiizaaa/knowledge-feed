@@ -13,7 +13,9 @@ OUT = HERE.parent / "data" / "videos.json"
 FEED = "https://www.youtube.com/feeds/videos.xml?"
 
 
-DAYS = {"second": 0, "minute": 0, "hour": 1 / 24, "day": 1, "week": 7, "month": 30.4, "year": 365}
+UNITS = {"วินาที": 0, "นาที": 0, "ชั่วโมง": 1 / 24, "วัน": 1, "สัปดาห์": 7, "เดือน": 30.4, "ปี": 365,
+         "sec": 0, "min": 0, "h": 1 / 24, "d": 1, "w": 7, "mo": 30.4, "y": 365}
+AGO = re.compile(r"(\d+)\s*(วินาที|นาที|ชั่วโมง|วัน|สัปดาห์|เดือน|ปี|sec|min|mo|h|d|w|y)[a-z]*\s*(?:ที่ผ่านมา|ที่แล้ว|ago)")
 
 
 def walk(node):
@@ -35,9 +37,9 @@ def texts(node):
 def ago(strings):
     """แปลง '3 days ago' เป็นวันที่โดยประมาณ"""
     for t in strings:
-        m = re.search(r"(\d+) (second|minute|hour|day|week|month|year)s? ago", t)
+        m = AGO.search(t)
         if m:
-            dt = datetime.now(timezone.utc) - timedelta(days=int(m[1]) * DAYS[m[2]])
+            dt = datetime.now(timezone.utc) - timedelta(days=int(m[1]) * UNITS[m[2]])
             return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
     return ""
 
@@ -77,6 +79,8 @@ def read_page(url):
             title = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", []))
         ss = list(texts(v))
         dur = length(ss)
+        if not rows and not ago(ss):
+            print("    ไม่พบวันที่ใน", ss[:14])
         if re.fullmatch(r"[\w-]{11}", vid) and title and dur:       # ไม่มีความยาว = ไลฟ์ที่ยังไม่จบหรือคลิปที่ซ่อน
             rows.setdefault(vid, {"vid": vid, "title": title, "published": ago(ss), "dur": dur})
     return cid and cid[1], html.unescape(name[1]) if name else "", list(rows.values())
@@ -84,9 +88,10 @@ def read_page(url):
 
 def fetch(ch, known):
     cid, title, rows, errs = ch.get("channel_id") or known.get("channel_id"), "", {}, []
-    pages = [ch["url"] + "/videos?hl=en"]
+    lang = "hl=en" if ch.get("intl") else "hl=th&gl=TH"          # ได้ชื่อคลิปตามต้นฉบับ ไม่ใช่คำแปล
+    pages = [ch["url"] + "/videos?" + lang]
     if ch.get("playlist_id"):
-        pages.insert(0, "https://www.youtube.com/playlist?hl=en&list=" + ch["playlist_id"])
+        pages.insert(0, "https://www.youtube.com/playlist?hl=th&gl=TH&list=" + ch["playlist_id"])
     for n, url in enumerate(pages):
         try:
             c, t, got = read_page(url)
@@ -152,6 +157,8 @@ def main():
             except Exception as exc:
                 entry["error"] = str(exc)[:160]
                 failed.append(ch)
+            for r in rows.values():
+                r.setdefault("dur", 0)
             items[ch["url"]] = sorted(rows.values(), key=lambda r: r["published"], reverse=True)[:limit]
             status[ch["url"]] = entry
         todo = failed
