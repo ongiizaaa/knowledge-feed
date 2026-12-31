@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T03:38:45Z",
+"generated_at": "2026-12-31T18:36:41Z",
 "failed": [],
 "items": [
 {
@@ -603,6 +603,16 @@
 "img": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45585353/45585353-1794381741771-cb8d8ecd64cb3.jpg"
 },
 {
+"id": "a:1d513ca197952e",
+"cat": "biz",
+"show": "Mission To The Moon",
+"title": "10 บทเรียนที่ตกผลึกในปี 2026 ของรวิศ หาญอุตสาหะ | MM EP.2811",
+"src": "https://mcdn.podbean.com/mf/web/bjtnncuq7zg2674c/MM2811_Thu31dec.mp3",
+"dur": 1436,
+"published": "2026-12-31T15:20:19Z",
+"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2811_Thu31dec.jpg"
+},
+{
 "id": "a:fddc3c153904b5",
 "cat": "biz",
 "show": "Mission To The Moon",
@@ -891,16 +901,6 @@
 "dur": 3358,
 "published": "2026-11-16T13:00:00Z",
 "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/Work_Smart_Heal_Harder_EP29_Tie-in_-Podcast7if25.jpg"
-},
-{
-"id": "a:4e7c669280c102",
-"cat": "biz",
-"show": "Mission To The Moon",
-"title": "ทำไมคนส่วนใหญ่ถึงแพ้ตั้งแต่ก้าวแรก? #สรุปหนังสือ Your Next Five Moves | MM EP.2782",
-"src": "https://mcdn.podbean.com/mf/web/yjijp6tnq3eaf9yq/MM2782_Podcast.mp3",
-"dur": 3046,
-"published": "2026-11-14T13:00:00Z",
-"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2782-Podcast.jpg"
 }
 ]
 }
