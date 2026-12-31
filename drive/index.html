@@ -28,7 +28,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;to
 h1{font-size:clamp(28px,5vw,44px);line-height:1.35;margin:4px 0 12px}#day{font-size:17px;font-weight:600;display:block;margin-bottom:6px}
 .stage{display:grid;gap:16px}
 #frame{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;position:relative}
-#frame iframe{width:100%;height:100%;border:0;display:block}#art{width:100%;height:100%;object-fit:contain;display:block}
+#frame iframe{width:100%;height:100%;border:0;display:block}#art.wide{cursor:pointer}#art{width:100%;height:100%;object-fit:contain;display:block}
 #blank{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:20px;font-weight:600}
 #title{font-size:19px;line-height:1.45;font-weight:600}#show{margin-top:2px}
 #bar{width:100%;height:36px;margin:6px 0 0;accent-color:var(--ink);display:block}
@@ -73,7 +73,7 @@ summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}details{bor
 <header id="top"><div class="w">
 <div class="bar"><nav id="week" aria-label="เลือกวัน"></nav><div class="seg" id="mode"><button data-m="0">วิดีโอ</button><button data-m="1">เสียงล้วน</button></div></div>
 <h1><span id="day"></span><span id="cat"></span></h1>
-<div class="stage"><div id="frame"><div id="yt" style="height:100%" hidden></div><img id="art" alt="" hidden><div id="blank">กำลังโหลดรายการ</div></div>
+<div class="stage"><div id="frame"><div id="yt" style="height:100%" hidden></div><img id="art" alt="" referrerpolicy="no-referrer" hidden><div id="blank">กำลังโหลดรายการ</div></div>
 <div><p id="title"></p><p id="show"></p>
 <div id="prog"><input id="bar" type="range" min="0" max="1" value="0" step="1" aria-label="ตำแหน่งที่ฟัง"><div class="times"><span id="now"></span><span id="left"></span></div></div>
 <div class="ctl"><button class="side" id="back">ย้อน<br>30 วิ</button><button id="play" aria-label="เล่น"></button><button class="side" id="next">ข้าม<br>คลิป</button></div>
@@ -149,7 +149,7 @@ const thumb=i=>i.kind==='yt'?`https://i.ytimg.com/vi/${encodeURIComponent(i.vid)
 function bar(){const p=P();$('bar').max=Math.max(1,Math.floor(p.d||1));$('bar').value=p.t;$('now').textContent=fmt(p.t);$('left').textContent=p.d?'เหลือ '+fmt(p.d-p.t):''}
 function card(i){const p=S.pos[i.id],d=isDone(i),pc=p?.d?Math.min(100,p.t/p.d*100):0,link=i.kind==='link',n=i.les?.filter(l=>l.ok).length;
   const time=p?.t>5&&!d?'ค้างที่ '+fmt(p.t):i.dur||p?.d?fmt(i.dur||p.d):'';
-  return`<article class="card${d?' dn':''}"><button class="th${link?' lk':i.kind==='audio'?' sq':''}" data-p="${esc(i.id)}" aria-label="เล่น ${esc(i.title)}">${link?esc(i.title):`<img src="${esc(thumb(i))}" alt="" loading="lazy">`}${time?`<span>${time}</span>`:''}${!d&&pc?`<i style="width:${pc}%"></i>`:''}</button>
+  return`<article class="card${d?' dn':''}"><button class="th${link&&!i.img?' lk':i.kind==='audio'||link?' sq':''}" data-p="${esc(i.id)}" aria-label="${link?'เปิด':'เล่น'} ${esc(i.title)}">${link&&!i.img?esc(i.title):`<img src="${esc(thumb(i))}" alt="" loading="lazy" referrerpolicy="no-referrer">`}${time?`<span>${time}</span>`:''}${!d&&pc?`<i style="width:${pc}%"></i>`:''}</button>
   <div class="tx"><button class="o" data-p="${esc(i.id)}" tabindex="-1"><b>${esc(i.title)}</b><small>${esc(i.show)}${i.kind==='audio'?' · เสียง':''}${i.les?` · เรียนแล้ว ${n}/${i.les.length} บท`:''}</small></button><button class="tk" data-k="${esc(i.id)}" aria-pressed="${d}" aria-label="ฟังแล้ว: ${esc(i.title)}" title="ติ๊กว่าฟังแล้ว">${ICON.tick}</button></div></article>`}
 let shown=[];
 function drawList(){
@@ -177,8 +177,8 @@ function draw(){
   $('week').innerHTML=ORDER.map(n=>`<button data-d="${n}" class="${n===today?'t':''}" aria-pressed="${n===day}" aria-label="วัน${DAY[n][1]} ${CAT[S.sch[n]]}">${DAY[n][0]}</button>`).join('');
   document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===+S.audio));
   $('day').textContent=(day===today?'วันนี้ ':'')+'วัน'+D[1];$('cat').textContent=CAT[k];$('appl').hidden=!isYt;$('app').checked=S.app;
-  $('yt').hidden=!isYt;$('art').hidden=item?.kind!=='audio';if(item?.kind==='audio'&&$('art').getAttribute('src')!==thumb(item))$('art').src=thumb(item);
-  $('frame').hidden=link;$('frame').parentElement.classList.toggle('lk',link);$('blank').hidden=!!item;$('blank').textContent=loaded?(k==='course'?'ยังไม่มีคอร์ส เพิ่มได้ด้านล่าง':'หมวดนี้ฟังครบแล้ว'):'กำลังโหลดรายการ';
+  $('yt').hidden=!isYt;const pic=item&&!isYt&&thumb(item);$('art').hidden=!pic;$('art').className=link?'wide':'';if(pic&&$('art').getAttribute('src')!==thumb(item))$('art').src=thumb(item);
+  $('frame').hidden=link&&!pic;$('frame').parentElement.classList.toggle('lk',link&&!pic);$('blank').hidden=!!item;$('blank').textContent=loaded?(k==='course'?'ยังไม่มีคอร์ส เพิ่มได้ด้านล่าง':'หมวดนี้ฟังครบแล้ว'):'กำลังโหลดรายการ';
   $('title').textContent=item?.title||'';$('show').textContent=item?item.show+(link?' · แตะปุ่มเพื่อเปิดเรียนต่อ':P().o?' · เปิดค้างไว้ใน YouTube':P().t>5?' · เล่นต่อจาก '+fmt(P().t):''):'';
   $('prog').hidden=!item||link;$('play').disabled=!item;$('play').style.opacity=item?1:.35;
   $('play').innerHTML=link?ICON.open:playing?ICON.pause:ICON.play;$('play').ariaLabel=link?'เปิดหน้าคอร์ส':playing?'หยุด':'เล่น';
@@ -243,6 +243,7 @@ addEventListener('pagehide',()=>{keep();sync(1)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){keep();sync(1);return}sync();if(playing)wake(true);else if(new Date().getDay()!==seenDay){seenDay=day=new Date().getDay();pick(autoNext())}});
 
 /* ---------- ปุ่ม ---------- */
+$('art').onclick=()=>item?.kind==='link'&&start();
 $('play').onclick=()=>playing?stop():start();$('back').onclick=()=>seek(-30);$('next').onclick=go;
 $('bar').oninput=e=>{$('now').textContent=fmt(+e.target.value)};$('bar').onchange=e=>item&&seekTo(+e.target.value);
 $('speed').onclick=()=>{const a=[1,1.25,1.5,1.75,2];S.speed=a[(a.indexOf(S.speed)+1)%5];save();au.playbackRate=S.speed;if(ytReady)yt.setPlaybackRate(S.speed);$('speed').textContent='ความเร็ว '+S.speed+'x'};
