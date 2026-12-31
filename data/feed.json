@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:23:21Z",
+ "generated_at": "2026-12-31T03:38:05Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -7,11 +7,10 @@
    "name": "Aim Martina",
    "url": "https://www.youtube.com/@AimMartina",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T18:23:21Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-31T03:38:05Z",
    "last_ok": "2026-12-30T18:23:21Z",
-   "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 31,
    "latest_title": "โอกาสที่น่าสนใจในการลงทุนในตราสารหนี้สหรัฐ ในปี 2027 (คลิปอัด 30 ธันวาคม 2026)  #marketbrief",
    "latest_at": "2026-12-30T14:42:14Z"
@@ -22,11 +21,10 @@
    "name": "KKP EDGE",
    "url": "https://www.youtube.com/@KKPEDGE",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T18:23:21Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-31T03:38:05Z",
    "last_ok": "2026-12-30T18:23:21Z",
-   "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
    "latest_at": "2026-12-21T05:30:12Z"
@@ -39,8 +37,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-30T18:23:21Z",
-   "last_ok": "2026-12-30T18:23:21Z",
+   "last_checked": "2026-12-31T03:38:05Z",
+   "last_ok": "2026-12-31T03:38:05Z",
    "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
    "count": 60,
    "latest_title": "รวมเหตุการณ์สำคัญ 2026 ที่เปลี่ยนชีวิตคนทำงาน ปีนี้สอนอะไรบ้าง? | Mission To The Moon EP.2810",
@@ -52,11 +50,10 @@
    "name": "THE SECRET SAUCE",
    "url": "https://www.youtube.com/@TheSecretSauceTH",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-30T18:23:21Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2026-12-31T03:38:05Z",
    "last_ok": "2026-12-30T18:23:21Z",
-   "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "4 ทักษะมนุษย์ที่ยิ่งมีค่าในยุค AI เตรียมตัวให้พร้อมรับปี 2027 | The Secret Sauce MEDLEY #101",
    "latest_at": "2026-12-30T11:00:00Z"
@@ -84,7 +81,7 @@
    "thumb": "https://i.ytimg.com/vi/73ewYNbXAQ4/mqdefault.jpg",
    "summary": "ปีนี้มีข่าวไหนบ้าง ที่ตอนแรกคิดว่าไกลตัว แต่สุดท้ายกลับมาถึงตัวเราจนได้? . AI ที่เข้ามาเปลี่ยนงานของเรา น้ำมันขึ้นลิตรละ 6 บาทในคืนเดียว ฝนไม่กี่วันที่ทำให้กรุงเทพฯ แทบหยุดทั้งเมือง…",
    "is_short": false,
-   "views": 2269,
+   "views": 4061,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -97,7 +94,7 @@
    "thumb": "https://i.ytimg.com/vi/EvLouMPrx8k/mqdefault.jpg",
    "summary": "ในวันที่ชีวิตเต็มไปด้วยบททดสอบ และอุปสรรคที่ใหญ่เกินกว่าที่คาดคิด การยืนหยัดและไม่ยอมแพ้คืออาวุธที่สำคัญที่สุด . โดยพอดแคสต์ Longplay 5M วันนี้จะพาทุกคน มาฟัง 10 บทเรียนจาก ‘นักสู้ชีวิต’…",
    "is_short": false,
-   "views": 3274,
+   "views": 6518,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -123,7 +120,7 @@
    "thumb": "https://i.ytimg.com/vi/9iMhMApbaek/mqdefault.jpg",
    "summary": "รู้สึกว่าต้องพัฒนาตัวเอง ต้องเปลี่ยนแปลง แต่ตัวเราจริงๆ อยากเปลี่ยนไหม? . ดูคลิป วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805 แบบเต็มๆ ได้ที่ Mission To The…",
    "is_short": true,
-   "views": 637,
+   "views": 917,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -136,7 +133,7 @@
    "thumb": "https://i.ytimg.com/vi/wspAcawTPsU/mqdefault.jpg",
    "summary": "ต่อให้เหนื่อยแค่ไหน งานมาแบบไหนเลยต้องลุยสุดตัว เพราะความจริงที่น่ากลัวที่สุดคือ คำว่าปากท้องไม่มีวันเกษียณ . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47…",
    "is_short": true,
-   "views": 536,
+   "views": 802,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -149,7 +146,7 @@
    "thumb": "https://i.ytimg.com/vi/dreoimHAu4E/mqdefault.jpg",
    "summary": "คุณตอนยอน สำนักข่าวเทย มาทำอะไรที่ Mission To The Moon ? . คอนเน็กชง คอนเน็กชัน ฟังเต็มๆ ได้ในรายการ “วัย Time งาน” EP. 17 | คอนเน็กชันจำเป็นแค่ไหน? คุยเรื่องความเหงาของผู้ใหญ่ กับตอนยอน สำนักข่าวเทย…",
    "is_short": true,
-   "views": 307,
+   "views": 348,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -162,7 +159,7 @@
    "thumb": "https://i.ytimg.com/vi/IgdCgdzCmqI/mqdefault.jpg",
    "summary": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 . คอมเมนต์จากผู้เรียนที่ทำให้วิทยากรของเราประทับใจที่สุด . ขอบคุณเดอะแบกทุกท่านที่มาเรียนรู้ด้วยกันใน Clear Your Thoughts คอร์สสำหรับเดอะแบก ขอให้ปีใหม่นี้ “ชัด…",
    "is_short": true,
-   "views": 291,
+   "views": 340,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T05:01:48Z"
@@ -175,7 +172,7 @@
    "thumb": "https://i.ytimg.com/vi/EInZ6kyx0TU/mqdefault.jpg",
    "summary": "ถ้าย้อนกลับไปคุยกับตัวเองตอนอายุ 20 ได้ คุณอยากเตือนตัวเองเรื่องอะไร? . Mark Manson นักเขียนชื่อดัง เคยรวบรวมบทเรียนจากประสบการณ์ของตัวเอง รวมถึงคำแนะนำจากผู้อ่านอีกหลายร้อยคน จนพบเรื่องน่าสนใจว่า…",
    "is_short": false,
-   "views": 75487,
+   "views": 84686,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -214,7 +211,7 @@
    "thumb": "https://i.ytimg.com/vi/Ai6CUAHYIok/mqdefault.jpg",
    "summary": "ทำไมปณิธานปีใหม่ของคนส่วนใหญ่ถึงล้มเหลว? . ดูคลิป วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805 แบบเต็มๆ ได้ที่ Mission To The Moon . #พัฒนาตัวเอง #DanKoe…",
    "is_short": true,
-   "views": 1074,
+   "views": 1149,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -227,7 +224,7 @@
    "thumb": "https://i.ytimg.com/vi/gguRV_zHZMA/mqdefault.jpg",
    "summary": "จำเป็นไหมที่เราต้องเร่งตัวเองให้เก่งขึ้น ในวันที่ต้องวิ่งแข่งกับเวลาและเทคโนโลยี... . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 1458,
+   "views": 1582,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -240,7 +237,7 @@
    "thumb": "https://i.ytimg.com/vi/8k-_z7DqnqU/mqdefault.jpg",
    "summary": "นักทำสารคดีคือ ‘นักเล่าเรื่อง’ และเรามีเรื่องที่อยากจะเล่า . เมื่อความโหยหาประสบการณ์ส่วนตัวจบลง และเปลี่ยนบทบาทเป็น ‘นักเล่าเรื่อง’ อย่างเต็มตัว สำรวจบทบาทและการเดินทางของ ‘วรรณสิงห์ ประเสริฐกุล’…",
    "is_short": true,
-   "views": 215,
+   "views": 219,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -266,7 +263,7 @@
    "thumb": "https://i.ytimg.com/vi/r48AuGaCeSU/mqdefault.jpg",
    "summary": "ทุกต้นปีเราเต็มไปด้วยความตั้งใจ อยากออกกำลังกายให้มากขึ้น อยากเก็บเงินให้ได้เยอะขึ้น อยากเปลี่ยนตัวเองให้ดีขึ้นกว่าเดิม . แต่พอผ่านไปไม่กี่สัปดาห์ ความตั้งใจเหล่านั้นก็เริ่มหายไป…",
    "is_short": false,
-   "views": 40117,
+   "views": 41738,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -279,7 +276,7 @@
    "thumb": "https://i.ytimg.com/vi/hNa46U-C1go/mqdefault.jpg",
    "summary": "ตกลงชีวิตของเราถูกกำหนดทิศทางไว้แล้วเหมือนสายน้ำ หรือปลิวไปตามลมแบบขนนก? . ดูคลิป บทเรียนจาก Forrest Gump ไม่มีแผนมา 5 ปี แต่สำเร็จทุกอย่าง? | Mission To The Moon EP.2797 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 1766,
+   "views": 1864,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -331,7 +328,7 @@
    "thumb": "https://i.ytimg.com/vi/4kK_CsEmKlc/mqdefault.jpg",
    "summary": "ในยุคที่เปิดกว้างในการสร้างรายได้…เราจะมีโอกาสสร้างเงินได้แม้ไม่มีงานทำได้จริงแค่ไหน . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 3046,
+   "views": 3189,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -344,7 +341,7 @@
    "thumb": "https://i.ytimg.com/vi/ARSkBYKm7Gg/mqdefault.jpg",
    "summary": "เพื่อนๆ มีเทคนิคอะไรกันบ้างในการเข้าหาคนอื่น มาแชร์กันได้นะคะ . คอนเน็กชง คอนเน็กชัน ฟังเต็มๆ ได้ในรายการ “วัย Time งาน” EP. 17 | คอนเน็กชันจำเป็นแค่ไหน? คุยเรื่องความเหงาของผู้ใหญ่ กับตอนยอน…",
    "is_short": true,
-   "views": 709,
+   "views": 772,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -357,7 +354,7 @@
    "thumb": "https://i.ytimg.com/vi/HkSd04zF68s/mqdefault.jpg",
    "summary": "ตอบรับคำขอคนอื่นไปเพราะอยากให้อีกฝ่ายสบายใจ แต่กลายเป็นคนที่ต้อง ‘รับจบ’ ในทุกๆ เรื่องซะงั้น! . ไม่ว่าจะเรื่องงาน คนใกล้ตัว เพื่อน หรือครอบครัว หลายคนมักตกอยู่ในภาวะจำใจตกปากรับคำ เพียงเพราะพูดคำว่า…",
    "is_short": false,
-   "views": 13455,
+   "views": 13838,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-27T17:20:28Z"

@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T18:23:33Z",
+"generated_at": "2026-12-31T03:39:52Z",
 "channels": [
 {
 "url": "https://www.youtube.com/@AimMartina",
@@ -9,7 +9,7 @@
 "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
 "name": "Aim Martina",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@KKPEDGE",
@@ -19,7 +19,7 @@
 "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
 "name": "ตรงประเด็น (KKP EDGE)",
 "ok": true,
-"error": ""
+"error": "page: หน้าเว็บไม่มีรายการคลิป; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@TheStandardWealth",
@@ -29,7 +29,7 @@
 "channel_id": "UCCbmc3WgGqICujNEjMWrGdQ",
 "name": "THE STANDARD WEALTH",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@peesamac",
@@ -39,7 +39,7 @@
 "channel_id": "UCMFRHfMTump_IPQv15LPnzw",
 "name": "Peesamac",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@LittleMomentsTH",
@@ -49,7 +49,7 @@
 "channel_id": "UC-Kk9Kr6K_J-dr7jK0RcOCg",
 "name": "Little Moments",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@mewsocial",
@@ -59,7 +59,7 @@
 "channel_id": "UCKfhurjoMYX6bRIatNh5F_g",
 "name": "Mew Social",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@mreflow",
@@ -69,7 +69,7 @@
 "channel_id": "UChpleBmo18P08aKCIgti38g",
 "name": "Matt Wolfe",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@AIDailyBrief",
@@ -79,7 +79,7 @@
 "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
 "name": "The AI Daily Brief: Artificial Intelligence News",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@SpoiledPediatrician",
@@ -89,7 +89,7 @@
 "channel_id": "UCx49EdjA_WGQT2mVlVD_FCA",
 "name": "เลี้ยงลูกตามใจหมอ",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@atmindforkids",
@@ -109,7 +109,7 @@
 "channel_id": "UCTCJh7MOILtmdqH_0B2maOg",
 "name": "หมอพลอย ลูกอัจฉริยะสร้างได้",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@MissionToTheMoonMedia",
@@ -119,7 +119,7 @@
 "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
 "name": "Mission To The Moon",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@TheSecretSauceTH",
@@ -129,7 +129,7 @@
 "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
 "name": "THE SECRET SAUCE",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@Manoottangwai",
@@ -139,7 +139,7 @@
 "channel_id": "UC97zELEpuueIF7L150dD55Q",
 "name": "Manoottangwai",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@PaTedTalk",
@@ -149,7 +149,7 @@
 "channel_id": "UC5HASc8B3olePnPLNTDuWOg",
 "name": "ป๋าเต็ด",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 },
 {
 "url": "https://www.youtube.com/@BlackDotCompanyLimited",
@@ -159,14 +159,14 @@
 "channel_id": "UCkX-pfUSyZWlLllHCgLd9hg",
 "name": "Perspective",
 "ok": true,
-"error": ""
+"error": "rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable; rss: ดึงไม่ได้: HTTP Error 503: Service Unavailable"
 }
 ],
 "items": [
 {
 "vid": "RYvwI4i3CfE",
 "title": "สงคราม → น้ำมัน → Fed → ดอลลาร์: The Great Reversal ที่นักลงทุนต้องรู้ก่อนปี 2027",
-"published": "2026-12-21T06:36:10Z",
+"published": "2026-12-21T03:38:45Z",
 "dur": 1986,
 "ch": "https://www.youtube.com/@AimMartina"
 },
@@ -236,21 +236,21 @@
 {
 "vid": "aMs6q0izc1c",
 "title": "FED Panic ตลาดไม่แพนิคแล้ว เฟดขึ้นดอกเบี้ย หุ้นขึ้น ทองก็ขึ้น แล้วเรายังต้องกังวลอยู่ไหม",
-"published": "2026-09-30T01:48:10Z",
+"published": "2026-09-30T22:50:45Z",
 "dur": 1180,
 "ch": "https://www.youtube.com/@AimMartina"
 },
 {
 "vid": "VAoMnDurAqA",
 "title": "ลุ้นการประชุมเฟดนัดหยุดโลก วันพฤหัสนี้ ชี้ชะตา ทุกสินทรัพย์!!",
-"published": "2026-09-30T01:48:10Z",
+"published": "2026-09-30T22:50:45Z",
 "dur": 1237,
 "ch": "https://www.youtube.com/@AimMartina"
 },
 {
 "vid": "T2bZZuY5yxM",
 "title": "ตลาดแรงงานสหรัฐฯ ฟื้นจริง หรือ แค่ภาพลวงตา? + ทำไม Bond Yield พุ่ง กำลังกลายเป็น “ตัวเบรก” หุ้นโลก!",
-"published": "2026-09-30T01:48:10Z",
+"published": "2026-09-30T22:50:45Z",
 "dur": 1118,
 "ch": "https://www.youtube.com/@AimMartina"
 },
@@ -355,21 +355,21 @@
 {
 "vid": "S2kj4N7mheI",
 "title": "เศรษฐกิจจีนฟื้นจริงหรือ? เจาะลึก GDP Q1, ความคืบหน้า AI จีนและจุดเปลี่ยนสำคัญของกลุ่ม Semi สหรัฐฯ",
-"published": "2026-05-01T13:35:22Z",
+"published": "2026-05-01T22:50:45Z",
 "dur": 1030,
 "ch": "https://www.youtube.com/@AimMartina"
 },
 {
 "vid": "0shkDQsOy9E",
 "title": "เจาะงบ TSMC, ASML, Samsung: ยุคทอง AI Semiconductor กับความเสี่ยงที่ Fed ปวดหัว!!",
-"published": "2026-05-01T13:35:22Z",
+"published": "2026-05-01T22:50:45Z",
 "dur": 1370,
 "ch": "https://www.youtube.com/@AimMartina"
 },
 {
 "vid": "uU79Ulnad_0",
 "title": "เราอยู่ในจุดไหนของสงคราม? นักลงทุนทั่วโลกลดความเสี่ยง ซื้อประกันความเสี่ยง และ hedge จน vix inverted",
-"published": "2026-05-01T13:35:22Z",
+"published": "2026-05-01T22:50:45Z",
 "dur": 1105,
 "ch": "https://www.youtube.com/@AimMartina"
 },
@@ -794,38 +794,38 @@
 "ch": "https://www.youtube.com/@KKPEDGE"
 },
 {
+"vid": "RFUli8pBBf8",
+"title": "12 เดือน 12 เป้าหมายการเงิน ปี 2027 วางแผนการเงินให้ดีขึ้นทีละเดือน | THE STANDARD WEALTH",
+"published": "2026-12-31T00:38:54Z",
+"dur": 1310,
+"ch": "https://www.youtube.com/@TheStandardWealth"
+},
+{
 "vid": "H2WY_PH7pUA",
 "title": "ถอดรหัสลงทุน 2027 หุ้น AI - ทองคำ ใครจะอยู่ ใครจะไป? | Morning Wealth 30 ธ.ค. 69",
-"published": "2026-12-30T00:00:18Z",
+"published": "2026-12-30T03:38:54Z",
 "dur": 2698,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "y8XOp8NGJrE",
 "title": "เจาะโลก AI ปี 2027 เมื่อการเป็นลูกจ้างอาจไม่ใช่ทางรอดอีกต่อไป | Morning Wealth 29 ธ.ค. 69",
-"published": "2026-12-29T00:00:04Z",
+"published": "2026-12-29T03:38:54Z",
 "dur": 3555,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "5msKWVBXHkc",
 "title": "หุ้น AI ลงหนัก โอกาสซื้อหรือกับดัก? 5 คำถามที่ต้องตอบ   | NEW GEN INVESTOR (HL)",
-"published": "2026-12-28T05:21:32Z",
+"published": "2026-12-28T03:38:54Z",
 "dur": 513,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "Ao01Gr2w5Pw",
 "title": "เปิดคำทำนาย เศรษฐกิจไทย ปี 2570 จะไปทิศทางไหน | Morning Wealth 28 ธ.ค. 69",
-"published": "2026-12-28T00:00:08Z",
+"published": "2026-12-28T03:38:54Z",
 "dur": 2730,
-"ch": "https://www.youtube.com/@TheStandardWealth"
-},
-{
-"vid": "FBmdqL6ptaI",
-"title": "จากกลยุทธ์สู่การลงมือทำ เจาะลึกเบื้องหลังความยั่งยืนไทยเบฟ  | SDGs Shifters EP.9",
-"published": "2026-12-27T05:21:32Z",
-"dur": 674,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
@@ -836,45 +836,45 @@
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
+"vid": "FBmdqL6ptaI",
+"title": "จากกลยุทธ์สู่การลงมือทำ เจาะลึกเบื้องหลังความยั่งยืนไทยเบฟ  | SDGs Shifters EP.9",
+"published": "2026-12-27T03:38:54Z",
+"dur": 674,
+"ch": "https://www.youtube.com/@TheStandardWealth"
+},
+{
 "vid": "wNovvFGvpGU",
 "title": "วิกฤตคลื่นความร้อนยุโรป คร่าชีวิต 2.7 แสนคนใน 20 ปี ทำไมรับมือโลกร้อนไม่ไหว? | THE STANDARD WEALTH",
-"published": "2026-12-27T02:00:19Z",
+"published": "2026-12-27T03:38:54Z",
 "dur": 396,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "QRqlqUD3368",
 "title": "เบื้องหลัง กขค. สั่งแช่แข็งค่า GP และคุมการค้าไม่เป็นธรรม | Exclusive Interview EP.106",
-"published": "2026-12-26T06:36:19Z",
+"published": "2026-12-26T03:38:54Z",
 "dur": 1228,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "WOSE3m-W50E",
 "title": "FBI เตือนแฮกเกอร์ใช้ AI โจมตีสำเร็จใน 3 ชั่วโมง ปี 2027 รับมืออย่างไร? | THE STANDARD WEALTH",
-"published": "2026-12-26T05:21:32Z",
+"published": "2026-12-26T03:38:54Z",
 "dur": 425,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "yx3zGq9GJ68",
 "title": "แค่รวยขึ้นเดือนละ 1% ก็มากพอจะไม่ต้องกังวลเรื่องเงิน l New Gen Investor EP.133",
-"published": "2026-12-26T03:00:02Z",
+"published": "2026-12-26T03:38:54Z",
 "dur": 1114,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "42E6hglsqJw",
 "title": "จับตา 5 เทรนด์ AI จีนปี 2026 กับความท้าทายใหญ่ปี 2027 | THE STANDARD WEALTH",
-"published": "2026-12-26T02:00:29Z",
+"published": "2026-12-26T03:38:54Z",
 "dur": 396,
-"ch": "https://www.youtube.com/@TheStandardWealth"
-},
-{
-"vid": "9BWZ142mcSs",
-"title": "ACT เตือนไทยเสี่ยง ‘ภาวะยึดรัฐ’ ชี้กลโกงปี 69 ซ้ำรอยแต่เสียหายทวีคูณ | THE STANDARD WEALTH",
-"published": "2026-12-25T05:21:32Z",
-"dur": 345,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
@@ -885,24 +885,17 @@
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
+"vid": "9BWZ142mcSs",
+"title": "ACT เตือนไทยเสี่ยง ‘ภาวะยึดรัฐ’ ชี้กลโกงปี 69 ซ้ำรอยแต่เสียหายทวีคูณ | THE STANDARD WEALTH",
+"published": "2026-12-25T03:38:54Z",
+"dur": 345,
+"ch": "https://www.youtube.com/@TheStandardWealth"
+},
+{
 "vid": "ssoXclB_9DM",
 "title": "หุ้น AI พุ่งแรง เพราะเราใช้งาน AI จริง หรือเข้าใกล้ ‘ฟองสบู่’? | Wealth Interview by UOB EP.14",
-"published": "2026-12-25T03:00:02Z",
+"published": "2026-12-25T03:38:54Z",
 "dur": 1101,
-"ch": "https://www.youtube.com/@TheStandardWealth"
-},
-{
-"vid": "owkt5Ey5DgQ",
-"title": "เปิดประตูทุนสีเขียว UOB ดันธุรกิจไทยสู่ความยั่งยืน | SDGs Shifters EP.8",
-"published": "2026-12-24T06:36:19Z",
-"dur": 668,
-"ch": "https://www.youtube.com/@TheStandardWealth"
-},
-{
-"vid": "VZvGps_f69E",
-"title": "เปิดศัพท์ฮิตปี 2026 กวาด 3.1 พันล้านวิว อินไซต์ผู้บริโภคที่นักการตลาดต้องรู้ | THE STANDARD WEALTH",
-"published": "2026-12-24T05:21:32Z",
-"dur": 391,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
@@ -910,6 +903,20 @@
 "title": "เจาะผลประชุม กนง. ดอกเบี้ยไทยจะเปลี่ยนทิศไปสู่ขาขึ้นมีโอกาสแต่ไหน | THE STANDARD WEALTH",
 "published": "2026-12-24T04:21:13Z",
 "dur": 1074,
+"ch": "https://www.youtube.com/@TheStandardWealth"
+},
+{
+"vid": "owkt5Ey5DgQ",
+"title": "เปิดประตูทุนสีเขียว UOB ดันธุรกิจไทยสู่ความยั่งยืน | SDGs Shifters EP.8",
+"published": "2026-12-24T03:38:54Z",
+"dur": 668,
+"ch": "https://www.youtube.com/@TheStandardWealth"
+},
+{
+"vid": "VZvGps_f69E",
+"title": "เปิดศัพท์ฮิตปี 2026 กวาด 3.1 พันล้านวิว อินไซต์ผู้บริโภคที่นักการตลาดต้องรู้ | THE STANDARD WEALTH",
+"published": "2026-12-24T03:38:54Z",
+"dur": 391,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
@@ -922,63 +929,63 @@
 {
 "vid": "vL9zUP5Qcp0",
 "title": "วิกฤต นศ. หลุดระบบ 2.26 แสนคน! นายจ้าง 75% จ่อใช้ AI จุดเปลี่ยนตลาดแรงงานไทย | THE STANDARD WEALTH",
-"published": "2026-12-23T06:36:19Z",
+"published": "2026-12-23T03:38:54Z",
 "dur": 1112,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "l-6tE7PTpH8",
 "title": "จีนย้ำเดินหน้าสะสางหนี้รัฐบาลท้องถิ่น แม้เผชิญความเสี่ยงทางเศรษฐกิจรุมเร้า | THE STANDARD WEALTH",
-"published": "2026-12-23T05:21:32Z",
+"published": "2026-12-23T03:38:54Z",
 "dur": 516,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "B6Gx5FBZ7bQ",
 "title": "เปิด 8 เทรนด์ที่สุดแห่งปี 2026 สายมู-เวลเนส-เมนูไวรัล ดันยอดใช้ GRAB พุ่ง | THE STANDARD WEALTH",
-"published": "2026-12-22T05:21:32Z",
+"published": "2026-12-22T03:38:54Z",
 "dur": 328,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "AbkM78UMa00",
 "title": "อนาคตของ Biofuel ในไทย: จากการเติบโตภายใต้นโยบาย สู่ความยั่งยืนในระยะยาว | THE STANDARD WEALTH",
-"published": "2026-12-21T18:23:24Z",
+"published": "2026-12-21T03:38:54Z",
 "dur": 847,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "us4qXOcp9QE",
 "title": "เจาะตลาด Digital Subscription ไทย-โลก โตแรง 11% ต่อปี ใครได้ประโยชน์? | THE STANDARD WEALTH",
-"published": "2026-12-20T18:23:24Z",
+"published": "2026-12-20T03:38:54Z",
 "dur": 244,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "gsngLtQrD4w",
 "title": "รวมเรื่องเงินที่ควรรู้ ถ้าอยากใช้เงินเป็น มีเงินเก็บ 1 ชั่วโมงเต็ม! | NEW GEN INVESTOR MEDLEY#8",
-"published": "2026-12-19T18:23:24Z",
+"published": "2026-12-19T03:38:54Z",
 "dur": 5599,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "3bENr6D7PjE",
 "title": "เปิดต้นทุนขายออนไลน์ 1 ชิ้น เหลือกำไรเท่าไร? แรงกระเพื่อมเมื่อค่า GP ขยับ | THE STANDARD WEALTH",
-"published": "2026-12-19T18:23:24Z",
+"published": "2026-12-19T03:38:54Z",
 "dur": 214,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "FjNkihPgeDU",
 "title": "กองทุนประกันสังคม เสี่ยงวิกฤตเสี่ยงเงินหมดใน 30 ปี ทางรอดอยู่ตรงไหน  l Exclusive Interview EP.105",
-"published": "2026-12-19T06:36:19Z",
+"published": "2026-12-19T03:38:54Z",
 "dur": 1655,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
 {
 "vid": "J47nUZOtbYU",
 "title": "ถอดบทเรียน อินโดนีเซียรับมือ ‘สงครามค่าธรรมเนียม’ TikTok Shop อย่างไร | THE STANDARD WEALTH",
-"published": "2026-12-19T05:21:32Z",
+"published": "2026-12-19T03:38:54Z",
 "dur": 395,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
@@ -992,7 +999,7 @@
 {
 "vid": "57b3CR1TEF8",
 "title": "‘รถเก่าแลกใหม่’ ผนึกภาษี 35% กอบกู้ตลาดรถยนต์ไทย ความหวังดันยอดขายแสนคัน | THE STANDARD WEALTH",
-"published": "2026-12-18T05:21:32Z",
+"published": "2026-12-18T03:38:54Z",
 "dur": 421,
 "ch": "https://www.youtube.com/@TheStandardWealth"
 },
@@ -1013,7 +1020,7 @@
 {
 "vid": "EfIkcMYb18I",
 "title": "ซื้อแว่น AI มาเขียนแอปเอง! รีวิว Rokid AI พร้อมเทียบแว่น AR ตัวท็อป (Meta, Even G2, INMOco, RayNeo)",
-"published": "2026-09-30T01:48:23Z",
+"published": "2026-09-30T22:50:59Z",
 "dur": 3078,
 "ch": "https://www.youtube.com/@peesamac"
 },
@@ -1076,7 +1083,7 @@
 {
 "vid": "0l0oj-Fgll0",
 "title": "หยุดใช้ AI แบบเดิม ๆ ลองทำตามนี้ก่อน | AI เต็ม MAX EP.8",
-"published": "2026-05-01T01:48:23Z",
+"published": "2026-05-01T22:50:59Z",
 "dur": 1023,
 "ch": "https://www.youtube.com/@peesamac"
 },
@@ -1216,14 +1223,14 @@
 {
 "vid": "5Ce0MR1qHdc",
 "title": "สรุป AI Trends 2026 ปีนี้เปลี่ยนอะไร? ปีหน้าเทรนด์ไหนน่าจับตามอง? | 🔥 Highlight Tech Cafe Live #8",
-"published": "2026-12-26T01:00:33Z",
+"published": "2026-12-26T03:39:03Z",
 "dur": 911,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
 {
 "vid": "2MUlDQjm9us",
 "title": "ChatGPT Dots คืออะไร? มีข้อดี ข้อเสียอะไรบ้าง แล้วช่วยงานได้เหมือนมีเลขาส่วนตัวจริงไหม? มาดูกันครับ",
-"published": "2026-12-19T01:00:22Z",
+"published": "2026-12-19T03:39:03Z",
 "dur": 996,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
@@ -1307,28 +1314,28 @@
 {
 "vid": "fGFGwLXckeM",
 "title": "OpenClaw 2.0 มาแล้ว! อัปเดตใหญ่ มีอะไรใหม่และน่าใช้บ้าง?",
-"published": "2026-09-30T13:35:25Z",
+"published": "2026-09-30T22:51:03Z",
 "dur": 1226,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
 {
 "vid": "EEE-dZ3iaXc",
 "title": "ใช้ AI Agent ให้ฉลาดขึ้น แต่จ่ายน้อยลง ด้วยพื้นฐานที่ทุกคนควรรู้",
-"published": "2026-09-30T13:35:25Z",
+"published": "2026-09-30T22:51:03Z",
 "dur": 1194,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
 {
 "vid": "Ju8gNP-JKEU",
 "title": "GPT-6 Astra สร้างเว็บพร้อมขึ้นโฮสต์ ใช้งานได้จริงในไม่กี่นาที",
-"published": "2026-09-30T01:48:28Z",
+"published": "2026-09-30T22:51:03Z",
 "dur": 972,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
 {
 "vid": "vJSciZCd2TE",
 "title": "GPT-6 Astra ที่สุดของ AI ตอนนี้ เก่งแค่ไหน แล้วยังต้องใช้ Claude ไหม? ลองสร้างบ้าน 3D และเกม",
-"published": "2026-09-30T01:48:28Z",
+"published": "2026-09-30T22:51:03Z",
 "dur": 1262,
 "ch": "https://www.youtube.com/@LittleMomentsTH"
 },
@@ -1398,7 +1405,7 @@
 {
 "vid": "YmfRiE_MfuM",
 "title": "ChatGPT dots | คอร์สเต็ม 1 ชั่วโมง! ตั้งผู้ช่วยส่วนตัวทำงานแทนคุณ 24 ชม. ในแพ็ก Plus $20",
-"published": "2026-12-22T06:36:33Z",
+"published": "2026-12-22T03:39:08Z",
 "dur": 3291,
 "ch": "https://www.youtube.com/@mewsocial"
 },
@@ -1664,56 +1671,56 @@
 {
 "vid": "aDpIra7NFuE",
 "title": "AI News: Opus 5.5, GPT-6 Sol, Jev, Muse and More!",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 2078,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "0t-eWrGFZyA",
 "title": "Claude Opus 5.5 Didn’t Need to Go This Hard",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 1097,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "Kof2VcHTjrk",
 "title": "AI News: The AI Slowdown: What You Need to Know",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 1635,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "S2VJU5DQqlU",
 "title": "He Built The Ultimate Spy Tool (Free and Open-Source)",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 1308,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "JwTCjarfJYw",
 "title": "AI News: The AI World is REALLY Scared Right Now",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 2145,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "-KcHn0QcSb0",
 "title": "I Built A Tool To Detect AI Video (You Can Have It)",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 1211,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "GfPZm9yucQo",
 "title": "AI News: The Most Insane Week So Far This Year!",
-"published": "2026-09-30T13:35:26Z",
+"published": "2026-09-30T22:51:12Z",
 "dur": 1856,
 "ch": "https://www.youtube.com/@mreflow"
 },
 {
 "vid": "qP3nuKW7Hwo",
 "title": "How What Using AI Means Changed This Year",
-"published": "2026-12-30T02:18:14Z",
+"published": "2026-12-30T03:39:16Z",
 "dur": 1722,
 "ch": "https://www.youtube.com/@AIDailyBrief"
 },
@@ -1734,7 +1741,7 @@
 {
 "vid": "T7UQ6aPqtuU",
 "title": "AI Projects for Your Holiday Break",
-"published": "2026-12-28T00:08:05Z",
+"published": "2026-12-28T03:39:16Z",
 "dur": 2566,
 "ch": "https://www.youtube.com/@AIDailyBrief"
 },
@@ -1923,14 +1930,14 @@
 {
 "vid": "WaijGy1dbtM",
 "title": "ภาวะซึมเศร้าหลังมีลูก: รักลูกเต็มหัวใจ แต่ทำไมเหนื่อยจนอยากหนี  | Parents' Things Podcast EP44",
-"published": "2026-12-25T01:30:11Z",
+"published": "2026-12-25T03:39:21Z",
 "dur": 2006,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
 {
 "vid": "BU3qG2rsyeI",
 "title": "ถ้าไทยแบนโซเชียลไปที่ 16 ปี แล้วลูกจะปลอดภัยจริงไหม?  | Parents' Things Podcast EP43",
-"published": "2026-12-18T01:30:34Z",
+"published": "2026-12-18T03:39:21Z",
 "dur": 2661,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
@@ -2014,35 +2021,35 @@
 {
 "vid": "Gxd4kW_Wem0",
 "title": "โรงเรียน Mark for Future | Parents' Things Podcast EP.31",
-"published": "2026-09-30T13:35:27Z",
+"published": "2026-09-30T22:51:21Z",
 "dur": 936,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
 {
 "vid": "CWnrDD_GMR8",
 "title": "โรงเรียนรุ่งอรุณ | Parents' Things Podcast EP.30",
-"published": "2026-09-30T13:35:27Z",
+"published": "2026-09-30T22:51:21Z",
 "dur": 3538,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
 {
 "vid": "84UlsthLcT4",
 "title": "ให้รู้ไว้ว่า บ้านนี้ใครใหญ่ #หมอเด็ก #หมอวินเพจเลี้ยงลูกตามใจหมอ #Healthyparenting",
-"published": "2026-09-30T13:35:27Z",
+"published": "2026-09-30T22:51:21Z",
 "dur": 272,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
 {
 "vid": "9l8ECtcEBJo",
 "title": "ลูกเป็นโซ่ทองคล้องใจ ? | Parents' Things Podcast Ep. 32",
-"published": "2026-09-30T01:48:46Z",
+"published": "2026-09-30T22:51:21Z",
 "dur": 1730,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
 {
 "vid": "XAflbCWUtpo",
 "title": "พาลูกไปทริป STEM สำหรับเด็กที่ เซินเจิ้น ประเทศจีน EP.3",
-"published": "2026-09-30T01:48:46Z",
+"published": "2026-09-30T22:51:21Z",
 "dur": 1108,
 "ch": "https://www.youtube.com/@SpoiledPediatrician"
 },
@@ -2224,14 +2231,14 @@
 {
 "vid": "AP8z1PDc7R4",
 "title": "หมดค่าเทอมหลักล้าน! ข้างในเป็นไง เล่าหมด",
-"published": "2026-09-30T01:48:55Z",
+"published": "2026-09-30T22:51:26Z",
 "dur": 631,
 "ch": "https://www.youtube.com/@drployishappy"
 },
 {
 "vid": "Bhw6juI_C9w",
 "title": "เทคนิคสอนลูก ให้ไม่กลัวความล้มเหลว  I โตมาไง EP.20",
-"published": "2026-09-30T01:48:55Z",
+"published": "2026-09-30T22:51:26Z",
 "dur": 2077,
 "ch": "https://www.youtube.com/@drployishappy"
 },
@@ -2266,14 +2273,14 @@
 {
 "vid": "ciFW9xBdSqU",
 "title": "เลี้ยงลูกยังไง ให้ฉลาด และไม่ดื้อ I โตมาไง Ep.15",
-"published": "2026-05-01T01:48:55Z",
+"published": "2026-05-01T22:51:26Z",
 "dur": 2408,
 "ch": "https://www.youtube.com/@drployishappy"
 },
 {
 "vid": "f46-u9oqfsk",
 "title": "เรื่องสำคัญของลูก ที่ตำราไม่สอน I โตมาไง Ep.14",
-"published": "2026-05-01T01:48:55Z",
+"published": "2026-05-01T22:51:26Z",
 "dur": 2411,
 "ch": "https://www.youtube.com/@drployishappy"
 },
@@ -2406,14 +2413,14 @@
 {
 "vid": "73ewYNbXAQ4",
 "title": "รวมเหตุการณ์สำคัญ 2026 ที่เปลี่ยนชีวิตคนทำงาน ปีนี้สอนอะไรบ้าง? | Mission To The Moon EP.2810",
-"published": "2026-12-30T13:00:11Z",
+"published": "2026-12-30T13:39:30Z",
 "dur": 3055,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "EvLouMPrx8k",
 "title": "10 พอดแคสต์รวมบทเรียนของ ‘นักสู้ชีวิต’ ในวันที่ต้องพิสูจน์ตัวเอง | 5M Podcast Longplay",
-"published": "2026-12-30T12:00:29Z",
+"published": "2026-12-30T12:39:30Z",
 "dur": 4355,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
@@ -2448,77 +2455,77 @@
 {
 "vid": "-ZpyNWFZhfc",
 "title": "ติดโซลาร์ยังไงให้คุ้ม? ไม่มีเงินก้อน ก็ติดโซลาร์ที่บ้านได้ | Mission To The Moon EP.2806",
-"published": "2026-12-26T06:37:00Z",
+"published": "2026-12-26T03:39:30Z",
 "dur": 1365,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "OdDC6Fu7GY0",
 "title": "วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805",
-"published": "2026-12-25T06:37:00Z",
+"published": "2026-12-25T03:39:30Z",
 "dur": 2389,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "N9TECw9iHAw",
 "title": "ขาดทุนแล้วอย่าเพิ่งรีบเอาคืน! วิธีตั้งหลักหลังลงทุนพลาด | Money Manual EP.39",
-"published": "2026-12-24T06:37:00Z",
+"published": "2026-12-24T03:39:30Z",
 "dur": 1468,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "0RhYoQfxI34",
 "title": "[Highlight] เด็กรุ่นใหม่ต้องฟัง! 3 ทักษะที่มนุษย์ควรมีเหนือ AI กับ โจ้-ธนา เธียรอัจฉริยะ",
-"published": "2026-12-23T06:37:00Z",
+"published": "2026-12-23T03:39:30Z",
 "dur": 1823,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "-h2MhJ0xljo",
 "title": "‘Longevity Hack’ ฉบับคนไม่มีเวลา กับคุณดิวดุจ #WorkSmartHealHarder | Mission To The Moon EP.2804",
-"published": "2026-12-22T06:37:00Z",
+"published": "2026-12-22T03:39:30Z",
 "dur": 3148,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "xxmkAjiqEz0",
 "title": "งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47",
-"published": "2026-12-21T06:37:00Z",
+"published": "2026-12-21T03:39:30Z",
 "dur": 2414,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "P27EzJy9qOg",
 "title": "วิธีสร้างบริษัทที่ไม่ 'ขายวิญญาณ' เพื่อเงิน #สรุปหนังสือ Incorruptible | Mission To The Moon EP.2803",
-"published": "2026-12-20T06:37:00Z",
+"published": "2026-12-20T03:39:30Z",
 "dur": 3545,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "0Iamt8i3FI4",
 "title": "ปี 2026 มันเกิดอะไรขึ้น? ย้อนดู 5 เหตุการณ์ WTF ที่สุดแห่งปี | What's the ฟีดดดด EP.17",
-"published": "2026-12-19T06:37:00Z",
+"published": "2026-12-19T03:39:30Z",
 "dur": 1776,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "Q8L39Vv18gU",
 "title": "[Highlight] วิธีประคองใจ ในวันที่โลกไม่เป็นใจให้เรา กับ โตมร ศุขปรีชา",
-"published": "2026-12-18T06:37:00Z",
+"published": "2026-12-18T03:39:30Z",
 "dur": 1579,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "YkRNF2NJCEI",
 "title": "รู้จัก Rat Race กับดักชีวิตที่ทำให้เราหยุดทำงานไม่ได้ | Mission To The Moon EP.2802",
-"published": "2026-12-17T06:37:00Z",
+"published": "2026-12-17T03:39:30Z",
 "dur": 1762,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
 {
 "vid": "tmMmv8oNLVM",
 "title": "คนเปลี่ยนงานบ่อยต้องเตรียมใจ! ชวนสำรวจมุมมองของนายจ้าง | 5 Minutes Podcast EP.2625",
-"published": "2026-12-17T06:37:00Z",
+"published": "2026-12-17T03:39:30Z",
 "dur": 442,
 "ch": "https://www.youtube.com/@MissionToTheMoonMedia"
 },
@@ -2630,7 +2637,7 @@
 {
 "vid": "0KPtrj1BdCQ",
 "title": "4 ทักษะมนุษย์ที่ยิ่งมีค่าในยุค AI เตรียมตัวให้พร้อมรับปี 2027 | The Secret Sauce MEDLEY #101",
-"published": "2026-12-30T11:00:00Z",
+"published": "2026-12-30T11:39:35Z",
 "dur": 11809,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
@@ -2644,70 +2651,70 @@
 {
 "vid": "IxagryrCCIM",
 "title": "เม้าท์มอย 7 บ.ก. THE STANDARD 10 เรื่องใหญ่เขย่าโลก-ไทย 2027 | The Secret Sauce EP.1,031",
-"published": "2026-12-29T06:37:05Z",
+"published": "2026-12-29T03:39:35Z",
 "dur": 6039,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "eBJxBGxQBR4",
 "title": "เนเน่ จากเด็กภูเก็ตกลายเป็นร็อกสตาร์ขวัญใจคนทั้งโลกได้อย่างไร [ENG CC] | The Secret Sauce EP.1,030",
-"published": "2026-12-28T06:37:05Z",
+"published": "2026-12-28T03:39:35Z",
 "dur": 3650,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "StSV_xdLGAw",
 "title": "ปี 2027 วางแผนการเงินอย่างไร ให้เงินทำงาน สู่ความมั่งคั่งและอิสรภาพชีวิต | Reimagine WEALTH EP.6",
-"published": "2026-12-27T06:37:05Z",
+"published": "2026-12-27T03:39:35Z",
 "dur": 2953,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "5NKyD4x9Px8",
 "title": "บุก Xiaomi ถึงจีน เจาะลึกนวัตกรรมเบื้องหลังอาณาจักร Human × Car × Home  | The Secret Sauce EP.1,029",
-"published": "2026-12-26T06:37:05Z",
+"published": "2026-12-26T03:39:35Z",
 "dur": 2568,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "R1GWthd-PNI",
 "title": "เบื้องหลัง AWR REIT AWC เปิดแลนด์มาร์กไทย สู่โอกาสการลงทุนระดับหมื่นล้าน | The Secret Sauce EP.1,028",
-"published": "2026-12-25T06:37:05Z",
+"published": "2026-12-25T03:39:35Z",
 "dur": 2142,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "150peDt1cwA",
 "title": "ขยันผิดที่ ยิ่งไปผิดทาง 4 วิธีคิดผู้นำปี 2027 ต้องกล้าเปลี่ยนอะไร? | The Secret Sauce EP.1,027",
-"published": "2026-12-24T06:37:05Z",
+"published": "2026-12-24T03:39:35Z",
 "dur": 2810,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "74MVpBW4OpU",
 "title": "Makro ดิสรัปต์ตัวเอง ปั้นเทค พลิกเกมค้าส่ง ดันยอดขายออนไลน์ 72,000 ล้าน | The Secret Sauce EP.1,026",
-"published": "2026-12-23T06:37:05Z",
+"published": "2026-12-23T03:39:35Z",
 "dur": 2689,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "4UNHeqrydSM",
 "title": "แป๋ม ชฎาทิพ NEXTOPIA จากศูนย์การค้าสู่ต้นแบบเมืองแห่งอนาคตที่ยั่งยืน | The Secret Sauce EP.1,025",
-"published": "2026-12-22T06:37:05Z",
+"published": "2026-12-22T03:39:35Z",
 "dur": 1211,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "5eVHt1QnlxM",
 "title": "อยากสำเร็จ แค่พยายามอาจไม่พอ ศิลปะการเลือกสถานการณ์ที่ใช่ จากหนังสือ Situated | The Idea EP.14",
-"published": "2026-12-21T02:55:42Z",
+"published": "2026-12-21T03:39:35Z",
 "dur": 1041,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
 {
 "vid": "vTC8tmiYLYE",
 "title": "รวมหนังสือเลิก Productive สร้างทักษะมนุษย์ เป็นคนใหม่ปี 2027 | The Secret Sauce MEDLEY #100",
-"published": "2026-12-19T06:37:05Z",
+"published": "2026-12-19T03:39:35Z",
 "dur": 4510,
 "ch": "https://www.youtube.com/@TheSecretSauceTH"
 },
@@ -2847,49 +2854,49 @@
 {
 "vid": "RXL3ASlWQJc",
 "title": "เมื่อโลกไม่เป็นใจจะอยู่อย่างไรให้มีความสุข-“หลวงพี่โก๋” แห่งเพจ ‘วิชาใจ’ | มนุษย์ต่างวัย Talk EP.107",
-"published": "2026-12-30T12:00:07Z",
+"published": "2026-12-30T12:39:39Z",
 "dur": 2781,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "2YwGwcu_lNE",
 "title": "10 ปี กับการเป็นผู้ดูแลแม่ คุยกับ \"ใบเตย รพิดา\" เจ้าของเพจ “เข็นแม่เที่ยว” | มนุษย์ต่างวัย Talk EP.6",
-"published": "2026-12-25T06:37:09Z",
+"published": "2026-12-25T03:39:39Z",
 "dur": 3823,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "HrcpqNXe-1w",
 "title": "สำรวจ NEXTOPIA เมืองต้นแบบแห่งโลกอนาคต ที่สยามพารากอน | มนุษย์ต่างวัยรีวิว",
-"published": "2026-12-24T06:37:09Z",
+"published": "2026-12-24T03:39:39Z",
 "dur": 427,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "h9iwJEDYKXM",
 "title": "บทเรียนชีวิตวัย 40+ ที่ตกผลึกจากการเดินทาง คุยกับ วรรณสิงห์ ประเสริฐกุล | มนุษย์ต่างวัย Talk",
-"published": "2026-12-22T06:37:09Z",
+"published": "2026-12-22T03:39:39Z",
 "dur": 356,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "iN6cSaHzX2I",
 "title": "การเดินทาง 15 ปี กับ เถื่อนTRAVEL คุยกับ วรรณสิงห์ ประเสริฐกุล | มนุษย์ต่างวัย Talk EP.105",
-"published": "2026-12-20T06:37:09Z",
+"published": "2026-12-20T03:39:39Z",
 "dur": 2711,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "d7AlaQcLJRE",
 "title": "GOOD BUSINESS CONFERENCE 2026 เวทีอัปเดตอนาคตการทำงานและธุรกิจ สู่โอกาสของคนทุกวัย",
-"published": "2026-12-20T06:37:09Z",
+"published": "2026-12-20T03:39:39Z",
 "dur": 202,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
 {
 "vid": "e_BpaVsHQKg",
 "title": "ผู้สูงวัยรู้เรื่อง AI ดีจริงไหม? | มนุษย์ต่างวัยอัปเดต",
-"published": "2026-12-17T06:37:09Z",
+"published": "2026-12-17T03:39:39Z",
 "dur": 256,
 "ch": "https://www.youtube.com/@Manoottangwai"
 },
@@ -3232,35 +3239,35 @@
 {
 "vid": "69C9-rs9Oq8",
 "title": "Lyngdorf TDAI-1120 แอมป์ ALL IN ONE ที่เปลี่ยนห้องธรรมดาให้เสียงดีระดับโลก! #ลองของ #Goldenduck",
-"published": "2026-09-30T13:35:32Z",
+"published": "2026-09-30T22:51:44Z",
 "dur": 796,
 "ch": "https://www.youtube.com/@PaTedTalk"
 },
 {
 "vid": "xShXyvPNOZ4",
 "title": "(FULL) การพูดคุยครั้งสุดท้ายกับ ChatGPT 5.6 | ป๋าเต็ดทอล์ก",
-"published": "2026-09-30T13:35:32Z",
+"published": "2026-09-30T22:51:44Z",
 "dur": 2127,
 "ch": "https://www.youtube.com/@PaTedTalk"
 },
 {
 "vid": "7wwfoURZLDM",
 "title": "(HIGHLIGHT) เจมส์ เรืองศักดิ์ “รอดตาย” เครื่องบินตก !! #ป๋าเต็ดทอล์ก #M4project",
-"published": "2026-09-30T13:35:32Z",
+"published": "2026-09-30T22:51:44Z",
 "dur": 762,
 "ch": "https://www.youtube.com/@PaTedTalk"
 },
 {
 "vid": "7bF47tr0s0w",
 "title": "TOP 10 PERSPECTIVE ยอดนิยมแห่งปี 2026 | PERSPECTIVE [ 27 ธ.ค.69]",
-"published": "2026-12-28T06:37:18Z",
+"published": "2026-12-28T03:39:48Z",
 "dur": 2451,
 "ch": "https://www.youtube.com/@BlackDotCompanyLimited"
 },
 {
 "vid": "9sG5CBmw1KE",
 "title": "ผอ. องค์การขนส่งมวลชนกรุงเทพ (ขสมก.) พร้อมเปลี่ยนรถเมล์ใหม่ EV แอร์เย็น | PERSPECTIVE [ 20 ธ.ค.69]",
-"published": "2026-12-21T06:37:18Z",
+"published": "2026-12-21T03:39:48Z",
 "dur": 2434,
 "ch": "https://www.youtube.com/@BlackDotCompanyLimited"
 },
