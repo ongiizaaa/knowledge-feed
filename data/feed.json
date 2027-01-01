@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:36:37Z",
+ "generated_at": "2027-01-01T03:44:24Z",
  "sources": [
   {
    "id": "youtube-59efc3fc8c",
@@ -9,8 +9,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-31T18:36:37Z",
-   "last_ok": "2026-12-31T18:36:37Z",
+   "last_checked": "2027-01-01T03:44:24Z",
+   "last_ok": "2027-01-01T03:44:24Z",
    "channel_id": "UChPKw4Ve9XPwM03JO9pbMMw",
    "count": 31,
    "latest_title": "โอกาสที่น่าสนใจในการลงทุนในตราสารหนี้สหรัฐ ในปี 2027 (คลิปอัด 30 ธันวาคม 2026)  #marketbrief",
@@ -22,11 +22,10 @@
    "name": "KKP EDGE",
    "url": "https://www.youtube.com/@KKPEDGE",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-31T18:36:37Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2027-01-01T03:44:24Z",
    "last_ok": "2026-12-31T18:36:37Z",
-   "channel_id": "UCPAohlaU7tWI5nenULLO7TQ",
    "count": 23,
    "latest_title": "หุ้น Anthropic ขึ้นมา 87% บอกอะไรเกี่ยวกับธีม AI | ตรงประเด็น",
    "latest_at": "2026-12-21T05:30:12Z"
@@ -39,8 +38,8 @@
    "enabled": true,
    "ok": true,
    "error": "",
-   "last_checked": "2026-12-31T18:36:37Z",
-   "last_ok": "2026-12-31T18:36:37Z",
+   "last_checked": "2027-01-01T03:44:24Z",
+   "last_ok": "2027-01-01T03:44:24Z",
    "channel_id": "UC9sGR_RNjzW7vEiTZKj4E_Q",
    "count": 60,
    "latest_title": "10 บทเรียนที่ตกผลึกในปี 2026 ของรวิศ หาญอุตสาหะ | Mission To The Moon EP.2811",
@@ -52,11 +51,10 @@
    "name": "THE SECRET SAUCE",
    "url": "https://www.youtube.com/@TheSecretSauceTH",
    "enabled": true,
-   "ok": true,
-   "error": "",
-   "last_checked": "2026-12-31T18:36:37Z",
+   "ok": false,
+   "error": "ดึงไม่ได้: HTTP Error 503: Service Unavailable",
+   "last_checked": "2027-01-01T03:44:24Z",
    "last_ok": "2026-12-31T18:36:37Z",
-   "channel_id": "UC9WlLtavtOylaWHDl6Uk00Q",
    "count": 60,
    "latest_title": "พฤติกรรมของเราส่งผลต่อคนรอบตัวเสมอ",
    "latest_at": "2026-12-31T04:00:39Z"
@@ -71,7 +69,7 @@
    "thumb": "https://i.ytimg.com/vi/hB8OBY1gUAw/mqdefault.jpg",
    "summary": "ก่อนจะเขียนลิสต์เป้าหมายปีหน้า ลองย้อนกลับไปทบทวนดูสักนิดว่า ปี 2026 ที่ผ่านมา สอนอะไรเราบ้าง . Mission To The Moon EP. นี้ รวิศ หาญอุตสาหะ มาแชร์ 10 บทเรียนสำคัญที่ตกผลึกได้ตลอดปี…",
    "is_short": false,
-   "views": 2742,
+   "views": 19112,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-31T18:36:37Z"
@@ -84,7 +82,7 @@
    "thumb": "https://i.ytimg.com/vi/2Txyskxd7CY/mqdefault.jpg",
    "summary": "เก่งแค่ไหนก็ตาม ถ้าเราอยู่ผิดที่ กี่ปีก็ไม่สำเร็จ . ดูคลิป บทเรียนจาก Forrest Gump ไม่มีแผนมา 5 ปี แต่สำเร็จทุกอย่าง? | Mission To The Moon EP.2797 แบบเต็มๆ ได้ที่ Mission To The Moon . #ForrestGump…",
    "is_short": true,
-   "views": 313,
+   "views": 576,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-31T18:36:37Z"
@@ -97,7 +95,7 @@
    "thumb": "https://i.ytimg.com/vi/_vOq6p2TJdI/mqdefault.jpg",
    "summary": "แทนที่ AI จะช่วยให้เราทำงานสะดวกขึ้น มันกลับทำให้เราต้องทำงานยากกว่าเดิม และบังคับให้เรามีทักษะทันที แทนที่จะได้รับเวลาในการเรียนรู้ . ดูคลิป ในวันที่ทุกคนใช้ AI เป็น คนแบบไหนจะได้เปรียบ? | Mission…",
    "is_short": true,
-   "views": 318,
+   "views": 478,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-31T18:36:37Z"
@@ -123,7 +121,7 @@
    "thumb": "https://i.ytimg.com/vi/gEfeyp1BxUg/mqdefault.jpg",
    "summary": "@AimMartina ฟังต่อได้ที่ https://youtu.be/RYvwI4i3CfE",
    "is_short": true,
-   "views": 1187,
+   "views": 1298,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -136,7 +134,7 @@
    "thumb": "https://i.ytimg.com/vi/73ewYNbXAQ4/mqdefault.jpg",
    "summary": "ปีนี้มีข่าวไหนบ้าง ที่ตอนแรกคิดว่าไกลตัว แต่สุดท้ายกลับมาถึงตัวเราจนได้? . AI ที่เข้ามาเปลี่ยนงานของเรา น้ำมันขึ้นลิตรละ 6 บาทในคืนเดียว ฝนไม่กี่วันที่ทำให้กรุงเทพฯ แทบหยุดทั้งเมือง…",
    "is_short": false,
-   "views": 8140,
+   "views": 9741,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -149,7 +147,7 @@
    "thumb": "https://i.ytimg.com/vi/EvLouMPrx8k/mqdefault.jpg",
    "summary": "ในวันที่ชีวิตเต็มไปด้วยบททดสอบ และอุปสรรคที่ใหญ่เกินกว่าที่คาดคิด การยืนหยัดและไม่ยอมแพ้คืออาวุธที่สำคัญที่สุด . โดยพอดแคสต์ Longplay 5M วันนี้จะพาทุกคน มาฟัง 10 บทเรียนจาก ‘นักสู้ชีวิต’…",
    "is_short": false,
-   "views": 9952,
+   "views": 10761,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -175,7 +173,7 @@
    "thumb": "https://i.ytimg.com/vi/9iMhMApbaek/mqdefault.jpg",
    "summary": "รู้สึกว่าต้องพัฒนาตัวเอง ต้องเปลี่ยนแปลง แต่ตัวเราจริงๆ อยากเปลี่ยนไหม? . ดูคลิป วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805 แบบเต็มๆ ได้ที่ Mission To The…",
    "is_short": true,
-   "views": 1271,
+   "views": 1355,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -188,7 +186,7 @@
    "thumb": "https://i.ytimg.com/vi/wspAcawTPsU/mqdefault.jpg",
    "summary": "ต่อให้เหนื่อยแค่ไหน งานมาแบบไหนเลยต้องลุยสุดตัว เพราะความจริงที่น่ากลัวที่สุดคือ คำว่าปากท้องไม่มีวันเกษียณ . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47…",
    "is_short": true,
-   "views": 1072,
+   "views": 1114,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -201,7 +199,7 @@
    "thumb": "https://i.ytimg.com/vi/dreoimHAu4E/mqdefault.jpg",
    "summary": "คุณตอนยอน สำนักข่าวเทย มาทำอะไรที่ Mission To The Moon ? . คอนเน็กชง คอนเน็กชัน ฟังเต็มๆ ได้ในรายการ “วัย Time งาน” EP. 17 | คอนเน็กชันจำเป็นแค่ไหน? คุยเรื่องความเหงาของผู้ใหญ่ กับตอนยอน สำนักข่าวเทย…",
    "is_short": true,
-   "views": 425,
+   "views": 466,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T18:23:21Z"
@@ -214,7 +212,7 @@
    "thumb": "https://i.ytimg.com/vi/IgdCgdzCmqI/mqdefault.jpg",
    "summary": "“ดีใจที่ได้เรียนเรื่องนี้ก่อนปีใหม่” 🤍 . คอมเมนต์จากผู้เรียนที่ทำให้วิทยากรของเราประทับใจที่สุด . ขอบคุณเดอะแบกทุกท่านที่มาเรียนรู้ด้วยกันใน Clear Your Thoughts คอร์สสำหรับเดอะแบก ขอให้ปีใหม่นี้ “ชัด…",
    "is_short": true,
-   "views": 458,
+   "views": 503,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-30T05:01:48Z"
@@ -227,7 +225,7 @@
    "thumb": "https://i.ytimg.com/vi/EInZ6kyx0TU/mqdefault.jpg",
    "summary": "ถ้าย้อนกลับไปคุยกับตัวเองตอนอายุ 20 ได้ คุณอยากเตือนตัวเองเรื่องอะไร? . Mark Manson นักเขียนชื่อดัง เคยรวบรวมบทเรียนจากประสบการณ์ของตัวเอง รวมถึงคำแนะนำจากผู้อ่านอีกหลายร้อยคน จนพบเรื่องน่าสนใจว่า…",
    "is_short": false,
-   "views": 100029,
+   "views": 105788,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -266,7 +264,7 @@
    "thumb": "https://i.ytimg.com/vi/Ai6CUAHYIok/mqdefault.jpg",
    "summary": "ทำไมปณิธานปีใหม่ของคนส่วนใหญ่ถึงล้มเหลว? . ดูคลิป วิธี \"เล่นชีวิตให้เหมือนเกม\" เพื่อเปลี่ยนตัวเองใน 1 วัน | Mission To The Moon EP.2805 แบบเต็มๆ ได้ที่ Mission To The Moon . #พัฒนาตัวเอง #DanKoe…",
    "is_short": true,
-   "views": 1277,
+   "views": 1324,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -279,7 +277,7 @@
    "thumb": "https://i.ytimg.com/vi/gguRV_zHZMA/mqdefault.jpg",
    "summary": "จำเป็นไหมที่เราต้องเร่งตัวเองให้เก่งขึ้น ในวันที่ต้องวิ่งแข่งกับเวลาและเทคโนโลยี... . รับชมคลิป งานยุคนี้มันยาก หรือเราแค่เหนื่อยจนอยากยอมแพ้? | แอปเท๋ Dinner Talk EP. 47 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 1784,
+   "views": 1875,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -292,7 +290,7 @@
    "thumb": "https://i.ytimg.com/vi/8k-_z7DqnqU/mqdefault.jpg",
    "summary": "นักทำสารคดีคือ ‘นักเล่าเรื่อง’ และเรามีเรื่องที่อยากจะเล่า . เมื่อความโหยหาประสบการณ์ส่วนตัวจบลง และเปลี่ยนบทบาทเป็น ‘นักเล่าเรื่อง’ อย่างเต็มตัว สำรวจบทบาทและการเดินทางของ ‘วรรณสิงห์ ประเสริฐกุล’…",
    "is_short": true,
-   "views": 235,
+   "views": 239,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-29T18:44:26Z"
@@ -318,7 +316,7 @@
    "thumb": "https://i.ytimg.com/vi/r48AuGaCeSU/mqdefault.jpg",
    "summary": "ทุกต้นปีเราเต็มไปด้วยความตั้งใจ อยากออกกำลังกายให้มากขึ้น อยากเก็บเงินให้ได้เยอะขึ้น อยากเปลี่ยนตัวเองให้ดีขึ้นกว่าเดิม . แต่พอผ่านไปไม่กี่สัปดาห์ ความตั้งใจเหล่านั้นก็เริ่มหายไป…",
    "is_short": false,
-   "views": 44617,
+   "views": 45656,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -331,7 +329,7 @@
    "thumb": "https://i.ytimg.com/vi/hNa46U-C1go/mqdefault.jpg",
    "summary": "ตกลงชีวิตของเราถูกกำหนดทิศทางไว้แล้วเหมือนสายน้ำ หรือปลิวไปตามลมแบบขนนก? . ดูคลิป บทเรียนจาก Forrest Gump ไม่มีแผนมา 5 ปี แต่สำเร็จทุกอย่าง? | Mission To The Moon EP.2797 แบบเต็มๆ ได้ที่ Mission To…",
    "is_short": true,
-   "views": 1965,
+   "views": 1986,
    "source_id": "youtube-5cf0016a5e",
    "type": "youtube",
    "first_seen": "2026-12-28T21:26:54Z"
@@ -734,7 +732,7 @@
    "thumb": "https://i.ytimg.com/vi/RrAvWK-adPI/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 5627,
+   "views": 5674,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-24T17:39:13Z"
@@ -916,7 +914,7 @@
    "thumb": "https://i.ytimg.com/vi/QTCC_oRsTNo/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 4025,
+   "views": 4068,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-22T17:56:21Z"
@@ -1033,7 +1031,7 @@
    "thumb": "https://i.ytimg.com/vi/oQoJcJ1-Y0A/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 2036,
+   "views": 2043,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-21T20:11:01Z"
@@ -1163,7 +1161,7 @@
    "thumb": "https://i.ytimg.com/vi/RYvwI4i3CfE/mqdefault.jpg",
    "summary": "มองถูกเทรนด์ ลงทุนถูกประเทศ แต่ทำไมพอร์ตยังขาดทุน? ปี 2026 ให้อะไรเป็นบทเรียนกับเรา และการปรับฐานของตลาดกำลังเปิดโอกาสอะไรสำหรับปี 2027? Market Brief EP. 143 Market Brief EP. 142 เทปส่งท้ายปี…",
    "is_short": false,
-   "views": 22447,
+   "views": 22497,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-20T16:03:49Z"
@@ -1319,7 +1317,7 @@
    "thumb": "https://i.ytimg.com/vi/tsH4QRFBkTg/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 13423,
+   "views": 13779,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-18T16:43:06Z"
@@ -1462,7 +1460,7 @@
    "thumb": "https://i.ytimg.com/vi/Ob2f1BXbm1A/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 6824,
+   "views": 6828,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-16T20:14:49Z"
@@ -1592,7 +1590,7 @@
    "thumb": "https://i.ytimg.com/vi/hbwngVOksyM/mqdefault.jpg",
    "summary": "สัญญาณเตือนหุ้น AI! เมื่อความเสี่ยงกำลังเปลี่ยนจาก Valuation Risk สู่ Financing Risk Market Brief EP. 142 OpenAI กำลังเผชิญความท้าทายจากรายได้ที่เติบโตต่ำกว่าเป้าหมาย การแข่งขันที่รุนแรงขึ้นจาก…",
    "is_short": false,
-   "views": 23532,
+   "views": 23534,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-14T02:25:39Z"
@@ -1800,7 +1798,7 @@
    "thumb": "https://i.ytimg.com/vi/KMXp3eORObU/mqdefault.jpg",
    "summary": "@AimMartina",
    "is_short": true,
-   "views": 1006,
+   "views": 1017,
    "source_id": "youtube-59efc3fc8c",
    "type": "youtube",
    "first_seen": "2026-12-08T22:18:47Z"
