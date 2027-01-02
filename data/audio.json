@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T03:20:15Z",
+"generated_at": "2027-01-02T17:21:30Z",
 "failed": [],
 "items": [
 {
@@ -603,6 +603,26 @@
 "img": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45585353/45585353-1794381741771-cb8d8ecd64cb3.jpg"
 },
 {
+"id": "a:97765e42095523",
+"cat": "biz",
+"show": "Mission To The Moon",
+"title": "10 คำถามทบทวนชีวิต ก่อนเริ่มออกวิ่งในปี 2027 | MM EP.2813",
+"src": "https://mcdn.podbean.com/mf/web/vy36jxxmg4vj6dra/MM2813_Sat2jan.mp3",
+"dur": 1998,
+"published": "2027-01-02T15:18:08Z",
+"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2813_Sat2jan-compressed.jpg"
+},
+{
+"id": "a:528d2b961a7aeb",
+"cat": "biz",
+"show": "Mission To The Moon",
+"title": "วาง Goal แบบเบนจามิน แฟรงคลิน เปลี่ยนตัวเองให้ดีขึ้น 4 รอบใน 1 ปี | MM EP.2812",
+"src": "https://mcdn.podbean.com/mf/web/igmm84qv7ht839qp/MM2812_Fri1jan.mp3",
+"dur": 2115,
+"published": "2027-01-02T03:31:50Z",
+"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2812_Fri1jan.jpg"
+},
+{
 "id": "a:1d513ca197952e",
 "cat": "biz",
 "show": "Mission To The Moon",
@@ -881,26 +901,6 @@
 "dur": 1577,
 "published": "2026-11-19T13:00:00Z",
 "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM2785-Podcast.jpg"
-},
-{
-"id": "a:a786f8ff34da6e",
-"cat": "biz",
-"show": "Mission To The Moon",
-"title": "ถอดวิธีคิด Central Retail Brand&Specialty เปลี่ยนค้าปลีกธรรมดา สู่ Lifestyle Integrator | MM EP.2784",
-"src": "https://mcdn.podbean.com/mf/web/527btejs6c8fsmic/MM2784CBS_POD.mp3",
-"dur": 1940,
-"published": "2026-11-17T13:00:00Z",
-"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/MM_Interview_Central_Retail-Podcastbjs36.jpg"
-},
-{
-"id": "a:782bcadc97a485",
-"cat": "biz",
-"show": "Mission To The Moon",
-"title": "คิดวน ลังเล ไม่ลงมือ สมองกำลังบอกอะไรเรา? กับหมอแพท #WorkSmartHealHarder | MM EP.2783",
-"src": "https://mcdn.podbean.com/mf/web/ukn6xka4se8nyb5x/MM2783_WorkSmart_Podcast9us6e.mp3",
-"dur": 3358,
-"published": "2026-11-16T13:00:00Z",
-"img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog6520395/Work_Smart_Heal_Harder_EP29_Tie-in_-Podcast7if25.jpg"
 }
 ]
 }
